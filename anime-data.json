@@ -166,8 +166,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/195604-lQpCzTziSA17.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1795874400,
-            "episode": 9
+            "airingAt": 1796479200,
+            "episode": 10
           },
           "isAdult": false,
           "genres": [
@@ -431,7 +431,7 @@
               "isMediaSpoiler": true
             }
           ],
-          "averageScore": 77,
+          "averageScore": 78,
           "studios": {
             "nodes": [
               {
@@ -552,6 +552,10 @@
             {
               "name": "Male Protagonist",
               "isMediaSpoiler": false
+            },
+            {
+              "name": "Dissociative Identities",
+              "isMediaSpoiler": true
             }
           ],
           "averageScore": 76,
@@ -587,6 +591,150 @@
           ],
           "isMyList": false,
           "descriptionTr": "<p>On the surface, Satoko has it all—she’s beautiful, the daughter of a nobleman, and at a prime age for marriage. Unfortunately, she is also quite ill and only has a short time left to live. Before she can secure a marriage that will redeem her worth in her family’s eyes, she finds herself the target of the mysterious assassin Shinpei, and her plans are put in jeopardy. In order to save herself, she makes a desperate proposal—of marriage! When it comes to love, however, Shinpei takes “until death do we part” seriously.<br><br />\n<br><br />\n(Source: VIZ Media)</p>"
+        },
+        {
+          "id": 191656,
+          "title": {
+            "romaji": "Seitokai ni mo Ana wa Aru!",
+            "english": "Even the Student Council Has Its Holes!",
+            "native": "生徒会にも穴はある！"
+          },
+          "synonyms": [
+            "生穴る",
+            "NamaAnaru",
+            "สภานักเรียนฉบับรั่ว!"
+          ],
+          "startDate": {
+            "year": 2026,
+            "month": 10,
+            "day": 4
+          },
+          "coverImage": {
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx191656-xFHtxM8SUTdU.png",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191656-xFHtxM8SUTdU.png"
+          },
+          "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/191656-JQILdzh3FQxN.jpg",
+          "nextAiringEpisode": {
+            "airingAt": 1796484600,
+            "episode": 9
+          },
+          "isAdult": false,
+          "genres": [
+            "Comedy",
+            "Ecchi",
+            "Slice of Life"
+          ],
+          "tags": [
+            {
+              "name": "School Club",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Slapstick",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "School",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Male Protagonist",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Primarily Teen Cast",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Nudity",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Mixed Gender Harem",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Female Protagonist",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Femboy",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Ensemble Cast",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Shounen",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Heterosexual",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Orphan",
+              "isMediaSpoiler": true
+            },
+            {
+              "name": "LGBTQ+ Themes",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Episodic",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Meta",
+              "isMediaSpoiler": false
+            }
+          ],
+          "averageScore": 75,
+          "studios": {
+            "nodes": [
+              {
+                "name": "Passione"
+              }
+            ]
+          },
+          "description": "<p>This is Fujinasu Academy, a private high school with top-achieving students located on the outskirts of town.<br />\n<br><br><br />\nHigh School 1st-Year Ume Mizunoe has excellent grades in Japanese language class and has received multiple literary awards.<br />\nHowever, his terrible grades in the sciences are affecting his ability to move up a grade. To avoid repeating a year, he becomes a member of the student council to improve his academic standing.<br />\n<br><br><br />\nHowever, in the student council, he meets the charismatic yet sullen student council president Kotobuki Hisako, and the scary yet kind and refined treasurer, Arisu Terui. Other members include a cheeky and cute boy, Tan Otori, and Komaro Michinoku, the admin who's like a small abandoned cat. This is the start of a slapstick, heartful, rom-com about a busy student council full of cute, mismatched, and quirky students!<br />\n<br><br><br />\n(Source: Even the Student Council Has Its Holes! Official Site)</p>",
+          "externalLinks": [
+            {
+              "site": "Official Site",
+              "url": "https://nama-anaru.com/"
+            },
+            {
+              "site": "Twitter",
+              "url": "https://x.com/nama_anaru"
+            },
+            {
+              "site": "TikTok",
+              "url": "https://www.tiktok.com/@nama_anaru"
+            },
+            {
+              "site": "Official Site",
+              "url": "https://aniplexusa.com/studentholes/"
+            },
+            {
+              "site": "OceanVeil",
+              "url": "https://oceanveil.net/anime_titles/542"
+            },
+            {
+              "site": "Bilibili TV",
+              "url": "https://www.bilibili.tv/en/media/2433041"
+            },
+            {
+              "site": "iQ",
+              "url": "https://www.iq.com/album/28ki6pjn6a1"
+            },
+            {
+              "site": "Twitter",
+              "url": "https://x.com/councilhasholes"
+            }
+          ],
+          "isMyList": false,
+          "descriptionTr": "<p>This is Fujinasu Academy, a private high school with top-achieving students located on the outskirts of town.<br />\n<br><br><br />\nHigh School 1st-Year Ume Mizunoe has excellent grades in Japanese language class and has received multiple literary awards.<br />\nHowever, his terrible grades in the sciences are affecting his ability to move up a grade. To avoid repeating a year, he becomes a member of the student council to improve his academic standing.<br />\n<br><br><br />\nHowever, in the student council, he meets the charismatic yet sullen student council president Kotobuki Hisako, and the scary yet kind and refined treasurer, Arisu Terui. Other members include a cheeky and cute boy, Tan Otori, and Komaro Michinoku, the admin who's like a small abandoned cat. This is the start of a slapstick, heartful, rom-com about a busy student council full of cute, mismatched, and quirky students!<br />\n<br><br><br />\n(Source: Even the Student Council Has Its Holes! Official Site)</p>"
         },
         {
           "id": 159042,
@@ -785,150 +933,6 @@
           ],
           "isMyList": false,
           "descriptionTr": "<p>The second season of <i>Tensei Shitara Ken Deshita</i>.<br><br><br />\n<i>Note: Each episode was streamed one week in advance of the TV broadcast starting on October 1, 2026 on Abema. Regular broadcasting began on October 8, 2026.</i></p>"
-        },
-        {
-          "id": 191656,
-          "title": {
-            "romaji": "Seitokai ni mo Ana wa Aru!",
-            "english": "Even the Student Council Has Its Holes!",
-            "native": "生徒会にも穴はある！"
-          },
-          "synonyms": [
-            "生穴る",
-            "NamaAnaru",
-            "สภานักเรียนฉบับรั่ว!"
-          ],
-          "startDate": {
-            "year": 2026,
-            "month": 10,
-            "day": 4
-          },
-          "coverImage": {
-            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx191656-xFHtxM8SUTdU.png",
-            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191656-xFHtxM8SUTdU.png"
-          },
-          "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/191656-JQILdzh3FQxN.jpg",
-          "nextAiringEpisode": {
-            "airingAt": 1796484600,
-            "episode": 9
-          },
-          "isAdult": false,
-          "genres": [
-            "Comedy",
-            "Ecchi",
-            "Slice of Life"
-          ],
-          "tags": [
-            {
-              "name": "School Club",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Slapstick",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "School",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Male Protagonist",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Primarily Teen Cast",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Nudity",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Mixed Gender Harem",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Female Protagonist",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Femboy",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Ensemble Cast",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Shounen",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Heterosexual",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Orphan",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "LGBTQ+ Themes",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Episodic",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Meta",
-              "isMediaSpoiler": false
-            }
-          ],
-          "averageScore": 75,
-          "studios": {
-            "nodes": [
-              {
-                "name": "Passione"
-              }
-            ]
-          },
-          "description": "<p>This is Fujinasu Academy, a private high school with top-achieving students located on the outskirts of town.<br />\n<br><br><br />\nHigh School 1st-Year Ume Mizunoe has excellent grades in Japanese language class and has received multiple literary awards.<br />\nHowever, his terrible grades in the sciences are affecting his ability to move up a grade. To avoid repeating a year, he becomes a member of the student council to improve his academic standing.<br />\n<br><br><br />\nHowever, in the student council, he meets the charismatic yet sullen student council president Kotobuki Hisako, and the scary yet kind and refined treasurer, Arisu Terui. Other members include a cheeky and cute boy, Tan Otori, and Komaro Michinoku, the admin who's like a small abandoned cat. This is the start of a slapstick, heartful, rom-com about a busy student council full of cute, mismatched, and quirky students!<br />\n<br><br><br />\n(Source: Even the Student Council Has Its Holes! Official Site)</p>",
-          "externalLinks": [
-            {
-              "site": "Official Site",
-              "url": "https://nama-anaru.com/"
-            },
-            {
-              "site": "Twitter",
-              "url": "https://x.com/nama_anaru"
-            },
-            {
-              "site": "TikTok",
-              "url": "https://www.tiktok.com/@nama_anaru"
-            },
-            {
-              "site": "Official Site",
-              "url": "https://aniplexusa.com/studentholes/"
-            },
-            {
-              "site": "OceanVeil",
-              "url": "https://oceanveil.net/anime_titles/542"
-            },
-            {
-              "site": "Bilibili TV",
-              "url": "https://www.bilibili.tv/en/media/2433041"
-            },
-            {
-              "site": "iQ",
-              "url": "https://www.iq.com/album/28ki6pjn6a1"
-            },
-            {
-              "site": "Twitter",
-              "url": "https://x.com/councilhasholes"
-            }
-          ],
-          "isMyList": false,
-          "descriptionTr": "<p>This is Fujinasu Academy, a private high school with top-achieving students located on the outskirts of town.<br />\n<br><br><br />\nHigh School 1st-Year Ume Mizunoe has excellent grades in Japanese language class and has received multiple literary awards.<br />\nHowever, his terrible grades in the sciences are affecting his ability to move up a grade. To avoid repeating a year, he becomes a member of the student council to improve his academic standing.<br />\n<br><br><br />\nHowever, in the student council, he meets the charismatic yet sullen student council president Kotobuki Hisako, and the scary yet kind and refined treasurer, Arisu Terui. Other members include a cheeky and cute boy, Tan Otori, and Komaro Michinoku, the admin who's like a small abandoned cat. This is the start of a slapstick, heartful, rom-com about a busy student council full of cute, mismatched, and quirky students!<br />\n<br><br><br />\n(Source: Even the Student Council Has Its Holes! Official Site)</p>"
         },
         {
           "id": 207329,
@@ -1766,87 +1770,6 @@
           "descriptionTr": "<p><b>“Make me a love potion.”</b><br />\n<br><br><br />\nAnd with that single sentence, the Good Witch of the Lake’s secret crush on the dashing Sir Harij ends in heartbreak. Still, when he promises to help her gather the ingredients, Rose is thrilled at the chance to gaze upon a man she’d normally never get to interact with. She learns to brace her pounding heart for their usual stilted conversations…but what is she to do when he inexplicably shows up at her doorstep with bread and a jar of apple butter?<br />\n<br><br><br />\n(Source: Yen Press)</p>"
         },
         {
-          "id": 200929,
-          "title": {
-            "romaji": "Kusuriya no Hitorigoto: Bouhi no Hihou",
-            "english": "The Apothecary Diaries: The Late Lady’s Treasure",
-            "native": "薬屋のひとりごと 亡妃の秘宝"
-          },
-          "synonyms": [
-            "The Apothecary Diaries Movie"
-          ],
-          "startDate": {
-            "year": 2026,
-            "month": 12,
-            "day": 11
-          },
-          "coverImage": {
-            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx200929-dx3hnftE7K7C.jpg",
-            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx200929-dx3hnftE7K7C.jpg"
-          },
-          "bannerImage": null,
-          "nextAiringEpisode": {
-            "airingAt": 1796914800,
-            "episode": 1
-          },
-          "isAdult": false,
-          "genres": [
-            "Drama",
-            "Mystery"
-          ],
-          "tags": [
-            {
-              "name": "Female Protagonist",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Medicine",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Politics",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Seinen",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Ancient China",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Historical",
-              "isMediaSpoiler": false
-            }
-          ],
-          "averageScore": null,
-          "studios": {
-            "nodes": [
-              {
-                "name": "TOHO animation STUDIO"
-              }
-            ]
-          },
-          "description": "<p>The curtains rise on a new mystery surrounding a secret treasure hidden in a city on the water.<br><br></p>\n<p>The emperor gives Jinshi an order. He must grant the final wish of a concubine who passed away five years ago by returning her to her homeland. In order to return her to her family, Jinshi examines the remains, only to discover that they’re in pristine condition. She’s beautiful, as if she were still alive. To solve the mystery of the remains, Jinshi drags Maomao along on a journey to Binan-shu, the southern province ruled by the Bi clan.<br><br></p>\n<p>They arrive at a bustling city on the water. Maomao is excited to see herbs and medicines she has never seen before, but tensions are high in the area, as pirates are viciously trying to find the treasure their late leader hid away.<br><br></p>\n<p><i>“I hope nothing happens...”</i><br />\n<br><br><br />\nJinshi’s premonition comes true. On the day of the concubine’s funeral, a huge incident occurs, triggering a chain of events that nobody could see coming.<br><br></p>\n<p>(Source: Crunchyroll)</p>",
-          "externalLinks": [
-            {
-              "site": "Twitter",
-              "url": "https://twitter.com/kusuriya_PR"
-            },
-            {
-              "site": "Official Site",
-              "url": "https://kusuriyanohitorigoto.jp/movie/"
-            },
-            {
-              "site": "TikTok",
-              "url": "https://www.tiktok.com/@kusuriya_pr"
-            }
-          ],
-          "isMyList": false,
-          "descriptionTr": "<p>The curtains rise on a new mystery surrounding a secret treasure hidden in a city on the water.<br><br></p>\n<p>The emperor gives Jinshi an order. He must grant the final wish of a concubine who passed away five years ago by returning her to her homeland. In order to return her to her family, Jinshi examines the remains, only to discover that they’re in pristine condition. She’s beautiful, as if she were still alive. To solve the mystery of the remains, Jinshi drags Maomao along on a journey to Binan-shu, the southern province ruled by the Bi clan.<br><br></p>\n<p>They arrive at a bustling city on the water. Maomao is excited to see herbs and medicines she has never seen before, but tensions are high in the area, as pirates are viciously trying to find the treasure their late leader hid away.<br><br></p>\n<p><i>“I hope nothing happens...”</i><br />\n<br><br><br />\nJinshi’s premonition comes true. On the day of the concubine’s funeral, a huge incident occurs, triggering a chain of events that nobody could see coming.<br><br></p>\n<p>(Source: Crunchyroll)</p>"
-        },
-        {
           "id": 206949,
           "title": {
             "romaji": "Kyouran Reijou Nia Liston",
@@ -1996,6 +1919,87 @@
           ],
           "isMyList": false,
           "descriptionTr": "<p>A great hero lies undefeated on her deathbed, regretting that she never found a foe who could take her down. She never intended to meet her fate anywhere other than on the battlefield, and her peaceful demise has her wishing desperately that things could have been different... But when she suddenly comes to in the body of the young, frail Nia Liston, she’s got an all-new fight ahead of her. Nia is a sickly child, meaning she has a long way to go before she’s in fighting form. Now that she’s been given a second shot at life, however, she’s determined to get what she wants. She’s going to live—and die—for battle this time! Make way for the Merciless Maiden!<br><br />\n<br><br />\n(Source: J-Novel Club)</p>"
+        },
+        {
+          "id": 200929,
+          "title": {
+            "romaji": "Kusuriya no Hitorigoto: Bouhi no Hihou",
+            "english": "The Apothecary Diaries: The Late Lady’s Treasure",
+            "native": "薬屋のひとりごと 亡妃の秘宝"
+          },
+          "synonyms": [
+            "The Apothecary Diaries Movie"
+          ],
+          "startDate": {
+            "year": 2026,
+            "month": 12,
+            "day": 11
+          },
+          "coverImage": {
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx200929-dx3hnftE7K7C.jpg",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx200929-dx3hnftE7K7C.jpg"
+          },
+          "bannerImage": null,
+          "nextAiringEpisode": {
+            "airingAt": 1796914800,
+            "episode": 1
+          },
+          "isAdult": false,
+          "genres": [
+            "Drama",
+            "Mystery"
+          ],
+          "tags": [
+            {
+              "name": "Female Protagonist",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Medicine",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Politics",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Seinen",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Ancient China",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Historical",
+              "isMediaSpoiler": false
+            }
+          ],
+          "averageScore": null,
+          "studios": {
+            "nodes": [
+              {
+                "name": "TOHO animation STUDIO"
+              }
+            ]
+          },
+          "description": "<p>The curtains rise on a new mystery surrounding a secret treasure hidden in a city on the water.<br><br></p>\n<p>The emperor gives Jinshi an order. He must grant the final wish of a concubine who passed away five years ago by returning her to her homeland. In order to return her to her family, Jinshi examines the remains, only to discover that they’re in pristine condition. She’s beautiful, as if she were still alive. To solve the mystery of the remains, Jinshi drags Maomao along on a journey to Binan-shu, the southern province ruled by the Bi clan.<br><br></p>\n<p>They arrive at a bustling city on the water. Maomao is excited to see herbs and medicines she has never seen before, but tensions are high in the area, as pirates are viciously trying to find the treasure their late leader hid away.<br><br></p>\n<p><i>“I hope nothing happens...”</i><br />\n<br><br><br />\nJinshi’s premonition comes true. On the day of the concubine’s funeral, a huge incident occurs, triggering a chain of events that nobody could see coming.<br><br></p>\n<p>(Source: Crunchyroll)</p>",
+          "externalLinks": [
+            {
+              "site": "Twitter",
+              "url": "https://twitter.com/kusuriya_PR"
+            },
+            {
+              "site": "Official Site",
+              "url": "https://kusuriyanohitorigoto.jp/movie/"
+            },
+            {
+              "site": "TikTok",
+              "url": "https://www.tiktok.com/@kusuriya_pr"
+            }
+          ],
+          "isMyList": false,
+          "descriptionTr": "<p>The curtains rise on a new mystery surrounding a secret treasure hidden in a city on the water.<br><br></p>\n<p>The emperor gives Jinshi an order. He must grant the final wish of a concubine who passed away five years ago by returning her to her homeland. In order to return her to her family, Jinshi examines the remains, only to discover that they’re in pristine condition. She’s beautiful, as if she were still alive. To solve the mystery of the remains, Jinshi drags Maomao along on a journey to Binan-shu, the southern province ruled by the Bi clan.<br><br></p>\n<p>They arrive at a bustling city on the water. Maomao is excited to see herbs and medicines she has never seen before, but tensions are high in the area, as pirates are viciously trying to find the treasure their late leader hid away.<br><br></p>\n<p><i>“I hope nothing happens...”</i><br />\n<br><br><br />\nJinshi’s premonition comes true. On the day of the concubine’s funeral, a huge incident occurs, triggering a chain of events that nobody could see coming.<br><br></p>\n<p>(Source: Crunchyroll)</p>"
         },
         {
           "id": 206814,
@@ -2592,8 +2596,8 @@
           },
           "bannerImage": null,
           "nextAiringEpisode": {
-            "airingAt": 1795883400,
-            "episode": 9
+            "airingAt": 1796488200,
+            "episode": 10
           },
           "isAdult": false,
           "genres": [
@@ -2700,8 +2704,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/169581-cdooqY7Jqy3x.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1795878000,
-            "episode": 10
+            "airingAt": 1796482800,
+            "episode": 11
           },
           "isAdult": false,
           "genres": [
@@ -2793,7 +2797,7 @@
               "isMediaSpoiler": false
             }
           ],
-          "averageScore": 69,
+          "averageScore": 68,
           "studios": {
             "nodes": [
               {
@@ -2958,8 +2962,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/204389-PFtzs8KcRzCz.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1795872600,
-            "episode": 10
+            "airingAt": 1796477400,
+            "episode": 11
           },
           "isAdult": false,
           "genres": [
@@ -3524,7 +3528,7 @@
               "isMediaSpoiler": false
             }
           ],
-          "averageScore": 65,
+          "averageScore": 66,
           "studios": {
             "nodes": [
               {
@@ -3844,8 +3848,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/187402-bRt4OO90jcmt.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1795870800,
-            "episode": 10
+            "airingAt": 1796475600,
+            "episode": 11
           },
           "isAdult": false,
           "genres": [
@@ -3952,8 +3956,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/180894-msSUHJ5Qejvf.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1795867200,
-            "episode": 9
+            "airingAt": 1796472000,
+            "episode": 10
           },
           "isAdult": false,
           "genres": [
@@ -3971,11 +3975,11 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Military",
+              "name": "Exiled",
               "isMediaSpoiler": false
             },
             {
-              "name": "Exiled",
+              "name": "Military",
               "isMediaSpoiler": false
             },
             {
@@ -4025,6 +4029,18 @@
             {
               "name": "Primarily Male Cast",
               "isMediaSpoiler": false
+            },
+            {
+              "name": "Magic",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Travel",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Class Struggle",
+              "isMediaSpoiler": true
             }
           ],
           "averageScore": 73,
@@ -4185,8 +4201,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/195571-UkdB06UpyL8k.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1795854600,
-            "episode": 8
+            "airingAt": 1796459400,
+            "episode": 9
           },
           "isAdult": false,
           "genres": [
@@ -4269,8 +4285,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/209872-Qczb4k9Mw0pq.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1795881300,
-            "episode": 9
+            "airingAt": 1796486100,
+            "episode": 10
           },
           "isAdult": false,
           "genres": [
@@ -5049,7 +5065,7 @@
               "isMediaSpoiler": true
             }
           ],
-          "averageScore": 54,
+          "averageScore": 53,
           "studios": {
             "nodes": [
               {
@@ -5236,8 +5252,8 @@
           },
           "bannerImage": null,
           "nextAiringEpisode": {
-            "airingAt": 1795876200,
-            "episode": 8
+            "airingAt": 1796481000,
+            "episode": 9
           },
           "isAdult": false,
           "genres": [
@@ -5600,7 +5616,7 @@
               "isMediaSpoiler": false
             }
           ],
-          "averageScore": 62,
+          "averageScore": 61,
           "studios": {
             "nodes": [
               {
@@ -5866,8 +5882,8 @@
           },
           "bannerImage": null,
           "nextAiringEpisode": {
-            "airingAt": 1795857900,
-            "episode": 9
+            "airingAt": 1796462700,
+            "episode": 10
           },
           "isAdult": false,
           "genres": [
