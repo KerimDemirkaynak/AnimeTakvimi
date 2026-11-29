@@ -1312,6 +1312,10 @@
             {
               "name": "Gore",
               "isMediaSpoiler": false
+            },
+            {
+              "name": "Dinosaurs",
+              "isMediaSpoiler": true
             }
           ],
           "averageScore": 86,
@@ -1736,6 +1740,10 @@
             },
             {
               "name": "Coming of Age",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Magic",
               "isMediaSpoiler": false
             },
             {
