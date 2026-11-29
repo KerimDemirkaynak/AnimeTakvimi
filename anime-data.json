@@ -355,8 +355,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/212888-ZsnNegBCKXQq.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1795962600,
-            "episode": 10
+            "airingAt": 1796567400,
+            "episode": 11
           },
           "isAdult": false,
           "genres": [
@@ -1118,8 +1118,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/189123-aGJ7pIDUo2Xs.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1795937400,
-            "episode": 8
+            "airingAt": 1796542200,
+            "episode": 9
           },
           "isAdult": false,
           "genres": [
@@ -1254,15 +1254,15 @@
           ],
           "tags": [
             {
-              "name": "Desert",
-              "isMediaSpoiler": false
-            },
-            {
               "name": "Cowboys",
               "isMediaSpoiler": false
             },
             {
               "name": "Super Power",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Desert",
               "isMediaSpoiler": false
             },
             {
@@ -1550,7 +1550,7 @@
               "isMediaSpoiler": false
             }
           ],
-          "averageScore": 77,
+          "averageScore": 78,
           "studios": {
             "nodes": [
               {
@@ -1850,23 +1850,15 @@
               "isMediaSpoiler": true
             },
             {
-              "name": "Yuri",
-              "isMediaSpoiler": true
-            },
-            {
               "name": "Primarily Female Cast",
               "isMediaSpoiler": false
             },
             {
-              "name": "LGBTQ+ Themes",
+              "name": "Yuri",
               "isMediaSpoiler": true
             },
             {
               "name": "Seinen",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Gender Bending",
               "isMediaSpoiler": false
             },
             {
@@ -2030,8 +2022,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/206814-ARuwrZJAGONN.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1795961700,
-            "episode": 8
+            "airingAt": 1796566500,
+            "episode": 9
           },
           "isAdult": false,
           "genres": [
@@ -2137,8 +2129,8 @@
           },
           "bannerImage": null,
           "nextAiringEpisode": {
-            "airingAt": 1795955400,
-            "episode": 9
+            "airingAt": 1796560200,
+            "episode": 10
           },
           "isAdult": false,
           "genres": [
@@ -2159,10 +2151,6 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Space Opera",
-              "isMediaSpoiler": false
-            },
-            {
               "name": "Heterosexual",
               "isMediaSpoiler": false
             },
@@ -2175,11 +2163,19 @@
               "isMediaSpoiler": false
             },
             {
+              "name": "Nudity",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Space Opera",
+              "isMediaSpoiler": false
+            },
+            {
               "name": "Elf",
               "isMediaSpoiler": false
             },
             {
-              "name": "Nudity",
+              "name": "Maids",
               "isMediaSpoiler": false
             },
             {
@@ -2188,6 +2184,10 @@
             },
             {
               "name": "Guns",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Robots",
               "isMediaSpoiler": false
             },
             {
@@ -2240,8 +2240,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/208025-s7hcRQO7kwmH.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1795969200,
-            "episode": 9
+            "airingAt": 1796574000,
+            "episode": 10
           },
           "isAdult": false,
           "genres": [
@@ -2378,8 +2378,8 @@
           },
           "bannerImage": null,
           "nextAiringEpisode": {
-            "airingAt": 1795962600,
-            "episode": 10
+            "airingAt": 1796567400,
+            "episode": 11
           },
           "isAdult": false,
           "genres": [
@@ -2505,8 +2505,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/191788-tyhsHpXeF26X.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1795939200,
-            "episode": 9
+            "airingAt": 1796544000,
+            "episode": 10
           },
           "isAdult": false,
           "genres": [
@@ -2623,11 +2623,11 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Exiled",
+              "name": "Fairy",
               "isMediaSpoiler": false
             },
             {
-              "name": "Fairy",
+              "name": "Exiled",
               "isMediaSpoiler": false
             },
             {
@@ -2652,6 +2652,10 @@
             },
             {
               "name": "Dungeon",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Travel",
               "isMediaSpoiler": false
             }
           ],
@@ -3100,8 +3104,8 @@
           },
           "bannerImage": null,
           "nextAiringEpisode": {
-            "airingAt": 1795962600,
-            "episode": 8
+            "airingAt": 1796567400,
+            "episode": 9
           },
           "isAdult": false,
           "genres": [
@@ -3903,7 +3907,7 @@
               "isMediaSpoiler": false
             }
           ],
-          "averageScore": 70,
+          "averageScore": 69,
           "studios": {
             "nodes": [
               {
@@ -4806,8 +4810,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/200455-rlIXyuk0jHE3.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1795962600,
-            "episode": 9
+            "airingAt": 1796567400,
+            "episode": 10
           },
           "isAdult": false,
           "genres": [
@@ -4894,8 +4898,8 @@
           },
           "bannerImage": null,
           "nextAiringEpisode": {
-            "airingAt": 1795968300,
-            "episode": 9
+            "airingAt": 1796573100,
+            "episode": 10
           },
           "isAdult": false,
           "genres": [
@@ -5394,8 +5398,8 @@
           },
           "bannerImage": null,
           "nextAiringEpisode": {
-            "airingAt": 1795939200,
-            "episode": 8
+            "airingAt": 1796544000,
+            "episode": 9
           },
           "isAdult": false,
           "genres": [
@@ -5409,11 +5413,15 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Shounen",
+              "name": "Family Life",
               "isMediaSpoiler": false
             },
             {
               "name": "Guns",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Shounen",
               "isMediaSpoiler": false
             },
             {
@@ -5422,10 +5430,6 @@
             },
             {
               "name": "Female Protagonist",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Family Life",
               "isMediaSpoiler": false
             }
           ],
@@ -5574,8 +5578,8 @@
           },
           "bannerImage": null,
           "nextAiringEpisode": {
-            "airingAt": 1795960800,
-            "episode": 9
+            "airingAt": 1796565600,
+            "episode": 10
           },
           "isAdult": false,
           "genres": [
@@ -5624,7 +5628,7 @@
               "isMediaSpoiler": false
             }
           ],
-          "averageScore": 61,
+          "averageScore": 62,
           "studios": {
             "nodes": [
               {
@@ -5684,8 +5688,8 @@
           },
           "bannerImage": null,
           "nextAiringEpisode": {
-            "airingAt": 1795964400,
-            "episode": 7
+            "airingAt": 1796569200,
+            "episode": 8
           },
           "isAdult": false,
           "genres": [
