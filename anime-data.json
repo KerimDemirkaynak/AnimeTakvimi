@@ -27,8 +27,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/195516-B5M0cPaQbQXI.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1796392800,
-            "episode": 10
+            "airingAt": 1796997600,
+            "episode": 11
           },
           "isAdult": false,
           "genres": [
@@ -486,8 +486,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/205909-hGeuFYrdhf9S.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1796394600,
-            "episode": 9
+            "airingAt": 1796999400,
+            "episode": 10
           },
           "isAdult": false,
           "genres": [
@@ -1343,8 +1343,8 @@
           },
           "bannerImage": null,
           "nextAiringEpisode": {
-            "airingAt": 1796401380,
-            "episode": 10
+            "airingAt": 1797006180,
+            "episode": 11
           },
           "isAdult": false,
           "genres": [
@@ -1731,12 +1731,12 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Yuri",
-              "isMediaSpoiler": true
-            },
-            {
               "name": "Seinen",
               "isMediaSpoiler": false
+            },
+            {
+              "name": "Yuri",
+              "isMediaSpoiler": true
             },
             {
               "name": "Swordplay",
@@ -3646,8 +3646,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/204650-MpownoVlYv69.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1796394600,
-            "episode": 10
+            "airingAt": 1796999400,
+            "episode": 11
           },
           "isAdult": false,
           "genres": [
@@ -4221,10 +4221,6 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Heterosexual",
-              "isMediaSpoiler": false
-            },
-            {
               "name": "Slapstick",
               "isMediaSpoiler": false
             },
@@ -4249,15 +4245,19 @@
               "isMediaSpoiler": false
             },
             {
+              "name": "Heterosexual",
+              "isMediaSpoiler": false
+            },
+            {
               "name": "Shounen",
               "isMediaSpoiler": false
             },
             {
-              "name": "School",
+              "name": "LGBTQ+ Themes",
               "isMediaSpoiler": false
             },
             {
-              "name": "LGBTQ+ Themes",
+              "name": "School",
               "isMediaSpoiler": false
             },
             {
@@ -4344,8 +4344,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/186742-nZP1PcuUpcGg.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1796391000,
-            "episode": 9
+            "airingAt": 1797600600,
+            "episode": 10
           },
           "isAdult": false,
           "genres": [
@@ -5830,15 +5830,15 @@
               "isMediaSpoiler": false
             },
             {
+              "name": "Crossdressing",
+              "isMediaSpoiler": false
+            },
+            {
               "name": "Politics",
               "isMediaSpoiler": false
             },
             {
               "name": "Royal Affairs",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Crossdressing",
               "isMediaSpoiler": false
             },
             {
