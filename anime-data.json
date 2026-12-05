@@ -166,8 +166,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/195604-lQpCzTziSA17.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1796479200,
-            "episode": 10
+            "airingAt": 1797084000,
+            "episode": 11
           },
           "isAdult": false,
           "genres": [
@@ -617,8 +617,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/191656-JQILdzh3FQxN.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1796484600,
-            "episode": 9
+            "airingAt": 1797089400,
+            "episode": 10
           },
           "isAdult": false,
           "genres": [
@@ -1507,7 +1507,7 @@
               "isMediaSpoiler": false
             }
           ],
-          "averageScore": 70,
+          "averageScore": 69,
           "studios": {
             "nodes": [
               {
@@ -1930,19 +1930,7 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Polyamorous",
-              "isMediaSpoiler": true
-            },
-            {
               "name": "Female Harem",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Nudity",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Space Opera",
               "isMediaSpoiler": false
             },
             {
@@ -1950,11 +1938,19 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Maids",
+              "name": "Space Opera",
               "isMediaSpoiler": false
             },
             {
+              "name": "Polyamorous",
+              "isMediaSpoiler": true
+            },
+            {
               "name": "Male Protagonist",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Nudity",
               "isMediaSpoiler": false
             },
             {
@@ -1962,11 +1958,15 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Robots",
+              "name": "Maids",
               "isMediaSpoiler": false
             },
             {
               "name": "Seinen",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Robots",
               "isMediaSpoiler": false
             }
           ],
@@ -2325,7 +2325,7 @@
               "isMediaSpoiler": false
             }
           ],
-          "averageScore": 69,
+          "averageScore": 68,
           "studios": {
             "nodes": [
               {
@@ -2395,8 +2395,8 @@
           },
           "bannerImage": null,
           "nextAiringEpisode": {
-            "airingAt": 1796488200,
-            "episode": 10
+            "airingAt": 1797093000,
+            "episode": 11
           },
           "isAdult": false,
           "genres": [
@@ -2601,8 +2601,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/169581-cdooqY7Jqy3x.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1796482800,
-            "episode": 11
+            "airingAt": 1797087600,
+            "episode": 12
           },
           "isAdult": false,
           "genres": [
@@ -2698,7 +2698,7 @@
               "isMediaSpoiler": false
             }
           ],
-          "averageScore": 68,
+          "averageScore": 69,
           "studios": {
             "nodes": [
               {
@@ -2948,8 +2948,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/204389-PFtzs8KcRzCz.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1796477400,
-            "episode": 11
+            "airingAt": 1797082200,
+            "episode": 12
           },
           "isAdult": false,
           "genres": [
@@ -2975,12 +2975,12 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Travel",
-              "isMediaSpoiler": false
-            },
-            {
               "name": "Memory Manipulation",
               "isMediaSpoiler": true
+            },
+            {
+              "name": "Travel",
+              "isMediaSpoiler": false
             },
             {
               "name": "Asexual",
@@ -3758,8 +3758,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/180894-msSUHJ5Qejvf.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1796472000,
-            "episode": 10
+            "airingAt": 1797076800,
+            "episode": 11
           },
           "isAdult": false,
           "genres": [
@@ -3897,8 +3897,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/187402-bRt4OO90jcmt.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1796475600,
-            "episode": 11
+            "airingAt": 1797080400,
+            "episode": 12
           },
           "isAdult": false,
           "genres": [
@@ -4110,8 +4110,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/195571-UkdB06UpyL8k.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1796459400,
-            "episode": 9
+            "airingAt": 1797064200,
+            "episode": 10
           },
           "isAdult": false,
           "genres": [
@@ -4194,8 +4194,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/209872-Qczb4k9Mw0pq.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1796486100,
-            "episode": 10
+            "airingAt": 1797090900,
+            "episode": 11
           },
           "isAdult": false,
           "genres": [
@@ -5169,8 +5169,8 @@
           },
           "bannerImage": null,
           "nextAiringEpisode": {
-            "airingAt": 1796481000,
-            "episode": 9
+            "airingAt": 1797085800,
+            "episode": 10
           },
           "isAdult": false,
           "genres": [
@@ -5799,8 +5799,8 @@
           },
           "bannerImage": null,
           "nextAiringEpisode": {
-            "airingAt": 1796462700,
-            "episode": 10
+            "airingAt": 1797067500,
+            "episode": 11
           },
           "isAdult": false,
           "genres": [
