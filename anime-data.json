@@ -50,11 +50,11 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Ancient China",
+              "name": "Historical",
               "isMediaSpoiler": false
             },
             {
-              "name": "Historical",
+              "name": "Ancient China",
               "isMediaSpoiler": false
             },
             {
@@ -62,7 +62,7 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Royal Affairs",
+              "name": "Male Protagonist",
               "isMediaSpoiler": false
             },
             {
@@ -70,15 +70,15 @@
               "isMediaSpoiler": false
             },
             {
+              "name": "Survival",
+              "isMediaSpoiler": false
+            },
+            {
               "name": "Work",
               "isMediaSpoiler": false
             },
             {
-              "name": "Male Protagonist",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Survival",
+              "name": "Royal Affairs",
               "isMediaSpoiler": false
             },
             {
@@ -221,11 +221,11 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Dissociative Identities",
+              "name": "Conspiracy",
               "isMediaSpoiler": true
             },
             {
-              "name": "Conspiracy",
+              "name": "Dissociative Identities",
               "isMediaSpoiler": true
             },
             {
@@ -245,35 +245,23 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Dungeon",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Found Family",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Class Struggle",
-              "isMediaSpoiler": false
+              "name": "Tragedy",
+              "isMediaSpoiler": true
             },
             {
               "name": "Time Skip",
               "isMediaSpoiler": true
             },
             {
-              "name": "Tragedy",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Royal Affairs",
-              "isMediaSpoiler": true
+              "name": "Cultivation",
+              "isMediaSpoiler": false
             },
             {
               "name": "Age Regression",
               "isMediaSpoiler": false
             },
             {
-              "name": "Heterosexual",
+              "name": "Dungeon",
               "isMediaSpoiler": false
             },
             {
@@ -281,7 +269,19 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Cultivation",
+              "name": "Heterosexual",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Found Family",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Royal Affairs",
+              "isMediaSpoiler": true
+            },
+            {
+              "name": "Class Struggle",
               "isMediaSpoiler": false
             },
             {
@@ -355,8 +355,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/212888-ZsnNegBCKXQq.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1796567400,
-            "episode": 11
+            "airingAt": 1797172200,
+            "episode": 12
           },
           "isAdult": false,
           "genres": [
@@ -383,11 +383,11 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Primarily Adult Cast",
+              "name": "Swordplay",
               "isMediaSpoiler": false
             },
             {
-              "name": "Swordplay",
+              "name": "Primarily Adult Cast",
               "isMediaSpoiler": false
             },
             {
@@ -395,12 +395,12 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Marriage",
-              "isMediaSpoiler": false
-            },
-            {
               "name": "Economics",
               "isMediaSpoiler": true
+            },
+            {
+              "name": "Marriage",
+              "isMediaSpoiler": false
             },
             {
               "name": "Magic",
@@ -419,15 +419,15 @@
               "isMediaSpoiler": true
             },
             {
+              "name": "Blackmail",
+              "isMediaSpoiler": true
+            },
+            {
               "name": "Pregnancy",
               "isMediaSpoiler": true
             },
             {
               "name": "Poverty",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Blackmail",
               "isMediaSpoiler": true
             }
           ],
@@ -521,15 +521,15 @@
               "isMediaSpoiler": true
             },
             {
-              "name": "Prostitution",
-              "isMediaSpoiler": false
-            },
-            {
               "name": "Marriage",
               "isMediaSpoiler": false
             },
             {
               "name": "Survival",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Prostitution",
               "isMediaSpoiler": false
             },
             {
@@ -637,10 +637,6 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Male Protagonist",
-              "isMediaSpoiler": false
-            },
-            {
               "name": "School",
               "isMediaSpoiler": false
             },
@@ -649,11 +645,11 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Nudity",
+              "name": "Male Protagonist",
               "isMediaSpoiler": false
             },
             {
-              "name": "Mixed Gender Harem",
+              "name": "Nudity",
               "isMediaSpoiler": false
             },
             {
@@ -661,11 +657,11 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Femboy",
+              "name": "Mixed Gender Harem",
               "isMediaSpoiler": false
             },
             {
-              "name": "Ensemble Cast",
+              "name": "Femboy",
               "isMediaSpoiler": false
             },
             {
@@ -673,16 +669,20 @@
               "isMediaSpoiler": false
             },
             {
+              "name": "Ensemble Cast",
+              "isMediaSpoiler": false
+            },
+            {
               "name": "Heterosexual",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Episodic",
               "isMediaSpoiler": false
             },
             {
               "name": "Orphan",
               "isMediaSpoiler": true
-            },
-            {
-              "name": "Episodic",
-              "isMediaSpoiler": false
             },
             {
               "name": "Meta",
@@ -824,6 +824,10 @@
               "isMediaSpoiler": false
             },
             {
+              "name": "Swordplay",
+              "isMediaSpoiler": false
+            },
+            {
               "name": "Shounen",
               "isMediaSpoiler": false
             },
@@ -832,24 +836,24 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Swordplay",
+              "name": "Gore",
               "isMediaSpoiler": false
             },
             {
-              "name": "Gore",
-              "isMediaSpoiler": false
+              "name": "Satire",
+              "isMediaSpoiler": true
             },
             {
               "name": "Gangs",
               "isMediaSpoiler": false
             },
             {
-              "name": "Revenge",
-              "isMediaSpoiler": true
-            },
-            {
               "name": "Dragons",
               "isMediaSpoiler": false
+            },
+            {
+              "name": "Revenge",
+              "isMediaSpoiler": true
             },
             {
               "name": "Assassins",
@@ -858,13 +862,9 @@
             {
               "name": "Estranged Family",
               "isMediaSpoiler": true
-            },
-            {
-              "name": "Satire",
-              "isMediaSpoiler": true
             }
           ],
-          "averageScore": 74,
+          "averageScore": 73,
           "studios": {
             "nodes": [
               {
@@ -990,19 +990,19 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Gore",
-              "isMediaSpoiler": false
-            },
-            {
               "name": "Tragedy",
               "isMediaSpoiler": false
             },
             {
-              "name": "Coastal",
+              "name": "Gore",
               "isMediaSpoiler": false
             },
             {
               "name": "Ships",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Coastal",
               "isMediaSpoiler": false
             },
             {
@@ -1022,19 +1022,15 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Human Experimentation",
-              "isMediaSpoiler": true
-            },
-            {
               "name": "Dungeon",
               "isMediaSpoiler": false
             },
             {
-              "name": "Food",
-              "isMediaSpoiler": false
+              "name": "Human Experimentation",
+              "isMediaSpoiler": true
             },
             {
-              "name": "Body Horror",
+              "name": "Food",
               "isMediaSpoiler": false
             },
             {
@@ -1042,15 +1038,11 @@
               "isMediaSpoiler": true
             },
             {
+              "name": "Body Horror",
+              "isMediaSpoiler": false
+            },
+            {
               "name": "Demons",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Twins",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Fishing",
               "isMediaSpoiler": false
             },
             {
@@ -1059,6 +1051,14 @@
             },
             {
               "name": "Pirates",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Fishing",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Twins",
               "isMediaSpoiler": false
             }
           ],
@@ -1126,8 +1126,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/189123-aGJ7pIDUo2Xs.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1796542200,
-            "episode": 9
+            "airingAt": 1797147000,
+            "episode": 10
           },
           "isAdult": false,
           "genres": [
@@ -1157,11 +1157,11 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Iyashikei",
+              "name": "School",
               "isMediaSpoiler": false
             },
             {
-              "name": "School",
+              "name": "Iyashikei",
               "isMediaSpoiler": false
             },
             {
@@ -1399,23 +1399,11 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Mafia",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Crime",
-              "isMediaSpoiler": false
-            },
-            {
               "name": "Time Manipulation",
               "isMediaSpoiler": false
             },
             {
-              "name": "Twins",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Motorcycles",
+              "name": "Mafia",
               "isMediaSpoiler": false
             },
             {
@@ -1423,11 +1411,23 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Urban Fantasy",
+              "name": "Motorcycles",
               "isMediaSpoiler": false
             },
             {
               "name": "Revenge",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Urban Fantasy",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Twins",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Crime",
               "isMediaSpoiler": false
             }
           ],
@@ -1500,11 +1500,11 @@
           ],
           "tags": [
             {
-              "name": "Male Protagonist",
+              "name": "Magic",
               "isMediaSpoiler": false
             },
             {
-              "name": "Magic",
+              "name": "Male Protagonist",
               "isMediaSpoiler": false
             },
             {
@@ -1622,11 +1622,11 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Coming of Age",
+              "name": "Magic",
               "isMediaSpoiler": false
             },
             {
-              "name": "Magic",
+              "name": "Coming of Age",
               "isMediaSpoiler": false
             },
             {
@@ -1634,7 +1634,7 @@
               "isMediaSpoiler": true
             }
           ],
-          "averageScore": 75,
+          "averageScore": 76,
           "studios": {
             "nodes": [
               {
@@ -1699,11 +1699,15 @@
               "isMediaSpoiler": false
             },
             {
+              "name": "Magic",
+              "isMediaSpoiler": false
+            },
+            {
               "name": "Age Regression",
               "isMediaSpoiler": false
             },
             {
-              "name": "Magic",
+              "name": "Boarding School",
               "isMediaSpoiler": false
             },
             {
@@ -1715,15 +1719,15 @@
               "isMediaSpoiler": false
             },
             {
+              "name": "Primarily Female Cast",
+              "isMediaSpoiler": false
+            },
+            {
               "name": "Ojou-sama",
               "isMediaSpoiler": false
             },
             {
-              "name": "Acting",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Boarding School",
+              "name": "School",
               "isMediaSpoiler": false
             },
             {
@@ -1735,7 +1739,7 @@
               "isMediaSpoiler": true
             },
             {
-              "name": "Primarily Female Cast",
+              "name": "Acting",
               "isMediaSpoiler": false
             },
             {
@@ -1751,7 +1755,7 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Circus",
+              "name": "CGI",
               "isMediaSpoiler": false
             },
             {
@@ -1763,16 +1767,12 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "School",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "CGI",
-              "isMediaSpoiler": false
-            },
-            {
               "name": "LGBTQ+ Themes",
               "isMediaSpoiler": true
+            },
+            {
+              "name": "Circus",
+              "isMediaSpoiler": false
             }
           ],
           "averageScore": 74,
@@ -1848,7 +1848,7 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Politics",
+              "name": "Historical",
               "isMediaSpoiler": false
             },
             {
@@ -1856,11 +1856,11 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Ancient China",
+              "name": "Politics",
               "isMediaSpoiler": false
             },
             {
-              "name": "Historical",
+              "name": "Ancient China",
               "isMediaSpoiler": false
             }
           ],
@@ -1913,8 +1913,8 @@
           },
           "bannerImage": null,
           "nextAiringEpisode": {
-            "airingAt": 1796560200,
-            "episode": 10
+            "airingAt": 1797165000,
+            "episode": 11
           },
           "isAdult": false,
           "genres": [
@@ -2023,8 +2023,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/206814-ARuwrZJAGONN.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1796566500,
-            "episode": 9
+            "airingAt": 1797171300,
+            "episode": 10
           },
           "isAdult": false,
           "genres": [
@@ -2062,11 +2062,11 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Angels",
+              "name": "Space",
               "isMediaSpoiler": false
             },
             {
-              "name": "Space",
+              "name": "Angels",
               "isMediaSpoiler": false
             },
             {
@@ -2127,8 +2127,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/208025-s7hcRQO7kwmH.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1796574000,
-            "episode": 10
+            "airingAt": 1797178800,
+            "episode": 11
           },
           "isAdult": false,
           "genres": [
@@ -2151,10 +2151,6 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Female Protagonist",
-              "isMediaSpoiler": false
-            },
-            {
               "name": "Male Protagonist",
               "isMediaSpoiler": false
             },
@@ -2163,15 +2159,19 @@
               "isMediaSpoiler": false
             },
             {
+              "name": "Primarily Female Cast",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Female Protagonist",
+              "isMediaSpoiler": false
+            },
+            {
               "name": "Monster Girl",
               "isMediaSpoiler": false
             },
             {
               "name": "Interspecies",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Primarily Female Cast",
               "isMediaSpoiler": false
             },
             {
@@ -2195,11 +2195,11 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Elf",
+              "name": "Boobjob",
               "isMediaSpoiler": false
             },
             {
-              "name": "Boobjob",
+              "name": "Fellatio",
               "isMediaSpoiler": false
             },
             {
@@ -2211,7 +2211,7 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Fellatio",
+              "name": "Elf",
               "isMediaSpoiler": false
             },
             {
@@ -2270,8 +2270,8 @@
           },
           "bannerImage": null,
           "nextAiringEpisode": {
-            "airingAt": 1796567400,
-            "episode": 11
+            "airingAt": 1797172200,
+            "episode": 12
           },
           "isAdult": false,
           "genres": [
@@ -2288,12 +2288,24 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Yandere",
-              "isMediaSpoiler": true
+              "name": "Magic",
+              "isMediaSpoiler": false
             },
             {
-              "name": "Medieval",
+              "name": "Swordplay",
               "isMediaSpoiler": false
+            },
+            {
+              "name": "Male Protagonist",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Female Protagonist",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Yandere",
+              "isMediaSpoiler": true
             },
             {
               "name": "Reincarnation",
@@ -2304,15 +2316,7 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Orphan",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Female Protagonist",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Male Protagonist",
+              "name": "Heterosexual",
               "isMediaSpoiler": false
             },
             {
@@ -2320,15 +2324,11 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Heterosexual",
+              "name": "Orphan",
               "isMediaSpoiler": false
             },
             {
-              "name": "Magic",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Swordplay",
+              "name": "Medieval",
               "isMediaSpoiler": false
             }
           ],
@@ -2438,7 +2438,7 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Bullying",
+              "name": "Super Power",
               "isMediaSpoiler": false
             },
             {
@@ -2446,7 +2446,7 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Super Power",
+              "name": "Bullying",
               "isMediaSpoiler": false
             },
             {
@@ -2493,102 +2493,6 @@
           "descriptionTr": "<p>If there's one thing you can never have enough of in a world of RPG-style swords and sorcery, it's magic points! Whether you're fueling spells, techniques, or showing off an incredible ability, you've gotta spend those points to do real damage. But what if you run out?<br />\n<br><br><br />\nLent is part of the up-and-coming party known as the “Skypiercers,” and thanks to his unique Gift, he can loan massive amounts of magic to others. No MP? No problem with Lent around! Except, now that his companions have become formidable heroes (thanks to his skill), his usefulness is questioned. Kicked out of the group, Lent is furious…until he discovers a hidden power to his Gift. Now, with his adorably devious fairy partner, he's going to claw back every last scrap of magic from his former party—with interest!<br><br><br />\n(Source: Seven Seas Entertainment)</p>"
         },
         {
-          "id": 191788,
-          "title": {
-            "romaji": "Aoashi 2nd Season",
-            "english": "Aoashi Season 2",
-            "native": "アオアシ 第2期"
-          },
-          "synonyms": [
-            "AOASHI แข้งเด็กหัวใจนักสู้ ซีซัน 2"
-          ],
-          "startDate": {
-            "year": 2026,
-            "month": 10,
-            "day": 4
-          },
-          "coverImage": {
-            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx191788-XC6F24LdX6a4.jpg",
-            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191788-XC6F24LdX6a4.jpg"
-          },
-          "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/191788-tyhsHpXeF26X.jpg",
-          "nextAiringEpisode": {
-            "airingAt": 1796544000,
-            "episode": 10
-          },
-          "isAdult": false,
-          "genres": [
-            "Sports"
-          ],
-          "tags": [
-            {
-              "name": "Football",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Seinen",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Male Protagonist",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Ensemble Cast",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Primarily Male Cast",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Primarily Teen Cast",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Coming of Age",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "CGI",
-              "isMediaSpoiler": false
-            }
-          ],
-          "averageScore": 82,
-          "studios": {
-            "nodes": [
-              {
-                "name": "TMS Entertainment"
-              }
-            ]
-          },
-          "description": "<p>Aoi Ashito’s game has now earned him a spot on the A team, but he is quickly overwhelmed by his harsh new reality. Surrounded by elite players like Kuribayashi and Akutsu, practices are just as merciless as the matches. In this U-18 Premier League of powerhouse talent, Ashito must evolve or be crushed, if he’s ever to be acknowledged.<br />\n<br><br><br />\n(Source: Crunchyroll)</p>",
-          "externalLinks": [
-            {
-              "site": "Twitter",
-              "url": "https://x.com/aoashi_pr"
-            },
-            {
-              "site": "Official Site",
-              "url": "https://aoashi-pr.com/"
-            },
-            {
-              "site": "Crunchyroll",
-              "url": "https://www.crunchyroll.com/aoashi"
-            },
-            {
-              "site": "YouTube",
-              "url": "https://www.youtube.com/playlist?list=PLYavYYpKm3cc"
-            },
-            {
-              "site": "iQ",
-              "url": "https://www.iq.com/album/1627dg47zxl"
-            }
-          ],
-          "isMyList": false,
-          "descriptionTr": "<p>Aoi Ashito’s game has now earned him a spot on the A team, but he is quickly overwhelmed by his harsh new reality. Surrounded by elite players like Kuribayashi and Akutsu, practices are just as merciless as the matches. In this U-18 Premier League of powerhouse talent, Ashito must evolve or be crushed, if he’s ever to be acknowledged.<br />\n<br><br><br />\n(Source: Crunchyroll)</p>"
-        },
-        {
           "id": 169581,
           "title": {
             "romaji": "Magical★Explorer: Eroge no Yuujin Chara ni Tensei Shitakedo, Game Chishiki Tsukatte Jiyuu ni Ikiru",
@@ -2629,15 +2533,11 @@
               "isMediaSpoiler": false
             },
             {
+              "name": "Slapstick",
+              "isMediaSpoiler": false
+            },
+            {
               "name": "Reincarnation",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Magic",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Female Harem",
               "isMediaSpoiler": false
             },
             {
@@ -2645,7 +2545,11 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Slapstick",
+              "name": "Female Harem",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Magic",
               "isMediaSpoiler": false
             },
             {
@@ -2653,11 +2557,19 @@
               "isMediaSpoiler": false
             },
             {
+              "name": "School",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Parody",
+              "isMediaSpoiler": false
+            },
+            {
               "name": "Nudity",
               "isMediaSpoiler": false
             },
             {
-              "name": "School",
+              "name": "Elf",
               "isMediaSpoiler": false
             },
             {
@@ -2666,10 +2578,6 @@
             },
             {
               "name": "Angels",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Elf",
               "isMediaSpoiler": false
             },
             {
@@ -2685,10 +2593,6 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Seinen",
-              "isMediaSpoiler": false
-            },
-            {
               "name": "Urban Fantasy",
               "isMediaSpoiler": false
             },
@@ -2701,11 +2605,11 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Karuta",
+              "name": "Seinen",
               "isMediaSpoiler": false
             },
             {
-              "name": "Parody",
+              "name": "Karuta",
               "isMediaSpoiler": false
             }
           ],
@@ -2734,6 +2638,102 @@
           ],
           "isMyList": false,
           "descriptionTr": "<p>Few titles are more revered among horndogs-(ahem) connoisseurs of Japanese erotic video games-than Magical Explorer. One day, our smut-loving hero wakes up to find he has been reincarnated into the body of the game’s dreamboat protagonist! Or rather, his hapless comic-relief best friend, Kousuke Takioto. But with his unparalleled knowledge of Magical Explorer and Kousuke’s unorthodox abilities (a scarf that doubles as a fist?), our hero vows to turn the game’s unluckiest loser into its mightiest heartthrob. In this world, nothing is out of reach when you’ve got the know-how!<br />\n<br><br><br />\n(Source: Yen Press)<br />\n<br><br><br />\n<i>Note: Each episode streamed 1 week early on ABEMA and d anime store. The original TV broadcast started on October 4th, 2026.<i></p>"
+        },
+        {
+          "id": 191788,
+          "title": {
+            "romaji": "Aoashi 2nd Season",
+            "english": "Aoashi Season 2",
+            "native": "アオアシ 第2期"
+          },
+          "synonyms": [
+            "AOASHI แข้งเด็กหัวใจนักสู้ ซีซัน 2"
+          ],
+          "startDate": {
+            "year": 2026,
+            "month": 10,
+            "day": 4
+          },
+          "coverImage": {
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx191788-XC6F24LdX6a4.jpg",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191788-XC6F24LdX6a4.jpg"
+          },
+          "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/191788-tyhsHpXeF26X.jpg",
+          "nextAiringEpisode": {
+            "airingAt": 1797148800,
+            "episode": 11
+          },
+          "isAdult": false,
+          "genres": [
+            "Sports"
+          ],
+          "tags": [
+            {
+              "name": "Football",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Seinen",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Male Protagonist",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Primarily Male Cast",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Coming of Age",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Ensemble Cast",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Primarily Teen Cast",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "CGI",
+              "isMediaSpoiler": false
+            }
+          ],
+          "averageScore": 82,
+          "studios": {
+            "nodes": [
+              {
+                "name": "TMS Entertainment"
+              }
+            ]
+          },
+          "description": "<p>Aoi Ashito’s game has now earned him a spot on the A team, but he is quickly overwhelmed by his harsh new reality. Surrounded by elite players like Kuribayashi and Akutsu, practices are just as merciless as the matches. In this U-18 Premier League of powerhouse talent, Ashito must evolve or be crushed, if he’s ever to be acknowledged.<br />\n<br><br><br />\n(Source: Crunchyroll)</p>",
+          "externalLinks": [
+            {
+              "site": "Twitter",
+              "url": "https://x.com/aoashi_pr"
+            },
+            {
+              "site": "Official Site",
+              "url": "https://aoashi-pr.com/"
+            },
+            {
+              "site": "Crunchyroll",
+              "url": "https://www.crunchyroll.com/aoashi"
+            },
+            {
+              "site": "YouTube",
+              "url": "https://www.youtube.com/playlist?list=PLYavYYpKm3cc"
+            },
+            {
+              "site": "iQ",
+              "url": "https://www.iq.com/album/1627dg47zxl"
+            }
+          ],
+          "isMyList": false,
+          "descriptionTr": "<p>Aoi Ashito’s game has now earned him a spot on the A team, but he is quickly overwhelmed by his harsh new reality. Surrounded by elite players like Kuribayashi and Akutsu, practices are just as merciless as the matches. In this U-18 Premier League of powerhouse talent, Ashito must evolve or be crushed, if he’s ever to be acknowledged.<br />\n<br><br><br />\n(Source: Crunchyroll)</p>"
         },
         {
           "id": 152677,
@@ -2785,31 +2785,15 @@
               "isMediaSpoiler": false
             },
             {
+              "name": "Female Protagonist",
+              "isMediaSpoiler": false
+            },
+            {
               "name": "Aliens",
               "isMediaSpoiler": false
             },
             {
               "name": "Dissociative Identities",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Female Protagonist",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Human Experimentation",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Body Horror",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Orphan",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Shapeshifting",
               "isMediaSpoiler": true
             },
             {
@@ -2821,11 +2805,27 @@
               "isMediaSpoiler": false
             },
             {
+              "name": "Fugitive",
+              "isMediaSpoiler": true
+            },
+            {
               "name": "Assassins",
               "isMediaSpoiler": true
             },
             {
-              "name": "Fugitive",
+              "name": "Body Horror",
+              "isMediaSpoiler": true
+            },
+            {
+              "name": "Shapeshifting",
+              "isMediaSpoiler": true
+            },
+            {
+              "name": "Orphan",
+              "isMediaSpoiler": true
+            },
+            {
+              "name": "Human Experimentation",
               "isMediaSpoiler": true
             }
           ],
@@ -2877,8 +2877,8 @@
           },
           "bannerImage": null,
           "nextAiringEpisode": {
-            "airingAt": 1796567400,
-            "episode": 9
+            "airingAt": 1797172200,
+            "episode": 10
           },
           "isAdult": false,
           "genres": [
@@ -3005,12 +3005,24 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Desert",
+              "name": "Demons",
               "isMediaSpoiler": false
             },
             {
-              "name": "Demons",
+              "name": "Vampire",
               "isMediaSpoiler": false
+            },
+            {
+              "name": "Kemonomimi",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Centaur",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Dinosaurs",
+              "isMediaSpoiler": true
             },
             {
               "name": "Shapeshifting",
@@ -3021,23 +3033,11 @@
               "isMediaSpoiler": true
             },
             {
-              "name": "Dinosaurs",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Centaur",
+              "name": "Desert",
               "isMediaSpoiler": false
             },
             {
               "name": "Fairy",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Vampire",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Kemonomimi",
               "isMediaSpoiler": false
             }
           ],
@@ -3121,12 +3121,12 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Food",
-              "isMediaSpoiler": false
-            },
-            {
               "name": "Love Triangle",
               "isMediaSpoiler": true
+            },
+            {
+              "name": "Food",
+              "isMediaSpoiler": false
             },
             {
               "name": "Work",
@@ -3224,11 +3224,11 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Reincarnation",
+              "name": "Female Harem",
               "isMediaSpoiler": false
             },
             {
-              "name": "Female Harem",
+              "name": "Reincarnation",
               "isMediaSpoiler": false
             },
             {
@@ -3289,6 +3289,171 @@
           ],
           "isMyList": false,
           "descriptionTr": "<p>Office worker Akira Yagami’s altruistic nature usually gets him the short end of the stick. When he dies after saving a kid from oncoming traffic...he reincarnates in another world as a goblin?! Normally, goblins only live for seven days, but Akira’s newfound powers let him defy the species’ normal life span...and are the key to his path to becoming the strongest goblin ever!<br />\n<br><br><br />\n(Source: Yen Press)<br><br></p>\n<p><i>Note: Tensei Goblin Dakedo Shitsumon Aru? is streaming 1 week in advance of the TV broadcast on ABEMA and Prime Video beginning with episode 2 on October 5th, 2026</i></p>"
+        },
+        {
+          "id": 211778,
+          "title": {
+            "romaji": "Sekai Saikyou no Majo, Hajimemashita",
+            "english": "The World's Strongest Witch",
+            "native": "世界最強の魔女、始めました"
+          },
+          "synonyms": [
+            "Sekai Saikyou no Majo, Hajimemashita: Watashi dake \"Kouryaku Site\" wo Mireru Sekai de Jiyuu ni Ikimasu",
+            "世界最強の魔女、始めました　～私だけ『攻略サイト』を見れる世界で自由に生きます～",
+            "Sekamajo",
+            "せかまじょ",
+            "แม่มดสุดแกร่งแห่งปฐพี ออกโรงแล้วค่ะ"
+          ],
+          "startDate": {
+            "year": 2026,
+            "month": 10,
+            "day": 7
+          },
+          "coverImage": {
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211778-0MXK5HqVFBYH.jpg",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211778-0MXK5HqVFBYH.jpg"
+          },
+          "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/211778-ZbXEhqfFkj62.jpg",
+          "nextAiringEpisode": {
+            "airingAt": 1796821200,
+            "episode": 10
+          },
+          "isAdult": false,
+          "genres": [
+            "Action",
+            "Comedy",
+            "Fantasy"
+          ],
+          "tags": [
+            {
+              "name": "Cute Girls Doing Cute Things",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Meta",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Primarily Female Cast",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Female Protagonist",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Virtual World",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Travel",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Parody",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Magic",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Medieval",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Dragons",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Cult",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Elf",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Dungeon",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Clone",
+              "isMediaSpoiler": true
+            },
+            {
+              "name": "Coastal",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Estranged Family",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Shounen",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Witch",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Fishing",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Gods",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Pandemic",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Religion",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Spearplay",
+              "isMediaSpoiler": false
+            }
+          ],
+          "averageScore": 70,
+          "studios": {
+            "nodes": [
+              {
+                "name": "Bridge"
+              },
+              {
+                "name": "Aisle"
+              }
+            ]
+          },
+          "description": "<p>After using her SSS-Rank skill, Internet, to crush her former family’s ambitions, Lorna is free to travel the world. Her next stop is the port town of Aquas, where she hopes to see the sights and chow down on some fresh seafood. But when she arrives, the place is on the brink of destruction thanks to a certain Weekly Quest… Good thing Lorna has the gods on her side!<br />\n<br><br><br />\n(Source: Crunchyroll)</p>",
+          "externalLinks": [
+            {
+              "site": "Official Site",
+              "url": "https://sekamajo-anime.com/"
+            },
+            {
+              "site": "Twitter",
+              "url": "https://x.com/sekamajo_anime"
+            },
+            {
+              "site": "Crunchyroll",
+              "url": "https://www.crunchyroll.com/series/GT00384009/the-worlds-strongest-witch"
+            },
+            {
+              "site": "Bilibili TV",
+              "url": "https://www.bilibili.tv/en/media/2432827"
+            },
+            {
+              "site": "YouTube",
+              "url": "https://www.youtube.com/playlist?list=PLLJ_VmZxSJuY"
+            }
+          ],
+          "isMyList": false,
+          "descriptionTr": "<p>After using her SSS-Rank skill, Internet, to crush her former family’s ambitions, Lorna is free to travel the world. Her next stop is the port town of Aquas, where she hopes to see the sights and chow down on some fresh seafood. But when she arrives, the place is on the brink of destruction thanks to a certain Weekly Quest… Good thing Lorna has the gods on her side!<br />\n<br><br><br />\n(Source: Crunchyroll)</p>"
         },
         {
           "id": 204011,
@@ -3389,171 +3554,6 @@
           "descriptionTr": "<p>One day, high schooler Ageha Yoshina picks up a mysterious “red phone card” left behind in a public telephone booth.<br />\nA few days later, his childhood friend and classmate, Sakurako Amamiya—who possessed the same card—suddenly vanishes without a trace. In search of her, Ageha finds himself drawn into the rumors surrounding a nationwide string of mysterious disappearances, said to be the work of a secret organization known only as “Psyren.”<br><br><br />\nWhen he accesses the group, a deadly game begins—one that will change his fate forever.<br />\n<br><br><br />\n(Source: PSYЯEN Official Site)</p>"
         },
         {
-          "id": 211778,
-          "title": {
-            "romaji": "Sekai Saikyou no Majo, Hajimemashita",
-            "english": "The World's Strongest Witch",
-            "native": "世界最強の魔女、始めました"
-          },
-          "synonyms": [
-            "Sekai Saikyou no Majo, Hajimemashita: Watashi dake \"Kouryaku Site\" wo Mireru Sekai de Jiyuu ni Ikimasu",
-            "世界最強の魔女、始めました　～私だけ『攻略サイト』を見れる世界で自由に生きます～",
-            "Sekamajo",
-            "せかまじょ",
-            "แม่มดสุดแกร่งแห่งปฐพี ออกโรงแล้วค่ะ"
-          ],
-          "startDate": {
-            "year": 2026,
-            "month": 10,
-            "day": 7
-          },
-          "coverImage": {
-            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211778-0MXK5HqVFBYH.jpg",
-            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211778-0MXK5HqVFBYH.jpg"
-          },
-          "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/211778-ZbXEhqfFkj62.jpg",
-          "nextAiringEpisode": {
-            "airingAt": 1796821200,
-            "episode": 10
-          },
-          "isAdult": false,
-          "genres": [
-            "Action",
-            "Comedy",
-            "Fantasy"
-          ],
-          "tags": [
-            {
-              "name": "Cute Girls Doing Cute Things",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Meta",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Female Protagonist",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Virtual World",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Travel",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Primarily Female Cast",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Parody",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Magic",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Medieval",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Estranged Family",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Dungeon",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Elf",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Coastal",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Cult",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Dragons",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Clone",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Shounen",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Gods",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Witch",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Pandemic",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Religion",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Fishing",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Spearplay",
-              "isMediaSpoiler": false
-            }
-          ],
-          "averageScore": 70,
-          "studios": {
-            "nodes": [
-              {
-                "name": "Bridge"
-              },
-              {
-                "name": "Aisle"
-              }
-            ]
-          },
-          "description": "<p>After using her SSS-Rank skill, Internet, to crush her former family’s ambitions, Lorna is free to travel the world. Her next stop is the port town of Aquas, where she hopes to see the sights and chow down on some fresh seafood. But when she arrives, the place is on the brink of destruction thanks to a certain Weekly Quest… Good thing Lorna has the gods on her side!<br />\n<br><br><br />\n(Source: Crunchyroll)</p>",
-          "externalLinks": [
-            {
-              "site": "Official Site",
-              "url": "https://sekamajo-anime.com/"
-            },
-            {
-              "site": "Twitter",
-              "url": "https://x.com/sekamajo_anime"
-            },
-            {
-              "site": "Crunchyroll",
-              "url": "https://www.crunchyroll.com/series/GT00384009/the-worlds-strongest-witch"
-            },
-            {
-              "site": "Bilibili TV",
-              "url": "https://www.bilibili.tv/en/media/2432827"
-            },
-            {
-              "site": "YouTube",
-              "url": "https://www.youtube.com/playlist?list=PLLJ_VmZxSJuY"
-            }
-          ],
-          "isMyList": false,
-          "descriptionTr": "<p>After using her SSS-Rank skill, Internet, to crush her former family’s ambitions, Lorna is free to travel the world. Her next stop is the port town of Aquas, where she hopes to see the sights and chow down on some fresh seafood. But when she arrives, the place is on the brink of destruction thanks to a certain Weekly Quest… Good thing Lorna has the gods on her side!<br />\n<br><br><br />\n(Source: Crunchyroll)</p>"
-        },
-        {
           "id": 212503,
           "title": {
             "romaji": "Hyouken no Majutsushi ga Sekai wo Suberu II",
@@ -3610,7 +3610,7 @@
               "isMediaSpoiler": false
             }
           ],
-          "averageScore": 66,
+          "averageScore": 65,
           "studios": {
             "nodes": [
               {
@@ -3682,11 +3682,11 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Revenge",
+              "name": "Male Protagonist",
               "isMediaSpoiler": false
             },
             {
-              "name": "Male Protagonist",
+              "name": "Revenge",
               "isMediaSpoiler": false
             },
             {
@@ -3819,12 +3819,12 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Villainess",
-              "isMediaSpoiler": false
-            },
-            {
               "name": "Conspiracy",
               "isMediaSpoiler": true
+            },
+            {
+              "name": "Villainess",
+              "isMediaSpoiler": false
             },
             {
               "name": "Economics",
@@ -3843,7 +3843,7 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Survival",
+              "name": "Magic",
               "isMediaSpoiler": false
             },
             {
@@ -3851,7 +3851,7 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Magic",
+              "name": "Survival",
               "isMediaSpoiler": false
             },
             {
@@ -3955,11 +3955,11 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Creature Taming",
+              "name": "Primarily Male Cast",
               "isMediaSpoiler": false
             },
             {
-              "name": "Primarily Male Cast",
+              "name": "Creature Taming",
               "isMediaSpoiler": false
             }
           ],
@@ -4147,11 +4147,11 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Curses",
+              "name": "Magic",
               "isMediaSpoiler": false
             },
             {
-              "name": "Magic",
+              "name": "Curses",
               "isMediaSpoiler": false
             },
             {
@@ -4159,11 +4159,11 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Orphan",
+              "name": "Gore",
               "isMediaSpoiler": false
             },
             {
-              "name": "Gore",
+              "name": "Orphan",
               "isMediaSpoiler": false
             }
           ],
@@ -4243,15 +4243,11 @@
               "isMediaSpoiler": false
             },
             {
+              "name": "Male Protagonist",
+              "isMediaSpoiler": false
+            },
+            {
               "name": "Slapstick",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Curses",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Mixed Gender Harem",
               "isMediaSpoiler": false
             },
             {
@@ -4259,7 +4255,11 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Male Protagonist",
+              "name": "Mixed Gender Harem",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Curses",
               "isMediaSpoiler": false
             },
             {
@@ -4283,11 +4283,7 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Cohabitation",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Animals",
+              "name": "Episodic",
               "isMediaSpoiler": false
             },
             {
@@ -4295,7 +4291,7 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Episodic",
+              "name": "Animals",
               "isMediaSpoiler": false
             },
             {
@@ -4303,15 +4299,19 @@
               "isMediaSpoiler": true
             },
             {
+              "name": "Cohabitation",
+              "isMediaSpoiler": false
+            },
+            {
               "name": "Food",
               "isMediaSpoiler": false
             },
             {
-              "name": "Acrobatics",
+              "name": "Crossdressing",
               "isMediaSpoiler": false
             },
             {
-              "name": "Crossdressing",
+              "name": "Acrobatics",
               "isMediaSpoiler": false
             }
           ],
@@ -4405,7 +4405,7 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Crime",
+              "name": "Gore",
               "isMediaSpoiler": false
             },
             {
@@ -4413,7 +4413,7 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Gore",
+              "name": "Crime",
               "isMediaSpoiler": false
             },
             {
@@ -4421,7 +4421,7 @@
               "isMediaSpoiler": false
             }
           ],
-          "averageScore": 67,
+          "averageScore": 66,
           "studios": {
             "nodes": [
               {
@@ -4485,15 +4485,15 @@
               "isMediaSpoiler": false
             },
             {
+              "name": "School",
+              "isMediaSpoiler": false
+            },
+            {
               "name": "Primarily Female Cast",
               "isMediaSpoiler": false
             },
             {
               "name": "Primarily Teen Cast",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "School",
               "isMediaSpoiler": false
             },
             {
@@ -4509,11 +4509,7 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Urban",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Writing",
+              "name": "Love Triangle",
               "isMediaSpoiler": false
             },
             {
@@ -4521,7 +4517,11 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Love Triangle",
+              "name": "Writing",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Urban",
               "isMediaSpoiler": false
             },
             {
@@ -4595,27 +4595,7 @@
           ],
           "tags": [
             {
-              "name": "Urban Fantasy",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Crossover",
-              "isMediaSpoiler": true
-            },
-            {
               "name": "Magic",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Death Game",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Medieval",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Dragons",
               "isMediaSpoiler": false
             },
             {
@@ -4623,15 +4603,31 @@
               "isMediaSpoiler": false
             },
             {
+              "name": "Crossover",
+              "isMediaSpoiler": true
+            },
+            {
+              "name": "Dragons",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Urban Fantasy",
+              "isMediaSpoiler": false
+            },
+            {
               "name": "Urban",
               "isMediaSpoiler": false
+            },
+            {
+              "name": "Death Game",
+              "isMediaSpoiler": true
             },
             {
               "name": "Proxy Battle",
               "isMediaSpoiler": true
             },
             {
-              "name": "Animals",
+              "name": "Medieval",
               "isMediaSpoiler": false
             },
             {
@@ -4643,6 +4639,10 @@
               "isMediaSpoiler": true
             },
             {
+              "name": "Animals",
+              "isMediaSpoiler": false
+            },
+            {
               "name": "Conspiracy",
               "isMediaSpoiler": true
             },
@@ -4651,11 +4651,19 @@
               "isMediaSpoiler": true
             },
             {
-              "name": "Isekai",
+              "name": "Female Harem",
               "isMediaSpoiler": false
             },
             {
               "name": "Politics",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Isekai",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Language Barrier",
               "isMediaSpoiler": false
             },
             {
@@ -4665,14 +4673,6 @@
             {
               "name": "Estranged Family",
               "isMediaSpoiler": true
-            },
-            {
-              "name": "Language Barrier",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Female Harem",
-              "isMediaSpoiler": false
             },
             {
               "name": "Demons",
@@ -4742,8 +4742,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/200455-rlIXyuk0jHE3.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1796567400,
-            "episode": 10
+            "airingAt": 1797172200,
+            "episode": 11
           },
           "isAdult": false,
           "genres": [
@@ -4757,11 +4757,11 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Isekai",
+              "name": "Reincarnation",
               "isMediaSpoiler": false
             },
             {
-              "name": "Reincarnation",
+              "name": "Isekai",
               "isMediaSpoiler": false
             },
             {
@@ -4830,8 +4830,8 @@
           },
           "bannerImage": null,
           "nextAiringEpisode": {
-            "airingAt": 1796573100,
-            "episode": 10
+            "airingAt": 1797177900,
+            "episode": 11
           },
           "isAdult": false,
           "genres": [
@@ -4857,19 +4857,19 @@
               "isMediaSpoiler": true
             },
             {
-              "name": "Female Protagonist",
-              "isMediaSpoiler": false
-            },
-            {
               "name": "Male Protagonist",
               "isMediaSpoiler": false
             },
             {
-              "name": "Episodic",
+              "name": "Female Protagonist",
               "isMediaSpoiler": false
             },
             {
               "name": "Love Triangle",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Episodic",
               "isMediaSpoiler": false
             },
             {
@@ -4889,20 +4889,12 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Handjob",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Fellatio",
-              "isMediaSpoiler": false
-            },
-            {
               "name": "Defloration",
               "isMediaSpoiler": true
             },
             {
-              "name": "Virginity",
-              "isMediaSpoiler": true
+              "name": "Fellatio",
+              "isMediaSpoiler": false
             },
             {
               "name": "Cunnilingus",
@@ -4911,6 +4903,14 @@
             {
               "name": "Large Breasts",
               "isMediaSpoiler": false
+            },
+            {
+              "name": "Handjob",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Virginity",
+              "isMediaSpoiler": true
             },
             {
               "name": "Fingering",
@@ -4994,15 +4994,15 @@
               "isMediaSpoiler": false
             },
             {
+              "name": "CGI",
+              "isMediaSpoiler": false
+            },
+            {
               "name": "Urban Fantasy",
               "isMediaSpoiler": false
             },
             {
               "name": "Death Game",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "CGI",
               "isMediaSpoiler": false
             },
             {
@@ -5090,10 +5090,6 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Tomboy",
-              "isMediaSpoiler": false
-            },
-            {
               "name": "Magic",
               "isMediaSpoiler": false
             },
@@ -5102,15 +5098,19 @@
               "isMediaSpoiler": true
             },
             {
-              "name": "Super Robot",
-              "isMediaSpoiler": false
-            },
-            {
               "name": "Henshin",
               "isMediaSpoiler": false
             },
             {
+              "name": "Super Robot",
+              "isMediaSpoiler": false
+            },
+            {
               "name": "Chibi",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Tomboy",
               "isMediaSpoiler": false
             },
             {
@@ -5212,11 +5212,11 @@
           ],
           "tags": [
             {
-              "name": "Zombie",
+              "name": "Post-Apocalyptic",
               "isMediaSpoiler": false
             },
             {
-              "name": "Post-Apocalyptic",
+              "name": "Zombie",
               "isMediaSpoiler": false
             },
             {
@@ -5337,8 +5337,8 @@
           },
           "bannerImage": null,
           "nextAiringEpisode": {
-            "airingAt": 1796544000,
-            "episode": 9
+            "airingAt": 1797148800,
+            "episode": 10
           },
           "isAdult": false,
           "genres": [
@@ -5348,11 +5348,11 @@
           ],
           "tags": [
             {
-              "name": "Espionage",
+              "name": "Family Life",
               "isMediaSpoiler": false
             },
             {
-              "name": "Family Life",
+              "name": "Espionage",
               "isMediaSpoiler": false
             },
             {
@@ -5519,8 +5519,8 @@
           },
           "bannerImage": null,
           "nextAiringEpisode": {
-            "airingAt": 1796565600,
-            "episode": 10
+            "airingAt": 1797170400,
+            "episode": 11
           },
           "isAdult": false,
           "genres": [
@@ -5537,7 +5537,7 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Body Horror",
+              "name": "Dystopian",
               "isMediaSpoiler": false
             },
             {
@@ -5545,15 +5545,15 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Dystopian",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Assassins",
+              "name": "Body Horror",
               "isMediaSpoiler": false
             },
             {
               "name": "Super Power",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Assassins",
               "isMediaSpoiler": false
             },
             {
@@ -5608,117 +5608,6 @@
           "descriptionTr": "<p>Shizuka takes on the most dangerous of assassin jobs, but she's not the one doing the killing. Rather, it's her brother, Nagi, a strong assassin who took a bullet to protect his sister, leaving him in a comatose state and having to use a wheelchair. However, Shizuka has figured out the key to waking her brother up: he must be faced with killing intent! Thus begins a violent journey of recovery, battling the most dangerous foes!<br />\n<br><br><br />\n(Source: Kodansha USA)</p>"
         },
         {
-          "id": 206774,
-          "title": {
-            "romaji": "Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onnanoko wo Ippai Click Shimasu",
-            "english": "Now That I Can Control Reality With A Mouse Cursor, I'm Gonna Click Away On The Girls!",
-            "native": "マウスカーソルで現実を操作できるようになったので、女の子をいっぱいクリックしまーす"
-          },
-          "synonyms": [
-            "Click Me All Over",
-            "Mouse Cursor, I'm Gonna Click Away On The Girls!"
-          ],
-          "startDate": {
-            "year": 2026,
-            "month": 10,
-            "day": 5
-          },
-          "coverImage": {
-            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206774-gXVdrySlLY6y.jpg",
-            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206774-gXVdrySlLY6y.jpg"
-          },
-          "bannerImage": null,
-          "nextAiringEpisode": {
-            "airingAt": 1796569200,
-            "episode": 8
-          },
-          "isAdult": false,
-          "genres": [
-            "Ecchi",
-            "Romance",
-            "Supernatural"
-          ],
-          "tags": [
-            {
-              "name": "Nudity",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Male Protagonist",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "School",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Female Harem",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Public Sex",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Super Power",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Primarily Female Cast",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Nakadashi",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Fellatio",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Virginity",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Handjob",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Facial",
-              "isMediaSpoiler": false
-            }
-          ],
-          "averageScore": 53,
-          "studios": {
-            "nodes": [
-              {
-                "name": "Studio Houkiboshi"
-              }
-            ]
-          },
-          "description": "<p>What if you could control reality with a mouse cursor?<br />\n<br><br><br />\nOne day during class, Takumi— an otaku — notices his mouse cursor has sprung out of the screen.<br />\n<br><br><br />\nPanicked, he asks his childhood friend Mone, sitting next to him, to take a look, only to be brushed off...<br />\n<br><br><br />\nOnce Takumi realizes he could actually control it himself, he uses the mouse cursor— visible only to him— to slip it in between Mone's clothes and starts clicking away...<br />\n<br><br><br />\nHere's Japan’s (probably) first new genre of romcom, &quot;Clicking Away at a Gyaru Who's Mean to Otakus with a Mouse Cursor&quot;!<br />\n<br><br><br />\n(Source: Official Site)<br />\n<br><br><br />\n<i>Note: Episode 1 receives an advanced distribution on AnimeFesta on September 11th, 2026. The start date reflects the start of the regular series broadcasting.</i></p>",
-          "externalLinks": [
-            {
-              "site": "Official Site",
-              "url": "https://maukuri.af-original.com/en"
-            },
-            {
-              "site": "OceanVeil",
-              "url": "https://oceanveil.net"
-            },
-            {
-              "site": "Official Site",
-              "url": "https://maukuri.af-original.com/"
-            },
-            {
-              "site": "Twitter",
-              "url": "https://x.com/af_originalMT"
-            }
-          ],
-          "isMyList": false,
-          "descriptionTr": "<p>What if you could control reality with a mouse cursor?<br />\n<br><br><br />\nOne day during class, Takumi— an otaku — notices his mouse cursor has sprung out of the screen.<br />\n<br><br><br />\nPanicked, he asks his childhood friend Mone, sitting next to him, to take a look, only to be brushed off...<br />\n<br><br><br />\nOnce Takumi realizes he could actually control it himself, he uses the mouse cursor— visible only to him— to slip it in between Mone's clothes and starts clicking away...<br />\n<br><br><br />\nHere's Japan’s (probably) first new genre of romcom, &quot;Clicking Away at a Gyaru Who's Mean to Otakus with a Mouse Cursor&quot;!<br />\n<br><br><br />\n(Source: Official Site)<br />\n<br><br><br />\n<i>Note: Episode 1 receives an advanced distribution on AnimeFesta on September 11th, 2026. The start date reflects the start of the regular series broadcasting.</i></p>"
-        },
-        {
           "id": 187316,
           "title": {
             "romaji": "Gensou Suikoden",
@@ -5758,11 +5647,11 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Super Power",
+              "name": "Swordplay",
               "isMediaSpoiler": false
             },
             {
-              "name": "Swordplay",
+              "name": "Super Power",
               "isMediaSpoiler": false
             },
             {
@@ -5867,19 +5756,15 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Crossdressing",
-              "isMediaSpoiler": false
-            },
-            {
               "name": "Politics",
               "isMediaSpoiler": false
             },
             {
-              "name": "Royal Affairs",
+              "name": "Crossdressing",
               "isMediaSpoiler": false
             },
             {
-              "name": "Female Protagonist",
+              "name": "Royal Affairs",
               "isMediaSpoiler": false
             },
             {
@@ -5888,6 +5773,10 @@
             },
             {
               "name": "Swordplay",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Female Protagonist",
               "isMediaSpoiler": false
             },
             {
@@ -5980,7 +5869,7 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Urban",
+              "name": "Parody",
               "isMediaSpoiler": false
             },
             {
@@ -5988,7 +5877,7 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Parody",
+              "name": "Urban",
               "isMediaSpoiler": false
             },
             {
@@ -6025,6 +5914,190 @@
           ],
           "isMyList": false,
           "descriptionTr": "<p>The ultimate police duo is here to keep the peace! Rookie officer Nao just joined the force. She’s got a black belt in judo and earned the nickname “Gorilla” for her insane strength. Then there’s her partner Chojo, who wields every psychic power imaginable. But for a guy who can read minds, he still can’t seem to read the room. Now, these two are taking on crime together in Chinjuku.<br />\n<br><br><br />\n(Source: Crunchyroll)</p>"
+        },
+        {
+          "id": 160803,
+          "title": {
+            "romaji": "Mahou Shoujo Ikusei Keikaku: restart",
+            "english": "MAGICAL GIRL RAISING PROJECT restart",
+            "native": "魔法少女育成計画 restart"
+          },
+          "synonyms": [
+            "まほいく",
+            "MahoIku"
+          ],
+          "startDate": {
+            "year": 2026,
+            "month": 10,
+            "day": 6
+          },
+          "coverImage": {
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx160803-Rcr3IvhE7q9c.png",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx160803-Rcr3IvhE7q9c.png"
+          },
+          "bannerImage": null,
+          "nextAiringEpisode": {
+            "airingAt": 1796662800,
+            "episode": 10
+          },
+          "isAdult": false,
+          "genres": [
+            "Action",
+            "Fantasy",
+            "Mahou Shoujo",
+            "Thriller"
+          ],
+          "tags": [
+            {
+              "name": "Magic",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Female Protagonist",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Primarily Female Cast",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Battle Royale",
+              "isMediaSpoiler": true
+            },
+            {
+              "name": "Virtual World",
+              "isMediaSpoiler": true
+            },
+            {
+              "name": "Death Game",
+              "isMediaSpoiler": true
+            },
+            {
+              "name": "Gore",
+              "isMediaSpoiler": true
+            },
+            {
+              "name": "Kuudere",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Urban Fantasy",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Tragedy",
+              "isMediaSpoiler": true
+            },
+            {
+              "name": "Memory Manipulation",
+              "isMediaSpoiler": true
+            },
+            {
+              "name": "Detective",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Isekai",
+              "isMediaSpoiler": true
+            },
+            {
+              "name": "Survival",
+              "isMediaSpoiler": true
+            },
+            {
+              "name": "Revenge",
+              "isMediaSpoiler": true
+            },
+            {
+              "name": "Spearplay",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Swordplay",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Crime",
+              "isMediaSpoiler": true
+            },
+            {
+              "name": "Super Power",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Henshin",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Ensemble Cast",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Guns",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Super Robot",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Tsundere",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Bullying",
+              "isMediaSpoiler": true
+            },
+            {
+              "name": "Maids",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Denpa",
+              "isMediaSpoiler": false
+            }
+          ],
+          "averageScore": 62,
+          "studios": {
+            "nodes": [
+              {
+                "name": "SynergySP"
+              }
+            ]
+          },
+          "description": "<p>Some magical girls fight. Others do not. Chosen by the mysterious Land of Magic, which exists unbeknownst to the rest of the world, magical girls are each granted a unique power. Pechka, whose magic makes food delicious, is forced to take part in a mysterious virtual game together with 16 unfamiliar magical girls, each with her own distinctive personality. It was supposed to be a safe training exercise designed to improve their magical abilities. But instead, it marks the beginning of a carefully orchestrated nightmare - a forbidden trial. A new Magical Girl Raising Project has begun.<br><br></p>\n<p>(Source: OceanVeil)</p>",
+          "externalLinks": [
+            {
+              "site": "Twitter",
+              "url": "https://twitter.com/mahoiku_anime"
+            },
+            {
+              "site": "Twitter",
+              "url": "https://twitter.com/monthlyMGRP"
+            },
+            {
+              "site": "Official Site",
+              "url": "https://mahoiku.com/anime/restart"
+            },
+            {
+              "site": "YouTube",
+              "url": "https://www.youtube.com/@mahoiku2official"
+            },
+            {
+              "site": "Twitter",
+              "url": "https://x.com/MGRP_PrjRestart"
+            },
+            {
+              "site": "OceanVeil",
+              "url": "https://oceanveil.net/anime_titles/544"
+            },
+            {
+              "site": "YouTube",
+              "url": "https://www.youtube.com/playlist?list=PLTPDFXU5mBC8"
+            }
+          ],
+          "isMyList": false,
+          "descriptionTr": "<p>Some magical girls fight. Others do not. Chosen by the mysterious Land of Magic, which exists unbeknownst to the rest of the world, magical girls are each granted a unique power. Pechka, whose magic makes food delicious, is forced to take part in a mysterious virtual game together with 16 unfamiliar magical girls, each with her own distinctive personality. It was supposed to be a safe training exercise designed to improve their magical abilities. But instead, it marks the beginning of a carefully orchestrated nightmare - a forbidden trial. A new Magical Girl Raising Project has begun.<br><br></p>\n<p>(Source: OceanVeil)</p>"
         }
       ]
     }
