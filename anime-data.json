@@ -14,7 +14,8 @@
             "Die Tagebücher der Apothekerin Season 3",
             "Diários de uma Apotecária 3ª Temporada",
             "Монолог фармацевта 3",
-            "Los diarios de la boticaria temporada 3"
+            "Los diarios de la boticaria temporada 3",
+            "สืบคดีปริศนา หมอยาตำรับโคมแดง ซีซั่น 3"
           ],
           "startDate": {
             "year": 2026,
@@ -172,8 +173,6 @@
           "isAdult": false,
           "genres": [
             "Action",
-            "Adventure",
-            "Comedy",
             "Fantasy"
           ],
           "tags": [
@@ -342,7 +341,8 @@
           "synonyms": [
             "템빨",
             "Temppal",
-            "Tempal - Item no Chikara"
+            "Tempal - Item no Chikara",
+            "โอเวอร์เกียร์"
           ],
           "startDate": {
             "year": 2026,
@@ -473,7 +473,8 @@
             "native": "ホタルの嫁入り"
           },
           "synonyms": [
-            "Les Noces des Lucioles"
+            "Les Noces des Lucioles",
+            "วิวาห์แห่งหิ่งห้อย"
           ],
           "startDate": {
             "year": 2026,
@@ -495,6 +496,10 @@
             "Romance"
           ],
           "tags": [
+            {
+              "name": "Assassins",
+              "isMediaSpoiler": false
+            },
             {
               "name": "Yandere",
               "isMediaSpoiler": false
@@ -520,10 +525,6 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Assassins",
-              "isMediaSpoiler": false
-            },
-            {
               "name": "Marriage",
               "isMediaSpoiler": false
             },
@@ -532,15 +533,15 @@
               "isMediaSpoiler": false
             },
             {
+              "name": "Ojou-sama",
+              "isMediaSpoiler": false
+            },
+            {
               "name": "Female Protagonist",
               "isMediaSpoiler": false
             },
             {
               "name": "Primarily Adult Cast",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Ojou-sama",
               "isMediaSpoiler": false
             },
             {
@@ -636,11 +637,11 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "School",
+              "name": "Male Protagonist",
               "isMediaSpoiler": false
             },
             {
-              "name": "Male Protagonist",
+              "name": "School",
               "isMediaSpoiler": false
             },
             {
@@ -749,7 +750,8 @@
             "The Exiled Cheating Magician Enjoys an Unrestrained Second Life.: I Can Give \"Strengthening Points\" Not Only to Weapons, But Also to Everything, and I Can Unlock the Effect at Any Time of My Will, But are the Rest Okay?",
             "Chii-Fuyo",
             "チー付与",
-            "The Laid-Off Cheat-Granting Mage Enjoys a New Life"
+            "The Laid-Off Cheat-Granting Mage Enjoys a New Life",
+            "จอมเวทมอบพลังโกงผู้ถูกเนรเทศ กับชีวิตที่สองแสนสุข"
           ],
           "startDate": {
             "year": 2026,
@@ -1232,7 +1234,9 @@
             "english": "The Ramparts of Ice Season 2",
             "native": "氷の城壁 第2期"
           },
-          "synonyms": [],
+          "synonyms": [
+            "ปราการน้ำแข็งแห่งหัวใจ ซีซั่น 2"
+          ],
           "startDate": {
             "year": 2026,
             "month": 10,
@@ -1471,7 +1475,8 @@
           "synonyms": [
             "Gwihwanjaui Mabeobeun",
             "Teukbyeolhaeya Hamnida",
-            "귀환자의 마법은 특별해야 합니다"
+            "귀환자의 마법은 특별해야 합니다",
+            "พลังขั้นเทพของจอมเวทจุติใหม่ ซีซั่น 2"
           ],
           "startDate": {
             "year": 2026,
@@ -1549,7 +1554,8 @@
             "I'm a witch who's crush requested a love potion",
             "惚れ魔女",
             "Horemajo",
-            "Love Potion, la sorcière mal-aimée"
+            "Love Potion, la sorcière mal-aimée",
+            "สวัสดีค่ะ ฉันคือแม่มดที่ถูกคนที่แอบชอบขอร้องให้ทำยาเสน่ห์"
           ],
           "startDate": {
             "year": 2026,
@@ -1661,7 +1667,9 @@
             "english": "Nia Liston: The Merciless Maiden",
             "native": "凶乱令嬢ニア・リストン"
           },
-          "synonyms": [],
+          "synonyms": [
+            "คุณหนูจอมคลั่ง เนีย ลิสตัน"
+          ],
           "startDate": {
             "year": 2026,
             "month": 10,
@@ -1731,12 +1739,12 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Seinen",
-              "isMediaSpoiler": false
-            },
-            {
               "name": "Yuri",
               "isMediaSpoiler": true
+            },
+            {
+              "name": "Seinen",
+              "isMediaSpoiler": false
             },
             {
               "name": "Swordplay",
@@ -1891,7 +1899,8 @@
           },
           "synonyms": [
             "Saikyosoubi",
-            "めざめざ"
+            "めざめざ",
+            "ตื่นมาพร้อมอุปกรณ์ขั้นเทพกับยานอวกาศรอบนี้ พี่ขอเป็นทหารรับจ้างเสรี หาที่ซื้อบ้านเดี่ยวสักหลัง"
           ],
           "startDate": {
             "year": 2026,
@@ -1950,10 +1959,6 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Nudity",
-              "isMediaSpoiler": false
-            },
-            {
               "name": "Guns",
               "isMediaSpoiler": false
             },
@@ -2004,7 +2009,8 @@
             "native": "ドラゴンボール超 ビルス"
           },
           "synonyms": [
-            "DBS Beerus"
+            "DBS Beerus",
+            "ดราก้อนบอล ซูเปอร์: บีรุส"
           ],
           "startDate": {
             "year": 2026,
@@ -2250,7 +2256,8 @@
             "native": "転生貴族、鑑定スキルで成り上がる 第3期"
           },
           "synonyms": [
-            "KanteiSkill 3"
+            "KanteiSkill 3",
+            "เกิดใหม่เป็นขุนนางขึ้นเป็นใหญ่ด้วยสกิลประเมิน ซีซัน 3"
           ],
           "startDate": {
             "year": 2026,
@@ -2382,7 +2389,8 @@
             "貸した魔力は【リボ払い】で強制徴収～用済みとパーティー追放された俺は、可愛いサポート妖精と一緒に取り立てた魔力を運用して最強を目指す。～",
             "Kashita Maryoku wa [Revo Barai] de Kyousei Choushuu ~Youzumi to Party Tsuihou sareta Ore wa, Kawaii Support Yousei to Issho ni Toritateta Maryoku wo Unyou shite Saikyou wo Mezasu.",
             "Maryoku Revo",
-            "魔力リボ"
+            "魔力リボ",
+            "พลังเวทที่ให้ยืมไปจะถูกบังคับเรียกเก็บผ่าน \"การผ่อนชำระ\""
           ],
           "startDate": {
             "year": 2026,
@@ -2491,7 +2499,9 @@
             "english": "Aoashi Season 2",
             "native": "アオアシ 第2期"
           },
-          "synonyms": [],
+          "synonyms": [
+            "AOASHI แข้งเด็กหัวใจนักสู้ ซีซัน 2"
+          ],
           "startDate": {
             "year": 2026,
             "month": 10,
@@ -2588,7 +2598,8 @@
           "synonyms": [
             "Magical Explorer: Reborn as a Side Character in a Fantasy Dating Sim",
             "Majieku",
-            "マジエク"
+            "マジエク",
+            "แมจิคัล เอกซ์พลอเรอร์"
           ],
           "startDate": {
             "year": 2026,
@@ -2782,6 +2793,10 @@
               "isMediaSpoiler": true
             },
             {
+              "name": "Female Protagonist",
+              "isMediaSpoiler": false
+            },
+            {
               "name": "Human Experimentation",
               "isMediaSpoiler": true
             },
@@ -2812,10 +2827,6 @@
             {
               "name": "Fugitive",
               "isMediaSpoiler": true
-            },
-            {
-              "name": "Female Protagonist",
-              "isMediaSpoiler": false
             }
           ],
           "averageScore": 70,
@@ -2852,7 +2863,8 @@
             "native": "信者ゼロの女神サマと始める異世界攻略"
           },
           "synonyms": [
-            "Clear the World Like a Game with the Zero Believer Goddess"
+            "Clear the World Like a Game with the Zero Believer Goddess",
+            "พิชิตต่างโลกกับท่านเทพธิดาผู้ไร้สาวก"
           ],
           "startDate": {
             "year": 2026,
@@ -2936,7 +2948,9 @@
             "english": "A Wild Last Boss Appeared! Season 2",
             "native": "野生のラスボスが現れた！ 第2期"
           },
-          "synonyms": [],
+          "synonyms": [
+            "อุบัติการณ์ลาสบอสสุดแกร่ง ซีซัน 2"
+          ],
           "startDate": {
             "year": 2026,
             "month": 9,
@@ -3067,7 +3081,8 @@
           "synonyms": [
             "しおあま",
             "ShioAma",
-            "The Salty Koharu Has a Soft Spot for Me"
+            "The Salty Koharu Has a Soft Spot for Me",
+            "คุณซาโต้ยอดนักเมิน เธอหวานใส่ผมแค่คนเดียว"
           ],
           "startDate": {
             "year": 2026,
@@ -3384,7 +3399,8 @@
             "Sekai Saikyou no Majo, Hajimemashita: Watashi dake \"Kouryaku Site\" wo Mireru Sekai de Jiyuu ni Ikimasu",
             "世界最強の魔女、始めました　～私だけ『攻略サイト』を見れる世界で自由に生きます～",
             "Sekamajo",
-            "せかまじょ"
+            "せかまじょ",
+            "แม่มดสุดแกร่งแห่งปฐพี ออกโรงแล้วค่ะ"
           ],
           "startDate": {
             "year": 2026,
@@ -3545,7 +3561,8 @@
             "native": "冰剣の魔術師が世界を統べるⅡ"
           },
           "synonyms": [
-            "The Iceblade Sorcerer Shall Rule the World Season 2"
+            "The Iceblade Sorcerer Shall Rule the World Season 2",
+            "เรย์ไวท์ จอมเวทดาบเหมันต์ เด็กหนุ่มจอมเวทผู้แข็งแกร่งที่สุดในโลกได้เข้าร่ำเรียนในโรงเรียนเวทมนตร์ ภาคที่ 2"
           ],
           "startDate": {
             "year": 2026,
@@ -3745,7 +3762,8 @@
           "synonyms": [
             "A History of the Romelia",
             "ロメリア戦記",
-            "Romelia Senki"
+            "Romelia Senki",
+            "บันทึกสงครามโรเมเลีย"
           ],
           "startDate": {
             "year": 2026,
@@ -3777,15 +3795,11 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Exiled",
-              "isMediaSpoiler": false
-            },
-            {
               "name": "Military",
               "isMediaSpoiler": false
             },
             {
-              "name": "Royal Affairs",
+              "name": "Exiled",
               "isMediaSpoiler": false
             },
             {
@@ -3793,11 +3807,11 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Shounen",
+              "name": "Royal Affairs",
               "isMediaSpoiler": false
             },
             {
-              "name": "Villainess",
+              "name": "Shounen",
               "isMediaSpoiler": false
             },
             {
@@ -3805,7 +3819,7 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Economics",
+              "name": "Villainess",
               "isMediaSpoiler": false
             },
             {
@@ -3813,15 +3827,19 @@
               "isMediaSpoiler": true
             },
             {
+              "name": "Economics",
+              "isMediaSpoiler": false
+            },
+            {
               "name": "Rural",
               "isMediaSpoiler": false
             },
             {
-              "name": "Twins",
+              "name": "Medieval",
               "isMediaSpoiler": false
             },
             {
-              "name": "Medieval",
+              "name": "Twins",
               "isMediaSpoiler": false
             },
             {
@@ -3884,7 +3902,8 @@
           },
           "synonyms": [
             "大聖女",
-            "Daiseijo"
+            "Daiseijo",
+            "สตรีศักดิ์สิทธิ์เกิดใหม่ แต่ไม่ขอบอกใครนะคะ"
           ],
           "startDate": {
             "year": 2026,
@@ -3990,7 +4009,8 @@
             "native": "FX戦士くるみちゃん"
           },
           "synonyms": [
-            "Kurumi si Pejuang Forex"
+            "Kurumi si Pejuang Forex",
+            "คุรุมิจัง นักสู้ FX"
           ],
           "startDate": {
             "year": 2026,
@@ -4098,7 +4118,9 @@
             "english": "The Vermilion Mask",
             "native": "朱色の仮面"
           },
-          "synonyms": [],
+          "synonyms": [
+            "หน้ากากสีชาด"
+          ],
           "startDate": {
             "year": 2026,
             "month": 10,
@@ -4331,7 +4353,8 @@
             "native": "とある暗部の少女共棲"
           },
           "synonyms": [
-            "A Certain Dark Side's Item"
+            "A Certain Dark Side's Item",
+            "ไอเทม ปฏิบัติการลับด้านมืด"
           ],
           "startDate": {
             "year": 2026,
@@ -4434,7 +4457,8 @@
           "synonyms": [
             "Chiramune",
             "チラムネ",
-            "Chitose Is in the Ramune Bottle Part 2"
+            "Chitose Is in the Ramune Bottle Part 2",
+            "ชีวิตรสโซดาของจิโตเสะคุง 2"
           ],
           "startDate": {
             "year": 2026,
@@ -4546,7 +4570,8 @@
             "佐々木とピーちゃん 第２期",
             "Sasaki to Pii-chan 2nd Season",
             "ささピー 2",
-            "SasaPii 2"
+            "SasaPii 2",
+            "ซาซากิกับพีจัง ซีซั่น 2"
           ],
           "startDate": {
             "year": 2026,
@@ -4703,7 +4728,9 @@
             "english": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé",
             "native": "弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった"
           },
-          "synonyms": [],
+          "synonyms": [
+            "ถึงฉันจะเป็นคุณหนูที่แสนขี้ขลาด แต่ก็ดันรับคำท้าพนันจากคู่หมั้นจอมเจ้าเล่ห์ซะแล้ว"
+          ],
           "startDate": {
             "year": 2026,
             "month": 10,
@@ -4926,7 +4953,8 @@
           "synonyms": [
             "デモクレ",
             "DemoKure",
-            "Diabelska pieczęć"
+            "Diabelska pieczęć",
+            "ปริศนาตราปีศาจ"
           ],
           "startDate": {
             "year": 2026,
@@ -5016,7 +5044,8 @@
             "native": "魔法騎士レイアース (2026)"
           },
           "synonyms": [
-            "Magical Knight Rayearth New Project"
+            "Magical Knight Rayearth New Project",
+            "เมจิกไนต์ เรย์เอิร์ธ"
           ],
           "startDate": {
             "year": 2026,
@@ -5156,7 +5185,8 @@
           },
           "synonyms": [
             "Zommasu",
-            "ゾンます"
+            "ゾンます",
+            "#ตามหาซอมบี้"
           ],
           "startDate": {
             "year": 2026,
@@ -5190,11 +5220,11 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Travel",
+              "name": "Female Protagonist",
               "isMediaSpoiler": false
             },
             {
-              "name": "Female Protagonist",
+              "name": "Travel",
               "isMediaSpoiler": false
             },
             {
@@ -5255,6 +5285,10 @@
             },
             {
               "name": "Archery",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Fashion",
               "isMediaSpoiler": false
             }
           ],
@@ -5471,7 +5505,9 @@
             "english": "TANK CHAIR",
             "native": "TANK CHAIR-戦車椅子-"
           },
-          "synonyms": [],
+          "synonyms": [
+            "เข็นล่าฆ่าโหด -TANK CHAIR-"
+          ],
           "startDate": {
             "year": 2026,
             "month": 10,
@@ -5786,7 +5822,8 @@
           "synonyms": [
             "Siedmiu Rycerzy Królestwa Marronnier",
             "Os Sete Cavaleiros do Reino Marronnier",
-            "Los siete caballeros del Reino Marronnier"
+            "Los siete caballeros del Reino Marronnier",
+            "เจ็ดอัศวินแห่งอาณาจักรมาร์รอนเนียร์"
           ],
           "startDate": {
             "year": 2026,
@@ -5895,7 +5932,9 @@
             "english": "Super Psychic Policeman Chojo",
             "native": "超巡！超条先輩"
           },
-          "synonyms": [],
+          "synonyms": [
+            "ตำรวจคู่หูพลังจิต"
+          ],
           "startDate": {
             "year": 2026,
             "month": 10,
