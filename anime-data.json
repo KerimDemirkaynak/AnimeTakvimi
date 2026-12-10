@@ -935,8 +935,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/159042-X0mqyaUFBkms.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1796830200,
-            "episode": 11
+            "airingAt": 1797435000,
+            "episode": 12
           },
           "isAdult": false,
           "genres": [
@@ -1338,7 +1338,8 @@
             "native": "東京リベンジャーズ 三天戦争編"
           },
           "synonyms": [
-            "Tokyo Revengers (Sequel)"
+            "Tokyo Revengers (Sequel)",
+            "Tokyo Revengers: Wojna trzech tytanów"
           ],
           "startDate": {
             "year": 2026,
@@ -1611,8 +1612,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/172192-jibcmb7wdbzk.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1796831100,
-            "episode": 10
+            "airingAt": 1797435900,
+            "episode": 11
           },
           "isAdult": false,
           "genres": [
@@ -2850,8 +2851,8 @@
           },
           "bannerImage": null,
           "nextAiringEpisode": {
-            "airingAt": 1796819400,
-            "episode": 10
+            "airingAt": 1797424200,
+            "episode": 11
           },
           "isAdult": false,
           "genres": [
@@ -2896,6 +2897,10 @@
             },
             {
               "name": "Fugitive",
+              "isMediaSpoiler": true
+            },
+            {
+              "name": "Kaiju",
               "isMediaSpoiler": true
             },
             {
@@ -3417,8 +3422,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/211778-ZbXEhqfFkj62.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1796821200,
-            "episode": 10
+            "airingAt": 1797426000,
+            "episode": 11
           },
           "isAdult": false,
           "genres": [
@@ -3433,6 +3438,14 @@
             },
             {
               "name": "Meta",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Magic",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Parody",
               "isMediaSpoiler": false
             },
             {
@@ -3452,11 +3465,11 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Parody",
-              "isMediaSpoiler": false
+              "name": "Clone",
+              "isMediaSpoiler": true
             },
             {
-              "name": "Magic",
+              "name": "Estranged Family",
               "isMediaSpoiler": false
             },
             {
@@ -3480,15 +3493,7 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Clone",
-              "isMediaSpoiler": true
-            },
-            {
               "name": "Coastal",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Estranged Family",
               "isMediaSpoiler": false
             },
             {
@@ -4588,8 +4593,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/176314-nj2hmqbGQ9HJ.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1796821200,
-            "episode": 10
+            "airingAt": 1797426000,
+            "episode": 11
           },
           "isAdult": false,
           "genres": [
@@ -5204,8 +5209,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/178868-l7VyM7j7LRtH.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1796827500,
-            "episode": 10
+            "airingAt": 1799246700,
+            "episode": 11
           },
           "isAdult": false,
           "genres": [
@@ -5216,11 +5221,11 @@
           ],
           "tags": [
             {
-              "name": "Female Protagonist",
+              "name": "Magic",
               "isMediaSpoiler": false
             },
             {
-              "name": "Shoujo",
+              "name": "Female Protagonist",
               "isMediaSpoiler": false
             },
             {
@@ -5228,20 +5233,16 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Super Power",
-              "isMediaSpoiler": false
-            },
-            {
               "name": "Medieval",
               "isMediaSpoiler": false
             },
             {
-              "name": "Magic",
+              "name": "Super Power",
               "isMediaSpoiler": false
             },
             {
-              "name": "Tragedy",
-              "isMediaSpoiler": true
+              "name": "Shoujo",
+              "isMediaSpoiler": false
             },
             {
               "name": "Henshin",
@@ -5252,11 +5253,7 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Chibi",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Tomboy",
+              "name": "Primarily Teen Cast",
               "isMediaSpoiler": false
             },
             {
@@ -5264,23 +5261,31 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Ojou-sama",
-              "isMediaSpoiler": false
-            },
-            {
               "name": "Robots",
               "isMediaSpoiler": false
             },
             {
-              "name": "Primarily Teen Cast",
+              "name": "Chibi",
               "isMediaSpoiler": false
+            },
+            {
+              "name": "Ojou-sama",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Swordplay",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Tragedy",
+              "isMediaSpoiler": true
             },
             {
               "name": "Archery",
               "isMediaSpoiler": false
             },
             {
-              "name": "Swordplay",
+              "name": "Tomboy",
               "isMediaSpoiler": false
             },
             {
