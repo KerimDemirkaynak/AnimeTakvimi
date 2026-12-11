@@ -46,6 +46,10 @@
               "isMediaSpoiler": false
             },
             {
+              "name": "Work",
+              "isMediaSpoiler": false
+            },
+            {
               "name": "Politics",
               "isMediaSpoiler": false
             },
@@ -62,6 +66,10 @@
               "isMediaSpoiler": false
             },
             {
+              "name": "Prostitution",
+              "isMediaSpoiler": false
+            },
+            {
               "name": "Male Protagonist",
               "isMediaSpoiler": false
             },
@@ -74,19 +82,7 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Work",
-              "isMediaSpoiler": false
-            },
-            {
               "name": "Royal Affairs",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Prostitution",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Class Struggle",
               "isMediaSpoiler": false
             },
             {
@@ -94,15 +90,15 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Heterosexual",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Seinen",
-              "isMediaSpoiler": false
-            },
-            {
               "name": "Drugs",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Class Struggle",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Heterosexual",
               "isMediaSpoiler": false
             },
             {
@@ -110,7 +106,15 @@
               "isMediaSpoiler": false
             },
             {
+              "name": "Seinen",
+              "isMediaSpoiler": false
+            },
+            {
               "name": "Boys' Love",
+              "isMediaSpoiler": true
+            },
+            {
+              "name": "Conspiracy",
               "isMediaSpoiler": true
             },
             {
@@ -1165,11 +1169,11 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Iyashikei",
+              "name": "Badminton",
               "isMediaSpoiler": false
             },
             {
-              "name": "Badminton",
+              "name": "Iyashikei",
               "isMediaSpoiler": false
             },
             {
@@ -1252,8 +1256,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/213805-DKKoBepaY2bj.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1796914560,
-            "episode": 11
+            "airingAt": 1797519360,
+            "episode": 12
           },
           "isAdult": false,
           "genres": [
@@ -1272,15 +1276,15 @@
               "isMediaSpoiler": false
             },
             {
+              "name": "Heterosexual",
+              "isMediaSpoiler": false
+            },
+            {
               "name": "Primarily Teen Cast",
               "isMediaSpoiler": false
             },
             {
               "name": "Coming of Age",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Heterosexual",
               "isMediaSpoiler": false
             },
             {
@@ -1301,6 +1305,10 @@
             },
             {
               "name": "Kuudere",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Chibi",
               "isMediaSpoiler": false
             }
           ],
@@ -1748,10 +1756,6 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Yuri",
-              "isMediaSpoiler": true
-            },
-            {
               "name": "Seinen",
               "isMediaSpoiler": false
             },
@@ -1772,12 +1776,12 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "LGBTQ+ Themes",
-              "isMediaSpoiler": true
-            },
-            {
               "name": "Circus",
               "isMediaSpoiler": false
+            },
+            {
+              "name": "LGBTQ+ Themes",
+              "isMediaSpoiler": true
             }
           ],
           "averageScore": 74,
@@ -1812,7 +1816,7 @@
             }
           ],
           "isMyList": false,
-          "descriptionTr": "Büyük bir kahraman, kendisini alt edebilecek bir düşman bulamadığı için pişmanlık duyarak ölüm döşeğinde yenilgisiz yatıyor. Kaderiyle savaş alanı dışında başka bir yerde karşılaşmayı hiç düşünmemişti ve barışçıl ölümü, umutsuzca her şeyin farklı olmasını diliyordu... Ama birdenbire genç, zayıf Nia Liston'ın bedeninde kendine geldiğinde, önünde yepyeni bir mücadele vardı. Nia hasta bir çocuk, bu da dövüş formuna kavuşmadan önce kat etmesi gereken uzun bir yol olduğu anlamına geliyor. Artık kendisine hayatta ikinci bir şans verildiğine göre istediğini elde etmeye kararlıdır. Bu sefer savaşmak için yaşayacak ve ölecek! Acımasız Bakire'ye yol açın!<br><br>(Kaynak: J-Novel Kulübü)"
+          "descriptionTr": "Büyük bir kahraman, kendisini alt edebilecek bir düşman bulamadığı için pişmanlık duyarak ölüm döşeğinde yenilgisiz yatıyor. Kaderiyle savaş alanı dışında başka bir yerde karşılaşmayı hiç düşünmemişti ve barışçıl ölümü, umutsuzca her şeyin farklı olmasını diliyordu... Ama aniden genç, zayıf Nia Liston'ın bedenine girdiğinde, önünde yepyeni bir mücadele vardı. Nia hasta bir çocuk, bu da dövüş formuna kavuşmadan önce kat etmesi gereken uzun bir yol olduğu anlamına geliyor. Artık kendisine hayatta ikinci bir şans verildiğine göre istediğini elde etmeye kararlıdır. Bu sefer savaşmak için yaşayacak ve ölecek! Acımasız Bakire'ye yol açın!<br><br>(Kaynak: J-Novel Kulübü)"
         },
         {
           "id": 186541,
@@ -1924,87 +1928,6 @@
           ],
           "isMyList": false,
           "descriptionTr": "Sato Takahiro, bir uzay gemisinde uyandığı güne kadar sıradan bir ofis çalışanı ve oyun meraklısıydı; bu gemi garip bir şekilde en sevdiği uzay nişancı oyunundan bir gemiye benziyordu. Donanımlı bir gemi, bebek dolu bir mürettebat ve keşfedilecek muhteşem bir evrenle, şansını en iyi şekilde değerlendirecek ve her zaman hayalini kurduğu hayatı yaratacak!<br><br>(Kaynak: Seven Seas Entertainment)"
-        },
-        {
-          "id": 200929,
-          "title": {
-            "romaji": "Kusuriya no Hitorigoto: Bouhi no Hihou",
-            "english": "The Apothecary Diaries: The Late Lady’s Treasure",
-            "native": "薬屋のひとりごと 亡妃の秘宝"
-          },
-          "synonyms": [
-            "The Apothecary Diaries Movie"
-          ],
-          "startDate": {
-            "year": 2026,
-            "month": 12,
-            "day": 11
-          },
-          "coverImage": {
-            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx200929-dx3hnftE7K7C.jpg",
-            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx200929-dx3hnftE7K7C.jpg"
-          },
-          "bannerImage": null,
-          "nextAiringEpisode": {
-            "airingAt": 1796914800,
-            "episode": 1
-          },
-          "isAdult": false,
-          "genres": [
-            "Drama",
-            "Mystery"
-          ],
-          "tags": [
-            {
-              "name": "Female Protagonist",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Medicine",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Historical",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Seinen",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Politics",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Ancient China",
-              "isMediaSpoiler": false
-            }
-          ],
-          "averageScore": null,
-          "studios": {
-            "nodes": [
-              {
-                "name": "TOHO animation STUDIO"
-              }
-            ]
-          },
-          "description": "<p>The curtains rise on a new mystery surrounding a secret treasure hidden in a city on the water.<br><br></p>\n<p>The emperor gives Jinshi an order. He must grant the final wish of a concubine who passed away five years ago by returning her to her homeland. In order to return her to her family, Jinshi examines the remains, only to discover that they’re in pristine condition. She’s beautiful, as if she were still alive. To solve the mystery of the remains, Jinshi drags Maomao along on a journey to Binan-shu, the southern province ruled by the Bi clan.<br><br></p>\n<p>They arrive at a bustling city on the water. Maomao is excited to see herbs and medicines she has never seen before, but tensions are high in the area, as pirates are viciously trying to find the treasure their late leader hid away.<br><br></p>\n<p><i>“I hope nothing happens...”</i><br />\n<br><br><br />\nJinshi’s premonition comes true. On the day of the concubine’s funeral, a huge incident occurs, triggering a chain of events that nobody could see coming.<br><br></p>\n<p>(Source: Crunchyroll)</p>",
-          "externalLinks": [
-            {
-              "site": "Twitter",
-              "url": "https://twitter.com/kusuriya_PR"
-            },
-            {
-              "site": "Official Site",
-              "url": "https://kusuriyanohitorigoto.jp/movie/"
-            },
-            {
-              "site": "TikTok",
-              "url": "https://www.tiktok.com/@kusuriya_pr"
-            }
-          ],
-          "isMyList": false,
-          "descriptionTr": "Suyun üzerindeki bir şehirde saklı gizli bir hazineyi çevreleyen yeni bir gizemin perdeleri açılıyor.<br><br>İmparator, Jinshi'ye bir emir verir. Beş yıl önce vefat eden bir cariyenin son arzusunu yerine getirerek onu memleketine geri döndürmek zorundadır. Jinshi, onu ailesine geri vermek için kalıntıları inceler ancak bunların bozulmamış durumda olduğunu keşfeder. Çok güzel, sanki hala yaşıyormuş gibi. Kalıntıların gizemini çözmek için Jinshi, Maomao'yu Bi klanının yönettiği güney eyaleti Binan-shu'ya doğru bir yolculuğa sürükler.<br><br>Suyun üzerinde hareketli bir şehre varırlar. Maomao, daha önce hiç görmediği bitkileri ve ilaçları göreceği için heyecanlanır, ancak korsanlar merhum liderlerinin sakladığı hazineyi acımasızca bulmaya çalışırken bölgede gerilim yüksektir.<br><br>\"Umarım bir şey olmaz...\"<br><br>Jinshi'nin önsezisi gerçekleşir. Cariyenin cenazesinin olduğu gün büyük bir olay meydana gelir ve kimsenin tahmin edemeyeceği bir olaylar zinciri tetiklenir.<br><br>(Kaynak: Crunchyroll)"
         },
         {
           "id": 208025,
@@ -2924,7 +2847,7 @@
               "isMediaSpoiler": true
             }
           ],
-          "averageScore": 70,
+          "averageScore": 69,
           "studios": {
             "nodes": [
               {
@@ -3237,11 +3160,11 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Female Harem",
+              "name": "Isekai",
               "isMediaSpoiler": false
             },
             {
-              "name": "Isekai",
+              "name": "Female Harem",
               "isMediaSpoiler": false
             },
             {
@@ -3298,104 +3221,6 @@
           ],
           "isMyList": false,
           "descriptionTr": "Ofis çalışanı Akira Yagami'nin fedakar doğası genellikle ona işin kısa ucunu verir. Bir çocuğu karşıdan gelen trafikten kurtardıktan sonra öldüğünde...başka bir dünyada bir goblin olarak reenkarne mi oluyor?! Normalde goblinler yalnızca yedi gün yaşar, ancak Akira'nın yeni keşfettiği güçleri, türün normal yaşam süresine meydan okumasına olanak tanıyor... ve şimdiye kadarki en güçlü goblin olma yolundaki anahtarı oluşturuyor!<br><br>(Kaynak: Yen Press)<br><br>Not: Tensei Goblin Dakedo Shitsumon Aru mu? 5 Ekim 2026'daki 2. bölümden itibaren ABEMA ve Prime Video'daki TV yayınından 1 hafta önce yayınlanıyor"
-        },
-        {
-          "id": 204011,
-          "title": {
-            "romaji": "PSYЯEN",
-            "english": "PSYREN",
-            "native": "PSYREN -サイレン-"
-          },
-          "synonyms": [
-            "САЙРЕН"
-          ],
-          "startDate": {
-            "year": 2026,
-            "month": 10,
-            "day": 5
-          },
-          "coverImage": {
-            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204011-j45RZoqYbdZK.jpg",
-            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204011-j45RZoqYbdZK.jpg"
-          },
-          "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/204011-hBOwte9MzykA.jpg",
-          "nextAiringEpisode": {
-            "airingAt": 1797256800,
-            "episode": 8
-          },
-          "isAdult": false,
-          "genres": [
-            "Action",
-            "Adventure",
-            "Sci-Fi"
-          ],
-          "tags": [
-            {
-              "name": "Death Game",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Isekai",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Shounen",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Super Power",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Male Protagonist",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Time Manipulation",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Dystopian",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Post-Apocalyptic",
-              "isMediaSpoiler": true
-            }
-          ],
-          "averageScore": 69,
-          "studios": {
-            "nodes": [
-              {
-                "name": "Satelight"
-              }
-            ]
-          },
-          "description": "<p>One day, high schooler Ageha Yoshina picks up a mysterious “red phone card” left behind in a public telephone booth.<br />\nA few days later, his childhood friend and classmate, Sakurako Amamiya—who possessed the same card—suddenly vanishes without a trace. In search of her, Ageha finds himself drawn into the rumors surrounding a nationwide string of mysterious disappearances, said to be the work of a secret organization known only as “Psyren.”<br><br><br />\nWhen he accesses the group, a deadly game begins—one that will change his fate forever.<br />\n<br><br><br />\n(Source: PSYЯEN Official Site)</p>",
-          "externalLinks": [
-            {
-              "site": "Official Site",
-              "url": "https://psyren-anime.com/"
-            },
-            {
-              "site": "Twitter",
-              "url": "https://x.com/PSYREN_official"
-            },
-            {
-              "site": "Official Site",
-              "url": "https://psyren-anime-global.com/"
-            },
-            {
-              "site": "Twitter",
-              "url": "https://x.com/psyrenanime_en"
-            },
-            {
-              "site": "Crunchyroll",
-              "url": "https://www.crunchyroll.com/series/GT00371866/psyren"
-            }
-          ],
-          "isMyList": false,
-          "descriptionTr": "Bir gün lise öğrencisi Ageha Yoshina, umumi bir telefon kulübesinde bırakılan gizemli bir \"kırmızı telefon kartını\" alır.<br><br>Birkaç gün sonra, aynı karta sahip olan çocukluk arkadaşı ve sınıf arkadaşı Sakurako Amamiya, hiçbir iz bırakmadan aniden ortadan kaybolur. Ageha, onu ararken kendisini, yalnızca \"Psyren\" olarak bilinen gizli bir örgütün işi olduğu söylenen, ülke çapındaki bir dizi gizemli kaybolmayla ilgili söylentilerin ortasında bulur.<br><br>Gruba girdiğinde kaderini sonsuza dek değiştirecek ölümcül bir oyun başlar.<br><br>(Kaynak: PSYЯEN Resmi Sitesi)"
         },
         {
           "id": 211778,
@@ -3563,6 +3388,104 @@
           "descriptionTr": "Eski ailesinin hırslarını kırmak için SSS Sıralaması becerisi olan İnternet'i kullandıktan sonra Lorna, dünyayı dolaşmak için özgürdür. Bir sonraki durağı, manzaraları görmeyi ve taze deniz ürünlerinin tadına bakmayı umduğu liman kenti Aquas olacak. Ama geldiğinde, bir Haftalık Görev sayesinde burası yıkımın eşiğine gelir… İyi ki Lorna'nın tanrıları onun tarafında!<br><br>(Kaynak: Crunchyroll)"
         },
         {
+          "id": 204011,
+          "title": {
+            "romaji": "PSYЯEN",
+            "english": "PSYREN",
+            "native": "PSYREN -サイレン-"
+          },
+          "synonyms": [
+            "САЙРЕН"
+          ],
+          "startDate": {
+            "year": 2026,
+            "month": 10,
+            "day": 5
+          },
+          "coverImage": {
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204011-j45RZoqYbdZK.jpg",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204011-j45RZoqYbdZK.jpg"
+          },
+          "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/204011-hBOwte9MzykA.jpg",
+          "nextAiringEpisode": {
+            "airingAt": 1797256800,
+            "episode": 8
+          },
+          "isAdult": false,
+          "genres": [
+            "Action",
+            "Adventure",
+            "Sci-Fi"
+          ],
+          "tags": [
+            {
+              "name": "Death Game",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Isekai",
+              "isMediaSpoiler": true
+            },
+            {
+              "name": "Shounen",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Super Power",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Male Protagonist",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Time Manipulation",
+              "isMediaSpoiler": true
+            },
+            {
+              "name": "Dystopian",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Post-Apocalyptic",
+              "isMediaSpoiler": true
+            }
+          ],
+          "averageScore": 69,
+          "studios": {
+            "nodes": [
+              {
+                "name": "Satelight"
+              }
+            ]
+          },
+          "description": "<p>One day, high schooler Ageha Yoshina picks up a mysterious “red phone card” left behind in a public telephone booth.<br />\nA few days later, his childhood friend and classmate, Sakurako Amamiya—who possessed the same card—suddenly vanishes without a trace. In search of her, Ageha finds himself drawn into the rumors surrounding a nationwide string of mysterious disappearances, said to be the work of a secret organization known only as “Psyren.”<br><br><br />\nWhen he accesses the group, a deadly game begins—one that will change his fate forever.<br />\n<br><br><br />\n(Source: PSYЯEN Official Site)</p>",
+          "externalLinks": [
+            {
+              "site": "Official Site",
+              "url": "https://psyren-anime.com/"
+            },
+            {
+              "site": "Twitter",
+              "url": "https://x.com/PSYREN_official"
+            },
+            {
+              "site": "Official Site",
+              "url": "https://psyren-anime-global.com/"
+            },
+            {
+              "site": "Twitter",
+              "url": "https://x.com/psyrenanime_en"
+            },
+            {
+              "site": "Crunchyroll",
+              "url": "https://www.crunchyroll.com/series/GT00371866/psyren"
+            }
+          ],
+          "isMyList": false,
+          "descriptionTr": "Bir gün lise öğrencisi Ageha Yoshina, umumi bir telefon kulübesinde bırakılan gizemli bir \"kırmızı telefon kartını\" alır.<br><br>Birkaç gün sonra, aynı karta sahip olan çocukluk arkadaşı ve sınıf arkadaşı Sakurako Amamiya, hiçbir iz bırakmadan aniden ortadan kaybolur. Ageha, onu ararken kendisini, yalnızca \"Psyren\" olarak bilinen gizli bir örgütün işi olduğu söylenen, ülke çapındaki bir dizi gizemli kaybolmayla ilgili söylentilerin ortasında bulur.<br><br>Gruba girdiğinde kaderini sonsuza dek değiştirecek ölümcül bir oyun başlar.<br><br>(Kaynak: PSYЯEN Resmi Sitesi)"
+        },
+        {
           "id": 212503,
           "title": {
             "romaji": "Hyouken no Majutsushi ga Sekai wo Suberu II",
@@ -3584,8 +3507,8 @@
           },
           "bannerImage": null,
           "nextAiringEpisode": {
-            "airingAt": 1796920080,
-            "episode": 10
+            "airingAt": 1797524880,
+            "episode": 11
           },
           "isAdult": false,
           "genres": [
@@ -4032,8 +3955,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/206401-sKPZQks8FxNL.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1796905800,
-            "episode": 11
+            "airingAt": 1797510600,
+            "episode": 12
           },
           "isAdult": false,
           "genres": [
@@ -4054,11 +3977,11 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Denpa",
+              "name": "Tragedy",
               "isMediaSpoiler": false
             },
             {
-              "name": "Tragedy",
+              "name": "Denpa",
               "isMediaSpoiler": false
             },
             {
@@ -4454,7 +4377,7 @@
             }
           ],
           "isMyList": false,
-          "descriptionTr": "Bu, Akademi Şehri'nin \"Karanlık Tarafı\"nda yaşayan dört kızın hikayesidir.<br><br>\"ESP\"nin genel bir bilim olarak kabul edildiği Akademi Şehri'nde. Barışın arkasında kamuoyuna açıklanamayacak görevler üstlenen bir Karanlık Taraf örgütü var.<br><br>\"ITEM\" dört kızdan oluşan elit bir birimdir. Takitsubo Rikou, yetenekleri olanların yaydığı AIM alanlarını okuyabiliyor ve takip edebiliyor. Patlayıcılar ve tuzaklar kullanarak savaşta başarılı olan Frenda Seivelun.<br><br>Azotu istediği zaman manipüle edebilen ve savunma rolü oynayan Kinuhata Saiai. Ve Academy City'nin gurur duyduğu 7 Espers'tan biri: Mugino Shizuri. Akademi Şehri'nin karanlığında özgürce yaşıyorlar ve sessizce gözlerini hedeflerine dikiyorlar...!<br><br>Bu, sonunda korkunç bir olaya yol açan bir karşılaşma, dostluk ve karanlığın hikayesidir!<br><br>(Kaynak: Kadokawa, çevrildi)"
+          "descriptionTr": "Bu, Akademi Şehri'nin \"Karanlık Tarafı\"nda yaşayan dört kızın hikayesidir.<br><br>\"ESP\"nin genel bir bilim olarak kabul edildiği Akademi Şehri'nde. Barışın arkasında kamuoyuna açıklanamayacak görevler üstlenen bir Karanlık Taraf örgütü var.<br><br>\"ITEM\" dört kızdan oluşan elit bir birimdir. Takitsubo Rikou, yetenekleri olanların yaydığı AIM alanlarını okuyabiliyor ve takip edebiliyor. Patlayıcılar ve tuzaklar kullanarak savaşta başarılı olan Frenda Seivelun.<br><br>Azotu istediği zaman manipüle edebilen ve savunma rolü oynayan Kinuhata Saiai. Ve Academy City'nin gurur duyduğu 7 Espers'tan biri: Mugino Shizuri. Akademi Şehri'nin karanlığında özgürce yaşıyorlar ve sessizce gözlerini hedeflerine dikiyorlar...!<br><br>Bu, sonunda korkunç bir olaya yol açan bir karşılaşma, dostluk ve karanlığın hikayesidir!<br><br>(Kaynak: Kadokawa, tercüme)"
         },
         {
           "id": 198727,
@@ -4518,6 +4441,10 @@
               "isMediaSpoiler": false
             },
             {
+              "name": "Baseball",
+              "isMediaSpoiler": false
+            },
+            {
               "name": "Love Triangle",
               "isMediaSpoiler": false
             },
@@ -4535,10 +4462,6 @@
             },
             {
               "name": "Female Protagonist",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Baseball",
               "isMediaSpoiler": false
             }
           ],
@@ -5578,7 +5501,7 @@
               "isMediaSpoiler": false
             }
           ],
-          "averageScore": 62,
+          "averageScore": 61,
           "studios": {
             "nodes": [
               {
@@ -5797,7 +5720,7 @@
               "isMediaSpoiler": false
             }
           ],
-          "averageScore": 70,
+          "averageScore": 71,
           "studios": {
             "nodes": [
               {
@@ -5831,7 +5754,8 @@
             "native": "超巡！超条先輩"
           },
           "synonyms": [
-            "ตำรวจคู่หูพลังจิต"
+            "ตำรวจคู่หูพลังจิต",
+            "Патрульный-экстрасенс Тёдзё"
           ],
           "startDate": {
             "year": 2026,
@@ -5923,6 +5847,10 @@
             {
               "site": "Crunchyroll",
               "url": "https://www.crunchyroll.com/series/GT00384013/super-psychic-policeman-chojo"
+            },
+            {
+              "site": "YouTube",
+              "url": "https://www.youtube.com/show/VLPLOokMcLWT1nA?sbp=KgtPeUx3a1g0Q0djTUAB"
             }
           ],
           "isMyList": false,
@@ -6103,6 +6031,88 @@
           ],
           "isMyList": false,
           "descriptionTr": "Bazı büyülü kızlar kavga ediyor. Diğerleri bunu yapmıyor. Dünyanın geri kalanının haberi olmadan var olan gizemli Sihir Diyarı tarafından seçilen büyülü kızların her birine benzersiz bir güç bahşediliyor. Büyüsü yemeği lezzetli kılan Pechka, her biri kendine özgü kişiliğe sahip 16 yabancı büyülü kızla birlikte gizemli bir sanal oyuna katılmak zorunda kalır. Büyülü yeteneklerini geliştirmek için tasarlanmış güvenli bir eğitim egzersizi olması gerekiyordu. Ancak bunun yerine, dikkatlice planlanmış bir kabusun, yasak bir duruşmanın başlangıcına işaret ediyor. Yeni bir Sihirli Kız Yetiştirme Projesi başladı.<br><br>(Kaynak: OceanVeil)"
+        },
+        {
+          "id": 203473,
+          "title": {
+            "romaji": "Kyoufu Collector",
+            "english": "HORROR COLLECTOR",
+            "native": "恐怖コレクター"
+          },
+          "synonyms": [
+            "Horror Collector"
+          ],
+          "startDate": {
+            "year": 2026,
+            "month": 10,
+            "day": 10
+          },
+          "coverImage": {
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203473-pzyaqV432Qko.jpg",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203473-pzyaqV432Qko.jpg"
+          },
+          "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/203473-KCGlCZL2ApjB.jpg",
+          "nextAiringEpisode": {
+            "airingAt": 1797086700,
+            "episode": 10
+          },
+          "isAdult": false,
+          "genres": [
+            "Horror",
+            "Mystery",
+            "Supernatural"
+          ],
+          "tags": [
+            {
+              "name": "Youkai",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Curses",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Exorcism",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Urban Fantasy",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Kids",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Ghost",
+              "isMediaSpoiler": false
+            }
+          ],
+          "averageScore": 51,
+          "studios": {
+            "nodes": [
+              {
+                "name": "Studio Palette"
+              }
+            ]
+          },
+          "description": "<p>Urban legends come to life…Everyone’s heard an urban legend before, but few have ever come face-to-face with one. These phenomena are everywhere, existing in the shadows of reality. More and more of them have been appearing in the wake of the faceless kid sighted all over Japan. If you see her or one of the urban legends she brings―pray the boy in the red hood finds you before it’s too late. You won’t stand a chance on your own. But with his help, you may just live to see another day…<br />\n<br><br><br />\n(Source: Yen Press)</p>",
+          "externalLinks": [
+            {
+              "site": "Official Site",
+              "url": "https://www.nhk-character.com/chara/kyoufucollector"
+            },
+            {
+              "site": "Twitter",
+              "url": "https://x.com/nep_horcol"
+            },
+            {
+              "site": "Crunchyroll",
+              "url": "https://www.crunchyroll.com/series/GT00383993"
+            }
+          ],
+          "isMyList": false,
+          "descriptionTr": "Şehir efsaneleri canlanıyor… Herkes daha önce bir şehir efsanesi duymuştur, ancak çok az kişi bir şehir efsanesiyle yüz yüze gelmiştir. Bu olgular her yerdedir ve gerçekliğin gölgesinde mevcuttur. Japonya'nın her yerinde görülen yüzü olmayan çocuğun ardından giderek daha fazla sayıda kişi ortaya çıkıyor. Onu ya da getirdiği şehir efsanelerinden birini görürseniz, dua edin kırmızı başlıklı oğlan çok geç olmadan sizi bulsun. Tek başına hiç şansın olmayacak. Ama onun yardımıyla başka bir günü görecek kadar yaşayabilirsin…<br><br>(Kaynak: Yen Press)"
         }
       ]
     }
