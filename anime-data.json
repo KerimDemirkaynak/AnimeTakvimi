@@ -175,8 +175,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/195604-lQpCzTziSA17.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1797084000,
-            "episode": 11
+            "airingAt": 1797688800,
+            "episode": 12
           },
           "isAdult": false,
           "genres": [
@@ -211,6 +211,10 @@
             {
               "name": "Medieval",
               "isMediaSpoiler": false
+            },
+            {
+              "name": "Tragedy",
+              "isMediaSpoiler": true
             },
             {
               "name": "Elf",
@@ -251,10 +255,6 @@
             {
               "name": "Nun",
               "isMediaSpoiler": false
-            },
-            {
-              "name": "Tragedy",
-              "isMediaSpoiler": true
             },
             {
               "name": "Time Skip",
@@ -622,8 +622,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/191656-JQILdzh3FQxN.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1797089400,
-            "episode": 10
+            "airingAt": 1797694200,
+            "episode": 11
           },
           "isAdult": false,
           "genres": [
@@ -1284,6 +1284,10 @@
               "isMediaSpoiler": false
             },
             {
+              "name": "Chibi",
+              "isMediaSpoiler": false
+            },
+            {
               "name": "Love Triangle",
               "isMediaSpoiler": false
             },
@@ -1302,13 +1306,9 @@
             {
               "name": "Kuudere",
               "isMediaSpoiler": false
-            },
-            {
-              "name": "Chibi",
-              "isMediaSpoiler": false
             }
           ],
-          "averageScore": 83,
+          "averageScore": 84,
           "studios": {
             "nodes": [
               {
@@ -1372,11 +1372,11 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Delinquents",
+              "name": "Gangs",
               "isMediaSpoiler": false
             },
             {
-              "name": "Gangs",
+              "name": "Delinquents",
               "isMediaSpoiler": false
             },
             {
@@ -1385,6 +1385,14 @@
             },
             {
               "name": "Urban",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Male Protagonist",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Time Manipulation",
               "isMediaSpoiler": false
             },
             {
@@ -1400,15 +1408,7 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Male Protagonist",
-              "isMediaSpoiler": false
-            },
-            {
               "name": "Primarily Male Cast",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Time Manipulation",
               "isMediaSpoiler": false
             },
             {
@@ -2335,8 +2335,8 @@
           },
           "bannerImage": null,
           "nextAiringEpisode": {
-            "airingAt": 1797093000,
-            "episode": 11
+            "airingAt": 1797697800,
+            "episode": 12
           },
           "isAdult": false,
           "genres": [
@@ -2448,8 +2448,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/169581-cdooqY7Jqy3x.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1797087600,
-            "episode": 12
+            "airingAt": 1797692400,
+            "episode": 13
           },
           "isAdult": false,
           "genres": [
@@ -2843,6 +2843,10 @@
               "isMediaSpoiler": true
             },
             {
+              "name": "VTuber",
+              "isMediaSpoiler": true
+            },
+            {
               "name": "Orphan",
               "isMediaSpoiler": true
             },
@@ -2876,136 +2880,6 @@
           ],
           "isMyList": false,
           "descriptionTr": "<p>After thwarting a hijacking with beautiful, silver-haired detective Siesta, Kimihiko leads a life of globe-trotting and crime-solving—until Siesta dies. A year later, a new case will open old wounds as it threads murder, conspiracy, and his dead partner!<br />\n<br><br><br />\n(Source: Crunchyroll)</p>"
-        },
-        {
-          "id": 204389,
-          "title": {
-            "romaji": "Yasei no Last Boss ga Arawareta! 2nd Season",
-            "english": "A Wild Last Boss Appeared! Season 2",
-            "native": "野生のラスボスが現れた！ 第2期"
-          },
-          "synonyms": [
-            "อุบัติการณ์ลาสบอสสุดแกร่ง ซีซัน 2"
-          ],
-          "startDate": {
-            "year": 2026,
-            "month": 9,
-            "day": 26
-          },
-          "coverImage": {
-            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204389-jCoFCeTthDMy.jpg",
-            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204389-jCoFCeTthDMy.jpg"
-          },
-          "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/204389-PFtzs8KcRzCz.jpg",
-          "nextAiringEpisode": {
-            "airingAt": 1797082200,
-            "episode": 12
-          },
-          "isAdult": false,
-          "genres": [
-            "Action",
-            "Adventure",
-            "Fantasy"
-          ],
-          "tags": [
-            {
-              "name": "Isekai",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Magic",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Gender Bending",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Female Protagonist",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Memory Manipulation",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Travel",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Asexual",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Virtual World",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Demons",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Vampire",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Kemonomimi",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Centaur",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Dinosaurs",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Shapeshifting",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Class Struggle",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Desert",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Fairy",
-              "isMediaSpoiler": false
-            }
-          ],
-          "averageScore": 74,
-          "studios": {
-            "nodes": [
-              {
-                "name": "WAO World"
-              }
-            ]
-          },
-          "description": "<p>The second season of <i>Yasei no Last Boss ga Arawareta!</i></p>",
-          "externalLinks": [
-            {
-              "site": "Twitter",
-              "url": "https://x.com/lastboss_anime"
-            },
-            {
-              "site": "Official Site",
-              "url": "https://lastboss-anime.com/"
-            },
-            {
-              "site": "Crunchyroll",
-              "url": "https://www.crunchyroll.com/series/GT00361955/a-wild-last-boss-appeared"
-            },
-            {
-              "site": "YouTube",
-              "url": "https://www.youtube.com/playlist?list=PLbuF5Onrcu9fs9Jo_IR9nZ7WrulQuDup-"
-            }
-          ],
-          "isMyList": false,
-          "descriptionTr": "<p>The second season of <i>Yasei no Last Boss ga Arawareta!</i></p>"
         },
         {
           "id": 209502,
@@ -3118,113 +2992,6 @@
           ],
           "isMyList": false,
           "descriptionTr": "<p>Sato-san is the unattainable flower of the class. She is always cold and curt with classmates, but only I know she's actually very cute when she smiles, even if she's not much of a photographer.<br />\n<br><br><br />\nOshio-kun is friendly and lively, but only I know he works at his family's cafe after school. He does a great job with the cafe's SNS account, and his mischievous smile makes my heart skip a beat!<br />\n<br><br><br />\nInnocent and sweet, but sometimes frustrating, this is a 120%-pure fluffy story about two people falling in love for the first time.</p>"
-        },
-        {
-          "id": 209219,
-          "title": {
-            "romaji": "Tensei Goblin Dakedo Shitsumon Aru?",
-            "english": "So What's Wrong with Getting Reborn as a Goblin?",
-            "native": "転生ゴブリンだけど質問ある？"
-          },
-          "synonyms": [
-            "転ゴブ",
-            "เกิดใหม่เป็นก็อบลินแล้วไง มีคำถามอะไรไหม?",
-            "Tengobu"
-          ],
-          "startDate": {
-            "year": 2026,
-            "month": 10,
-            "day": 5
-          },
-          "coverImage": {
-            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209219-3yhKlRx0LX3p.jpg",
-            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209219-3yhKlRx0LX3p.jpg"
-          },
-          "bannerImage": null,
-          "nextAiringEpisode": {
-            "airingAt": 1797253200,
-            "episode": 11
-          },
-          "isAdult": false,
-          "genres": [
-            "Action",
-            "Adventure",
-            "Comedy",
-            "Drama",
-            "Fantasy",
-            "Romance"
-          ],
-          "tags": [
-            {
-              "name": "Goblin",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Reincarnation",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Isekai",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Female Harem",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Magic",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Seinen",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Nudity",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Dragons",
-              "isMediaSpoiler": true
-            }
-          ],
-          "averageScore": 64,
-          "studios": {
-            "nodes": [
-              {
-                "name": "BAKKKA"
-              }
-            ]
-          },
-          "description": "<p>Office worker Akira Yagami’s altruistic nature usually gets him the short end of the stick. When he dies after saving a kid from oncoming traffic...he reincarnates in another world as a goblin?! Normally, goblins only live for seven days, but Akira’s newfound powers let him defy the species’ normal life span...and are the key to his path to becoming the strongest goblin ever!<br />\n<br><br><br />\n(Source: Yen Press)<br><br></p>\n<p><i>Note: Tensei Goblin Dakedo Shitsumon Aru? is streaming 1 week in advance of the TV broadcast on ABEMA and Prime Video beginning with episode 2 on October 5th, 2026</i></p>",
-          "externalLinks": [
-            {
-              "site": "Twitter",
-              "url": "https://x.com/tengobu_anime"
-            },
-            {
-              "site": "Official Site",
-              "url": "https://tengobu-anime.com/"
-            },
-            {
-              "site": "Crunchyroll",
-              "url": "https://www.crunchyroll.com/series/GT00384010/so-whats-wrong-with-getting-reborn-as-a-goblin"
-            },
-            {
-              "site": "YouTube",
-              "url": "https://www.youtube.com/playlist?list=PLYld27spJ0aA"
-            },
-            {
-              "site": "Bilibili TV",
-              "url": "https://www.bilibili.tv/en/media/2433441"
-            },
-            {
-              "site": "iQ",
-              "url": "https://www.iq.com/album/ffeb3x9fd5"
-            }
-          ],
-          "isMyList": false,
-          "descriptionTr": "<p>Office worker Akira Yagami’s altruistic nature usually gets him the short end of the stick. When he dies after saving a kid from oncoming traffic...he reincarnates in another world as a goblin?! Normally, goblins only live for seven days, but Akira’s newfound powers let him defy the species’ normal life span...and are the key to his path to becoming the strongest goblin ever!<br />\n<br><br><br />\n(Source: Yen Press)<br><br></p>\n<p><i>Note: Tensei Goblin Dakedo Shitsumon Aru? is streaming 1 week in advance of the TV broadcast on ABEMA and Prime Video beginning with episode 2 on October 5th, 2026</i></p>"
         },
         {
           "id": 211778,
@@ -3390,6 +3157,113 @@
           ],
           "isMyList": false,
           "descriptionTr": "<p>After using her SSS-Rank skill, Internet, to crush her former family’s ambitions, Lorna is free to travel the world. Her next stop is the port town of Aquas, where she hopes to see the sights and chow down on some fresh seafood. But when she arrives, the place is on the brink of destruction thanks to a certain Weekly Quest… Good thing Lorna has the gods on her side!<br />\n<br><br><br />\n(Source: Crunchyroll)</p>"
+        },
+        {
+          "id": 209219,
+          "title": {
+            "romaji": "Tensei Goblin Dakedo Shitsumon Aru?",
+            "english": "So What's Wrong with Getting Reborn as a Goblin?",
+            "native": "転生ゴブリンだけど質問ある？"
+          },
+          "synonyms": [
+            "転ゴブ",
+            "เกิดใหม่เป็นก็อบลินแล้วไง มีคำถามอะไรไหม?",
+            "Tengobu"
+          ],
+          "startDate": {
+            "year": 2026,
+            "month": 10,
+            "day": 5
+          },
+          "coverImage": {
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209219-3yhKlRx0LX3p.jpg",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209219-3yhKlRx0LX3p.jpg"
+          },
+          "bannerImage": null,
+          "nextAiringEpisode": {
+            "airingAt": 1797253200,
+            "episode": 11
+          },
+          "isAdult": false,
+          "genres": [
+            "Action",
+            "Adventure",
+            "Comedy",
+            "Drama",
+            "Fantasy",
+            "Romance"
+          ],
+          "tags": [
+            {
+              "name": "Goblin",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Reincarnation",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Isekai",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Female Harem",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Magic",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Seinen",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Nudity",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Dragons",
+              "isMediaSpoiler": true
+            }
+          ],
+          "averageScore": 64,
+          "studios": {
+            "nodes": [
+              {
+                "name": "BAKKKA"
+              }
+            ]
+          },
+          "description": "<p>Office worker Akira Yagami’s altruistic nature usually gets him the short end of the stick. When he dies after saving a kid from oncoming traffic...he reincarnates in another world as a goblin?! Normally, goblins only live for seven days, but Akira’s newfound powers let him defy the species’ normal life span...and are the key to his path to becoming the strongest goblin ever!<br />\n<br><br><br />\n(Source: Yen Press)<br><br></p>\n<p><i>Note: Tensei Goblin Dakedo Shitsumon Aru? is streaming 1 week in advance of the TV broadcast on ABEMA and Prime Video beginning with episode 2 on October 5th, 2026</i></p>",
+          "externalLinks": [
+            {
+              "site": "Twitter",
+              "url": "https://x.com/tengobu_anime"
+            },
+            {
+              "site": "Official Site",
+              "url": "https://tengobu-anime.com/"
+            },
+            {
+              "site": "Crunchyroll",
+              "url": "https://www.crunchyroll.com/series/GT00384010/so-whats-wrong-with-getting-reborn-as-a-goblin"
+            },
+            {
+              "site": "YouTube",
+              "url": "https://www.youtube.com/playlist?list=PLYld27spJ0aA"
+            },
+            {
+              "site": "Bilibili TV",
+              "url": "https://www.bilibili.tv/en/media/2433441"
+            },
+            {
+              "site": "iQ",
+              "url": "https://www.iq.com/album/ffeb3x9fd5"
+            }
+          ],
+          "isMyList": false,
+          "descriptionTr": "<p>Office worker Akira Yagami’s altruistic nature usually gets him the short end of the stick. When he dies after saving a kid from oncoming traffic...he reincarnates in another world as a goblin?! Normally, goblins only live for seven days, but Akira’s newfound powers let him defy the species’ normal life span...and are the key to his path to becoming the strongest goblin ever!<br />\n<br><br><br />\n(Source: Yen Press)<br><br></p>\n<p><i>Note: Tensei Goblin Dakedo Shitsumon Aru? is streaming 1 week in advance of the TV broadcast on ABEMA and Prime Video beginning with episode 2 on October 5th, 2026</i></p>"
         },
         {
           "id": 204011,
@@ -3712,8 +3586,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/180894-msSUHJ5Qejvf.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1797076800,
-            "episode": 11
+            "airingAt": 1797681600,
+            "episode": 12
           },
           "isAdult": false,
           "genres": [
@@ -3852,8 +3726,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/187402-bRt4OO90jcmt.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1797080400,
-            "episode": 12
+            "airingAt": 1797685200,
+            "episode": 13
           },
           "isAdult": false,
           "genres": [
@@ -4068,8 +3942,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/195571-UkdB06UpyL8k.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1797064200,
-            "episode": 10
+            "airingAt": 1797669000,
+            "episode": 11
           },
           "isAdult": false,
           "genres": [
@@ -4152,8 +4026,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/209872-Qczb4k9Mw0pq.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1797090900,
-            "episode": 11
+            "airingAt": 1797695700,
+            "episode": 12
           },
           "isAdult": false,
           "genres": [
@@ -4721,7 +4595,7 @@
               "isMediaSpoiler": false
             }
           ],
-          "averageScore": 67,
+          "averageScore": 66,
           "studios": {
             "nodes": [
               {
@@ -4922,11 +4796,11 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Video Games",
+              "name": "Female Protagonist",
               "isMediaSpoiler": false
             },
             {
-              "name": "Female Protagonist",
+              "name": "Video Games",
               "isMediaSpoiler": false
             },
             {
@@ -4946,7 +4820,7 @@
               "isMediaSpoiler": true
             }
           ],
-          "averageScore": 53,
+          "averageScore": 52,
           "studios": {
             "nodes": [
               {
@@ -5135,8 +5009,8 @@
           },
           "bannerImage": null,
           "nextAiringEpisode": {
-            "airingAt": 1797085800,
-            "episode": 10
+            "airingAt": 1797690600,
+            "episode": 11
           },
           "isAdult": false,
           "genres": [
@@ -5505,7 +5379,7 @@
               "isMediaSpoiler": false
             }
           ],
-          "averageScore": 62,
+          "averageScore": 61,
           "studios": {
             "nodes": [
               {
@@ -5542,6 +5416,119 @@
           ],
           "isMyList": false,
           "descriptionTr": "<p>Shizuka takes on the most dangerous of assassin jobs, but she's not the one doing the killing. Rather, it's her brother, Nagi, a strong assassin who took a bullet to protect his sister, leaving him in a comatose state and having to use a wheelchair. However, Shizuka has figured out the key to waking her brother up: he must be faced with killing intent! Thus begins a violent journey of recovery, battling the most dangerous foes!<br />\n<br><br><br />\n(Source: Kodansha USA)</p>"
+        },
+        {
+          "id": 212799,
+          "title": {
+            "romaji": "Marronnier Oukoku no Shichinin no Kishi",
+            "english": "The Seven Knights of the Marronnier Kingdom",
+            "native": "マロニエ王国の七人の騎士"
+          },
+          "synonyms": [
+            "Siedmiu Rycerzy Królestwa Marronnier",
+            "Os Sete Cavaleiros do Reino Marronnier",
+            "Los siete caballeros del Reino Marronnier",
+            "เจ็ดอัศวินแห่งอาณาจักรมาร์รอนเนียร์"
+          ],
+          "startDate": {
+            "year": 2026,
+            "month": 10,
+            "day": 3
+          },
+          "coverImage": {
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212799-n7WDdic7IL1z.png",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212799-n7WDdic7IL1z.png"
+          },
+          "bannerImage": null,
+          "nextAiringEpisode": {
+            "airingAt": 1797672300,
+            "episode": 11
+          },
+          "isAdult": false,
+          "genres": [
+            "Drama",
+            "Fantasy",
+            "Romance"
+          ],
+          "tags": [
+            {
+              "name": "Josei",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Medieval",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Ensemble Cast",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Male Protagonist",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Cute Boys Doing Cute Things",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Politics",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Crossdressing",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Royal Affairs",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Magic",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Swordplay",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Female Protagonist",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Male Harem",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Bisexual",
+              "isMediaSpoiler": false
+            }
+          ],
+          "averageScore": 71,
+          "studios": {
+            "nodes": [
+              {
+                "name": "J.C.STAFF"
+              }
+            ]
+          },
+          "description": "<p>At the heart of a continent of eight kingdoms lies the Marronnier Kingdom. Its general, Baribara, has seven sons, each with a unique gift and serving as a knight commander. Bound by a single noble cause of heroically rescuing a princess someday, the brothers set out as goodwill ambassadors to the seven neighboring kingdoms. What encounters, trials, and destinies await them in these unknown lands?<br />\n<br><br><br />\n(Source: Amazon Prime Video)</p>",
+          "externalLinks": [
+            {
+              "site": "Official Site",
+              "url": "https://www.nhk-character.com/chara/marronnier/"
+            },
+            {
+              "site": "Twitter",
+              "url": "https://x.com/MarronnierAnime"
+            },
+            {
+              "site": "Amazon Prime Video",
+              "url": "https://www.amazon.com/dp/B0HG6N5R36"
+            }
+          ],
+          "isMyList": false,
+          "descriptionTr": "<p>At the heart of a continent of eight kingdoms lies the Marronnier Kingdom. Its general, Baribara, has seven sons, each with a unique gift and serving as a knight commander. Bound by a single noble cause of heroically rescuing a princess someday, the brothers set out as goodwill ambassadors to the seven neighboring kingdoms. What encounters, trials, and destinies await them in these unknown lands?<br />\n<br><br><br />\n(Source: Amazon Prime Video)</p>"
         },
         {
           "id": 187316,
@@ -5636,119 +5623,6 @@
           ],
           "isMyList": false,
           "descriptionTr": "<p>Riliu and Jowy have always fought side by side, dreaming of a future beyond the battlefield. But when war engulfs the Highland Kingdom, the childhood friends are swept into a struggle far greater than themselves. As the 108 Stars of Destiny begin to gather, the boys must face a conflict that will challenge their beliefs and put their friendship to the test.<br><br></p>\n<p>(Source: Crunchyroll)<br><br></p>\n<p><i>Note: The first episode aired with a runtime of ~50 minutes as opposed to the standard 24 minute long episode.</i></p>"
-        },
-        {
-          "id": 212799,
-          "title": {
-            "romaji": "Marronnier Oukoku no Shichinin no Kishi",
-            "english": "The Seven Knights of the Marronnier Kingdom",
-            "native": "マロニエ王国の七人の騎士"
-          },
-          "synonyms": [
-            "Siedmiu Rycerzy Królestwa Marronnier",
-            "Os Sete Cavaleiros do Reino Marronnier",
-            "Los siete caballeros del Reino Marronnier",
-            "เจ็ดอัศวินแห่งอาณาจักรมาร์รอนเนียร์"
-          ],
-          "startDate": {
-            "year": 2026,
-            "month": 10,
-            "day": 3
-          },
-          "coverImage": {
-            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212799-n7WDdic7IL1z.png",
-            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212799-n7WDdic7IL1z.png"
-          },
-          "bannerImage": null,
-          "nextAiringEpisode": {
-            "airingAt": 1797067500,
-            "episode": 11
-          },
-          "isAdult": false,
-          "genres": [
-            "Drama",
-            "Fantasy",
-            "Romance"
-          ],
-          "tags": [
-            {
-              "name": "Josei",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Medieval",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Ensemble Cast",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Male Protagonist",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Cute Boys Doing Cute Things",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Politics",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Crossdressing",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Royal Affairs",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Magic",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Swordplay",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Female Protagonist",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Male Harem",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Bisexual",
-              "isMediaSpoiler": false
-            }
-          ],
-          "averageScore": 71,
-          "studios": {
-            "nodes": [
-              {
-                "name": "J.C.STAFF"
-              }
-            ]
-          },
-          "description": "<p>At the heart of a continent of eight kingdoms lies the Marronnier Kingdom. Its general, Baribara, has seven sons, each with a unique gift and serving as a knight commander. Bound by a single noble cause of heroically rescuing a princess someday, the brothers set out as goodwill ambassadors to the seven neighboring kingdoms. What encounters, trials, and destinies await them in these unknown lands?<br />\n<br><br><br />\n(Source: Amazon Prime Video)</p>",
-          "externalLinks": [
-            {
-              "site": "Official Site",
-              "url": "https://www.nhk-character.com/chara/marronnier/"
-            },
-            {
-              "site": "Twitter",
-              "url": "https://x.com/MarronnierAnime"
-            },
-            {
-              "site": "Amazon Prime Video",
-              "url": "https://www.amazon.com/dp/B0HG6N5R36"
-            }
-          ],
-          "isMyList": false,
-          "descriptionTr": "<p>At the heart of a continent of eight kingdoms lies the Marronnier Kingdom. Its general, Baribara, has seven sons, each with a unique gift and serving as a knight commander. Bound by a single noble cause of heroically rescuing a princess someday, the brothers set out as goodwill ambassadors to the seven neighboring kingdoms. What encounters, trials, and destinies await them in these unknown lands?<br />\n<br><br><br />\n(Source: Amazon Prime Video)</p>"
         },
         {
           "id": 200294,
@@ -6057,8 +5931,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/203473-KCGlCZL2ApjB.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1797086700,
-            "episode": 10
+            "airingAt": 1797691500,
+            "episode": 11
           },
           "isAdult": false,
           "genres": [
@@ -6117,6 +5991,86 @@
           ],
           "isMyList": false,
           "descriptionTr": "<p>Urban legends come to life…Everyone’s heard an urban legend before, but few have ever come face-to-face with one. These phenomena are everywhere, existing in the shadows of reality. More and more of them have been appearing in the wake of the faceless kid sighted all over Japan. If you see her or one of the urban legends she brings―pray the boy in the red hood finds you before it’s too late. You won’t stand a chance on your own. But with his help, you may just live to see another day…<br />\n<br><br><br />\n(Source: Yen Press)</p>"
+        },
+        {
+          "id": 218039,
+          "title": {
+            "romaji": "DemVAMPS",
+            "english": null,
+            "native": "デヴァンプス"
+          },
+          "synonyms": [],
+          "startDate": {
+            "year": 2026,
+            "month": 12,
+            "day": 11
+          },
+          "coverImage": {
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx218039-7bOS2WhKremm.jpg",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218039-7bOS2WhKremm.jpg"
+          },
+          "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/218039-Kg968e6UdIrx.jpg",
+          "nextAiringEpisode": null,
+          "isAdult": false,
+          "genres": [
+            "Action",
+            "Supernatural"
+          ],
+          "tags": [
+            {
+              "name": "Vampire",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Female Protagonist",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Nudity",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Butler",
+              "isMediaSpoiler": false
+            }
+          ],
+          "averageScore": null,
+          "studios": {
+            "nodes": [
+              {
+                "name": "HEVN STAGE"
+              }
+            ]
+          },
+          "description": "<p>Lavinia, a mysterious vampire girl,<br><br />\nand Yoh, the boy destined to serve her…<br><br></p>\n<p>Lavinia has lived in seclusion, hidden from the human world,<br><br />\nupon a throne left behind by her former master.<br><br />\nNow, vampires are gathering in Tokyo.<br><br></p>\n<p>Can Lavinia survive in this world?<br><br></p>\n<p>Or──<br><br></p>\n<p>(Source: Official Website)</p>",
+          "externalLinks": [
+            {
+              "site": "Official Site",
+              "url": "https://demvamps.com/"
+            },
+            {
+              "site": "Twitter",
+              "url": "https://x.com/Demvampspj"
+            },
+            {
+              "site": "Instagram",
+              "url": "https://www.instagram.com/demvamps_pj"
+            },
+            {
+              "site": "YouTube",
+              "url": "https://www.youtube.com/@DemVamps"
+            },
+            {
+              "site": "TikTok",
+              "url": "https://www.tiktok.com/@demvamps"
+            },
+            {
+              "site": "YouTube",
+              "url": "https://www.youtube.com/playlist?list=PLOV8ENjl7EVU"
+            }
+          ],
+          "isMyList": false,
+          "descriptionTr": "<p>Lavinia, a mysterious vampire girl,<br><br />\nand Yoh, the boy destined to serve her…<br><br></p>\n<p>Lavinia has lived in seclusion, hidden from the human world,<br><br />\nupon a throne left behind by her former master.<br><br />\nNow, vampires are gathering in Tokyo.<br><br></p>\n<p>Can Lavinia survive in this world?<br><br></p>\n<p>Or──<br><br></p>\n<p>(Source: Official Website)</p>"
         }
       ]
     }
