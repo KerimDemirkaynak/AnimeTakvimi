@@ -625,7 +625,8 @@
             "Chii-Fuyo",
             "チー付与",
             "The Laid-Off Cheat-Granting Mage Enjoys a New Life",
-            "จอมเวทมอบพลังโกงผู้ถูกเนรเทศ กับชีวิตที่สองแสนสุข"
+            "จอมเวทมอบพลังโกงผู้ถูกเนรเทศ กับชีวิตที่สองแสนสุข",
+            "Изгнанный читер-чародей наслаждается беззаботной второй жизнью"
           ],
           "startDate": {
             "year": 2026,
@@ -734,6 +735,10 @@
               "isMediaSpoiler": false
             },
             {
+              "name": "Shapeshifting",
+              "isMediaSpoiler": true
+            },
+            {
               "name": "Estranged Family",
               "isMediaSpoiler": true
             }
@@ -779,204 +784,6 @@
           ],
           "isMyList": false,
           "descriptionTr": "<p>Rein, an enchanter, is suddenly expelled from his guild one day. But instead of despairing, he declares, “Now I can do anything!” and begins reclaiming the massive number of enhancement points he once poured into his guildmates’ gear, setting off on a brand-new path as an adventurer.<br><br><br />\nGathering around him are people carrying wounds that don’t fade easily: a genius adventurer who shut her heart after her party was slaughtered, a warrior who lost her family, and an assassin raised from childhood to kill. Yet Rein never rejects their pasts or their scars—he accepts them all with bright, straightforward warmth.<br><br><br />\nThe stage is a unique fantasy world where Uzis, slingshots, and even yakuza exist side by side. But in this world, the more people rely on convenient technology, the more their magic weakens, and adventurers grow fragile.<br><br><br />\nIntelligent, vicious monsters roam freely, while in the underworld, outlaws bare their greed and ambition as schemes and betrayals intertwine. In a world where ideals and justice are easily crushed, adventurers fight on with nothing but their magic and their convictions.<br><br><br />\nThis is the story of those who have lost their place in the world finding a new way to live. Rein and his companions’ wild, free-spirited second life begins now!<br />\n<br><br>(Source: The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life Site)</p>"
-        },
-        {
-          "id": 159042,
-          "title": {
-            "romaji": "Tensei Shitara Ken Deshita 2nd Season",
-            "english": "Reincarnated as a Sword Season 2",
-            "native": "転生したら剣でした 第2期"
-          },
-          "synonyms": [
-            "Reincarnated as a Sword II",
-            "I Became the Sword by Transmigrating 2",
-            "TenKen 2",
-            "ซวยเหลือหลาย เกิดใหม่กลายเป็นดาบ ภาค 2",
-            "TENKEN - Reincarnato in una spada"
-          ],
-          "startDate": {
-            "year": 2026,
-            "month": 10,
-            "day": 1
-          },
-          "coverImage": {
-            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx159042-GGFwlDskc5vR.png",
-            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx159042-GGFwlDskc5vR.png"
-          },
-          "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/159042-X0mqyaUFBkms.jpg",
-          "nextAiringEpisode": {
-            "airingAt": 1797435000,
-            "episode": 12
-          },
-          "isAdult": false,
-          "genres": [
-            "Action",
-            "Adventure",
-            "Fantasy"
-          ],
-          "tags": [
-            {
-              "name": "Female Protagonist",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Magic",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Swordplay",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Nekomimi",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Reincarnation",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Kemonomimi",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Male Protagonist",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Politics",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Royal Affairs",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Isekai",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Medieval",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Cute Girls Doing Cute Things",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Tragedy",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Gore",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Ships",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Coastal",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Skeleton",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Necromancy",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Urban Fantasy",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Zombie",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Dungeon",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Human Experimentation",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Food",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Military",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Body Horror",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Demons",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "CGI",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Pirates",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Fishing",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Twins",
-              "isMediaSpoiler": false
-            }
-          ],
-          "averageScore": 75,
-          "studios": {
-            "nodes": [
-              {
-                "name": "C2C"
-              }
-            ]
-          },
-          "description": "<p>The second season of <i>Tensei Shitara Ken Deshita</i>.<br><br><br />\n<i>Note: Each episode was streamed one week in advance of the TV broadcast starting on October 1, 2026 on Abema. Regular broadcasting began on October 8, 2026.</i></p>",
-          "externalLinks": [
-            {
-              "site": "Twitter",
-              "url": "https://twitter.com/tenken_official"
-            },
-            {
-              "site": "Official Site",
-              "url": "https://tenken-anime.com/"
-            },
-            {
-              "site": "HIDIVE",
-              "url": "https://www.hidive.com/season/39506"
-            },
-            {
-              "site": "Amazon Prime Video",
-              "url": "https://www.amazon.com/gp/video/detail/B0HLCHQS6T"
-            },
-            {
-              "site": "iQ",
-              "url": "https://www.iq.com/album/1v4ebkyoz21"
-            },
-            {
-              "site": "YouTube",
-              "url": "https://www.youtube.com/playlist?list=PLcSpWjb7H0lk"
-            },
-            {
-              "site": "Bilibili TV",
-              "url": "https://www.bilibili.tv/en/media/2432099"
-            }
-          ],
-          "isMyList": false,
-          "descriptionTr": "<p>The second season of <i>Tensei Shitara Ken Deshita</i>.<br><br><br />\n<i>Note: Each episode was streamed one week in advance of the TV broadcast starting on October 1, 2026 on Abema. Regular broadcasting began on October 8, 2026.</i></p>"
         },
         {
           "id": 189123,
@@ -1254,11 +1061,11 @@
               "isMediaSpoiler": true
             },
             {
-              "name": "Urban",
+              "name": "Male Protagonist",
               "isMediaSpoiler": false
             },
             {
-              "name": "Male Protagonist",
+              "name": "Urban",
               "isMediaSpoiler": false
             },
             {
@@ -1437,7 +1244,7 @@
               "isMediaSpoiler": true
             }
           ],
-          "averageScore": 76,
+          "averageScore": 77,
           "studios": {
             "nodes": [
               {
@@ -1487,8 +1294,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/172192-jibcmb7wdbzk.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1797435900,
-            "episode": 11
+            "airingAt": 1798040700,
+            "episode": 12
           },
           "isAdult": false,
           "genres": [
@@ -2519,8 +2326,8 @@
           },
           "bannerImage": null,
           "nextAiringEpisode": {
-            "airingAt": 1797424200,
-            "episode": 11
+            "airingAt": 1798029000,
+            "episode": 12
           },
           "isAdult": false,
           "genres": [
@@ -2730,171 +2537,6 @@
           "descriptionTr": "<p>Office worker Akira Yagami’s altruistic nature usually gets him the short end of the stick. When he dies after saving a kid from oncoming traffic...he reincarnates in another world as a goblin?! Normally, goblins only live for seven days, but Akira’s newfound powers let him defy the species’ normal life span...and are the key to his path to becoming the strongest goblin ever!<br />\n<br><br><br />\n(Source: Yen Press)<br><br></p>\n<p><i>Note: Tensei Goblin Dakedo Shitsumon Aru? is streaming 1 week in advance of the TV broadcast on ABEMA and Prime Video beginning with episode 2 on October 5th, 2026</i></p>"
         },
         {
-          "id": 211778,
-          "title": {
-            "romaji": "Sekai Saikyou no Majo, Hajimemashita",
-            "english": "The World's Strongest Witch",
-            "native": "世界最強の魔女、始めました"
-          },
-          "synonyms": [
-            "Sekai Saikyou no Majo, Hajimemashita: Watashi dake \"Kouryaku Site\" wo Mireru Sekai de Jiyuu ni Ikimasu",
-            "世界最強の魔女、始めました　～私だけ『攻略サイト』を見れる世界で自由に生きます～",
-            "Sekamajo",
-            "せかまじょ",
-            "แม่มดสุดแกร่งแห่งปฐพี ออกโรงแล้วค่ะ"
-          ],
-          "startDate": {
-            "year": 2026,
-            "month": 10,
-            "day": 7
-          },
-          "coverImage": {
-            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211778-0MXK5HqVFBYH.jpg",
-            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211778-0MXK5HqVFBYH.jpg"
-          },
-          "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/211778-ZbXEhqfFkj62.jpg",
-          "nextAiringEpisode": {
-            "airingAt": 1797426000,
-            "episode": 11
-          },
-          "isAdult": false,
-          "genres": [
-            "Action",
-            "Comedy",
-            "Fantasy"
-          ],
-          "tags": [
-            {
-              "name": "Cute Girls Doing Cute Things",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Meta",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Magic",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Parody",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Primarily Female Cast",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Female Protagonist",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Virtual World",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Travel",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Clone",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Estranged Family",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Medieval",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Dragons",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Cult",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Elf",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Dungeon",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Coastal",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Shounen",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Witch",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Fishing",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Gods",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Pandemic",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Religion",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Spearplay",
-              "isMediaSpoiler": false
-            }
-          ],
-          "averageScore": 71,
-          "studios": {
-            "nodes": [
-              {
-                "name": "Bridge"
-              },
-              {
-                "name": "Aisle"
-              }
-            ]
-          },
-          "description": "<p>After using her SSS-Rank skill, Internet, to crush her former family’s ambitions, Lorna is free to travel the world. Her next stop is the port town of Aquas, where she hopes to see the sights and chow down on some fresh seafood. But when she arrives, the place is on the brink of destruction thanks to a certain Weekly Quest… Good thing Lorna has the gods on her side!<br />\n<br><br><br />\n(Source: Crunchyroll)</p>",
-          "externalLinks": [
-            {
-              "site": "Official Site",
-              "url": "https://sekamajo-anime.com/"
-            },
-            {
-              "site": "Twitter",
-              "url": "https://x.com/sekamajo_anime"
-            },
-            {
-              "site": "Crunchyroll",
-              "url": "https://www.crunchyroll.com/series/GT00384009/the-worlds-strongest-witch"
-            },
-            {
-              "site": "Bilibili TV",
-              "url": "https://www.bilibili.tv/en/media/2432827"
-            },
-            {
-              "site": "YouTube",
-              "url": "https://www.youtube.com/playlist?list=PLLJ_VmZxSJuY"
-            }
-          ],
-          "isMyList": false,
-          "descriptionTr": "<p>After using her SSS-Rank skill, Internet, to crush her former family’s ambitions, Lorna is free to travel the world. Her next stop is the port town of Aquas, where she hopes to see the sights and chow down on some fresh seafood. But when she arrives, the place is on the brink of destruction thanks to a certain Weekly Quest… Good thing Lorna has the gods on her side!<br />\n<br><br><br />\n(Source: Crunchyroll)</p>"
-        },
-        {
           "id": 209502,
           "title": {
             "romaji": "Shiotaiou no Satou-san ga Ore ni dake Amai",
@@ -2905,7 +2547,8 @@
             "しおあま",
             "ShioAma",
             "The Salty Koharu Has a Soft Spot for Me",
-            "คุณซาโต้ยอดนักเมิน เธอหวานใส่ผมแค่คนเดียว"
+            "คุณซาโต้ยอดนักเมิน เธอหวานใส่ผมแค่คนเดียว",
+            "Не слишком ли ты сладкая, Бог соли Сато?"
           ],
           "startDate": {
             "year": 2026,
@@ -3005,6 +2648,171 @@
           ],
           "isMyList": false,
           "descriptionTr": "<p>Sato-san is the unattainable flower of the class. She is always cold and curt with classmates, but only I know she's actually very cute when she smiles, even if she's not much of a photographer.<br />\n<br><br><br />\nOshio-kun is friendly and lively, but only I know he works at his family's cafe after school. He does a great job with the cafe's SNS account, and his mischievous smile makes my heart skip a beat!<br />\n<br><br><br />\nInnocent and sweet, but sometimes frustrating, this is a 120%-pure fluffy story about two people falling in love for the first time.</p>"
+        },
+        {
+          "id": 211778,
+          "title": {
+            "romaji": "Sekai Saikyou no Majo, Hajimemashita",
+            "english": "The World's Strongest Witch",
+            "native": "世界最強の魔女、始めました"
+          },
+          "synonyms": [
+            "Sekai Saikyou no Majo, Hajimemashita: Watashi dake \"Kouryaku Site\" wo Mireru Sekai de Jiyuu ni Ikimasu",
+            "世界最強の魔女、始めました　～私だけ『攻略サイト』を見れる世界で自由に生きます～",
+            "Sekamajo",
+            "せかまじょ",
+            "แม่มดสุดแกร่งแห่งปฐพี ออกโรงแล้วค่ะ"
+          ],
+          "startDate": {
+            "year": 2026,
+            "month": 10,
+            "day": 7
+          },
+          "coverImage": {
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211778-0MXK5HqVFBYH.jpg",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211778-0MXK5HqVFBYH.jpg"
+          },
+          "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/211778-ZbXEhqfFkj62.jpg",
+          "nextAiringEpisode": {
+            "airingAt": 1798030800,
+            "episode": 12
+          },
+          "isAdult": false,
+          "genres": [
+            "Action",
+            "Comedy",
+            "Fantasy"
+          ],
+          "tags": [
+            {
+              "name": "Cute Girls Doing Cute Things",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Meta",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Magic",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Parody",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Primarily Female Cast",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Female Protagonist",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Virtual World",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Travel",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Clone",
+              "isMediaSpoiler": true
+            },
+            {
+              "name": "Estranged Family",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Medieval",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Dragons",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Cult",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Elf",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Dungeon",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Coastal",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Witch",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Shounen",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Fishing",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Gods",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Pandemic",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Religion",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Spearplay",
+              "isMediaSpoiler": false
+            }
+          ],
+          "averageScore": 71,
+          "studios": {
+            "nodes": [
+              {
+                "name": "Bridge"
+              },
+              {
+                "name": "Aisle"
+              }
+            ]
+          },
+          "description": "<p>After using her SSS-Rank skill, Internet, to crush her former family’s ambitions, Lorna is free to travel the world. Her next stop is the port town of Aquas, where she hopes to see the sights and chow down on some fresh seafood. But when she arrives, the place is on the brink of destruction thanks to a certain Weekly Quest… Good thing Lorna has the gods on her side!<br />\n<br><br><br />\n(Source: Crunchyroll)</p>",
+          "externalLinks": [
+            {
+              "site": "Official Site",
+              "url": "https://sekamajo-anime.com/"
+            },
+            {
+              "site": "Twitter",
+              "url": "https://x.com/sekamajo_anime"
+            },
+            {
+              "site": "Crunchyroll",
+              "url": "https://www.crunchyroll.com/series/GT00384009/the-worlds-strongest-witch"
+            },
+            {
+              "site": "Bilibili TV",
+              "url": "https://www.bilibili.tv/en/media/2432827"
+            },
+            {
+              "site": "YouTube",
+              "url": "https://www.youtube.com/playlist?list=PLLJ_VmZxSJuY"
+            }
+          ],
+          "isMyList": false,
+          "descriptionTr": "<p>After using her SSS-Rank skill, Internet, to crush her former family’s ambitions, Lorna is free to travel the world. Her next stop is the port town of Aquas, where she hopes to see the sights and chow down on some fresh seafood. But when she arrives, the place is on the brink of destruction thanks to a certain Weekly Quest… Good thing Lorna has the gods on her side!<br />\n<br><br><br />\n(Source: Crunchyroll)</p>"
         },
         {
           "id": 204011,
@@ -3161,7 +2969,7 @@
               "isMediaSpoiler": false
             }
           ],
-          "averageScore": 66,
+          "averageScore": 65,
           "studios": {
             "nodes": [
               {
@@ -3561,7 +3369,8 @@
           },
           "synonyms": [
             "Kurumi si Pejuang Forex",
-            "คุรุมิจัง นักสู้ FX"
+            "คุรุมิจัง นักสู้ FX",
+            "FX-воин Куруми"
           ],
           "startDate": {
             "year": 2026,
@@ -4135,8 +3944,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/176314-nj2hmqbGQ9HJ.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1797426000,
-            "episode": 11
+            "airingAt": 1798030800,
+            "episode": 12
           },
           "isAdult": false,
           "genres": [
@@ -4147,6 +3956,10 @@
           "tags": [
             {
               "name": "Magic",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Military",
               "isMediaSpoiler": false
             },
             {
@@ -4240,6 +4053,10 @@
             {
               "name": "Vore",
               "isMediaSpoiler": true
+            },
+            {
+              "name": "Police",
+              "isMediaSpoiler": false
             }
           ],
           "averageScore": 70,
@@ -4280,7 +4097,8 @@
             "native": "弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった"
           },
           "synonyms": [
-            "ถึงฉันจะเป็นคุณหนูที่แสนขี้ขลาด แต่ก็ดันรับคำท้าพนันจากคู่หมั้นจอมเจ้าเล่ห์ซะแล้ว"
+            "ถึงฉันจะเป็นคุณหนูที่แสนขี้ขลาด แต่ก็ดันรับคำท้าพนันจากคู่หมั้นจอมเจ้าเล่ห์ซะแล้ว",
+            "Несмотря на то, что я очень робкая благородная девушка, я приняла пари от своего хитрого жениха"
           ],
           "startDate": {
             "year": 2026,
@@ -4601,7 +4419,8 @@
           "synonyms": [
             "Zommasu",
             "ゾンます",
-            "#ตามหาซอมบี้"
+            "#ตามหาซอมบี้",
+            "В поисках зомби"
           ],
           "startDate": {
             "year": 2026,
@@ -4943,7 +4762,7 @@
               "isMediaSpoiler": true
             }
           ],
-          "averageScore": 74,
+          "averageScore": 73,
           "studios": {
             "nodes": [
               {
@@ -5077,7 +4896,8 @@
             "native": "TANK CHAIR-戦車椅子-"
           },
           "synonyms": [
-            "เข็นล่าฆ่าโหด -TANK CHAIR-"
+            "เข็นล่าฆ่าโหด -TANK CHAIR-",
+            "Кресло-танк"
           ],
           "startDate": {
             "year": 2026,
@@ -5300,6 +5120,86 @@
           "descriptionTr": "<p>At the heart of a continent of eight kingdoms lies the Marronnier Kingdom. Its general, Baribara, has seven sons, each with a unique gift and serving as a knight commander. Bound by a single noble cause of heroically rescuing a princess someday, the brothers set out as goodwill ambassadors to the seven neighboring kingdoms. What encounters, trials, and destinies await them in these unknown lands?<br />\n<br><br><br />\n(Source: Amazon Prime Video)</p>"
         },
         {
+          "id": 218039,
+          "title": {
+            "romaji": "DemVAMPS",
+            "english": null,
+            "native": "デヴァンプス"
+          },
+          "synonyms": [],
+          "startDate": {
+            "year": 2026,
+            "month": 12,
+            "day": 11
+          },
+          "coverImage": {
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx218039-7bOS2WhKremm.jpg",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218039-7bOS2WhKremm.jpg"
+          },
+          "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/218039-Kg968e6UdIrx.jpg",
+          "nextAiringEpisode": null,
+          "isAdult": false,
+          "genres": [
+            "Action",
+            "Supernatural"
+          ],
+          "tags": [
+            {
+              "name": "Vampire",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Female Protagonist",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Nudity",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Butler",
+              "isMediaSpoiler": false
+            }
+          ],
+          "averageScore": 66,
+          "studios": {
+            "nodes": [
+              {
+                "name": "HEVN STAGE"
+              }
+            ]
+          },
+          "description": "<p>Lavinia, a mysterious vampire girl,<br><br />\nand Yoh, the boy destined to serve her…<br><br></p>\n<p>Lavinia has lived in seclusion, hidden from the human world,<br><br />\nupon a throne left behind by her former master.<br><br />\nNow, vampires are gathering in Tokyo.<br><br></p>\n<p>Can Lavinia survive in this world?<br><br></p>\n<p>Or──<br><br></p>\n<p>(Source: Official Website)</p>",
+          "externalLinks": [
+            {
+              "site": "Official Site",
+              "url": "https://demvamps.com/"
+            },
+            {
+              "site": "Twitter",
+              "url": "https://x.com/Demvampspj"
+            },
+            {
+              "site": "Instagram",
+              "url": "https://www.instagram.com/demvamps_pj"
+            },
+            {
+              "site": "YouTube",
+              "url": "https://www.youtube.com/@DemVamps"
+            },
+            {
+              "site": "TikTok",
+              "url": "https://www.tiktok.com/@demvamps"
+            },
+            {
+              "site": "YouTube",
+              "url": "https://www.youtube.com/playlist?list=PLOV8ENjl7EVU"
+            }
+          ],
+          "isMyList": false,
+          "descriptionTr": "<p>Lavinia, a mysterious vampire girl,<br><br />\nand Yoh, the boy destined to serve her…<br><br></p>\n<p>Lavinia has lived in seclusion, hidden from the human world,<br><br />\nupon a throne left behind by her former master.<br><br />\nNow, vampires are gathering in Tokyo.<br><br></p>\n<p>Can Lavinia survive in this world?<br><br></p>\n<p>Or──<br><br></p>\n<p>(Source: Official Website)</p>"
+        },
+        {
           "id": 187316,
           "title": {
             "romaji": "Gensou Suikoden",
@@ -5392,86 +5292,6 @@
           ],
           "isMyList": false,
           "descriptionTr": "<p>Riliu and Jowy have always fought side by side, dreaming of a future beyond the battlefield. But when war engulfs the Highland Kingdom, the childhood friends are swept into a struggle far greater than themselves. As the 108 Stars of Destiny begin to gather, the boys must face a conflict that will challenge their beliefs and put their friendship to the test.<br><br></p>\n<p>(Source: Crunchyroll)<br><br></p>\n<p><i>Note: The first episode aired with a runtime of ~50 minutes as opposed to the standard 24 minute long episode.</i></p>"
-        },
-        {
-          "id": 218039,
-          "title": {
-            "romaji": "DemVAMPS",
-            "english": null,
-            "native": "デヴァンプス"
-          },
-          "synonyms": [],
-          "startDate": {
-            "year": 2026,
-            "month": 12,
-            "day": 11
-          },
-          "coverImage": {
-            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx218039-7bOS2WhKremm.jpg",
-            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218039-7bOS2WhKremm.jpg"
-          },
-          "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/218039-Kg968e6UdIrx.jpg",
-          "nextAiringEpisode": null,
-          "isAdult": false,
-          "genres": [
-            "Action",
-            "Supernatural"
-          ],
-          "tags": [
-            {
-              "name": "Vampire",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Female Protagonist",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Nudity",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Butler",
-              "isMediaSpoiler": false
-            }
-          ],
-          "averageScore": 65,
-          "studios": {
-            "nodes": [
-              {
-                "name": "HEVN STAGE"
-              }
-            ]
-          },
-          "description": "<p>Lavinia, a mysterious vampire girl,<br><br />\nand Yoh, the boy destined to serve her…<br><br></p>\n<p>Lavinia has lived in seclusion, hidden from the human world,<br><br />\nupon a throne left behind by her former master.<br><br />\nNow, vampires are gathering in Tokyo.<br><br></p>\n<p>Can Lavinia survive in this world?<br><br></p>\n<p>Or──<br><br></p>\n<p>(Source: Official Website)</p>",
-          "externalLinks": [
-            {
-              "site": "Official Site",
-              "url": "https://demvamps.com/"
-            },
-            {
-              "site": "Twitter",
-              "url": "https://x.com/Demvampspj"
-            },
-            {
-              "site": "Instagram",
-              "url": "https://www.instagram.com/demvamps_pj"
-            },
-            {
-              "site": "YouTube",
-              "url": "https://www.youtube.com/@DemVamps"
-            },
-            {
-              "site": "TikTok",
-              "url": "https://www.tiktok.com/@demvamps"
-            },
-            {
-              "site": "YouTube",
-              "url": "https://www.youtube.com/playlist?list=PLOV8ENjl7EVU"
-            }
-          ],
-          "isMyList": false,
-          "descriptionTr": "<p>Lavinia, a mysterious vampire girl,<br><br />\nand Yoh, the boy destined to serve her…<br><br></p>\n<p>Lavinia has lived in seclusion, hidden from the human world,<br><br />\nupon a throne left behind by her former master.<br><br />\nNow, vampires are gathering in Tokyo.<br><br></p>\n<p>Can Lavinia survive in this world?<br><br></p>\n<p>Or──<br><br></p>\n<p>(Source: Official Website)</p>"
         },
         {
           "id": 200294,
@@ -6035,6 +5855,89 @@
           ],
           "isMyList": false,
           "descriptionTr": "<p>On her way home from school one day, Noriko is unexpectedly plunged into a strange and extraordinary fantasy world. Her troubles compound exponentially when she is rescued and befriended by a handsome young man by the name of Izark. He may be brave and courageous, but inside Izark lurks the darkest evil imaginable. And according to an ancient prophecy, Noriko possesses the power to unleash that evil. Now, inexorably bound together, these two unlikely allies must navigate a world both wondrous and hostile.<br />\n<br><br><br />\n(Source: VIZ Media)</p>"
+        },
+        {
+          "id": 216895,
+          "title": {
+            "romaji": "Aoki Denshou: Welsh & Shedar",
+            "english": "Welsh & Shedar",
+            "native": "蒼き伝承 ウェルシュ&シェーダー"
+          },
+          "synonyms": [],
+          "startDate": {
+            "year": 2026,
+            "month": 10,
+            "day": 2
+          },
+          "coverImage": {
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216895-Ofx4FSKFa4CQ.jpg",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216895-Ofx4FSKFa4CQ.jpg"
+          },
+          "bannerImage": null,
+          "nextAiringEpisode": {
+            "airingAt": 1797596700,
+            "episode": 12
+          },
+          "isAdult": false,
+          "genres": [
+            "Adventure",
+            "Fantasy"
+          ],
+          "tags": [
+            {
+              "name": "Male Protagonist",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Dragons",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Magic",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Food",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Medieval",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Adoption",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Prophecy",
+              "isMediaSpoiler": false
+            }
+          ],
+          "averageScore": 59,
+          "studios": {
+            "nodes": [
+              {
+                "name": "Studio Massket"
+              }
+            ]
+          },
+          "description": "<p>The story of Aoki Denshou Welsh &amp; Shedar follows Welsh, a teenage boy from the country who loves to cook, and Shedar, a young prince who is destined to become king one day. When the two young men with very different lives are thrown together by a chance encounter, the wheels of fate begin to turn, and soon they must work together to bring about a peaceful future by stopping a cruel despot from conquering the world.<br><br><br />\n(Source: Crunchyroll)</p>",
+          "externalLinks": [
+            {
+              "site": "Official Site",
+              "url": "https://welshandshedar-anime.com/"
+            },
+            {
+              "site": "Twitter",
+              "url": "https://x.com/WelshAndShedar"
+            },
+            {
+              "site": "YouTube",
+              "url": "https://www.youtube.com/channel/UC9_koculzguUeaTpeYJ3aSA"
+            }
+          ],
+          "isMyList": false,
+          "descriptionTr": "<p>The story of Aoki Denshou Welsh &amp; Shedar follows Welsh, a teenage boy from the country who loves to cook, and Shedar, a young prince who is destined to become king one day. When the two young men with very different lives are thrown together by a chance encounter, the wheels of fate begin to turn, and soon they must work together to bring about a peaceful future by stopping a cruel despot from conquering the world.<br><br><br />\n(Source: Crunchyroll)</p>"
         }
       ]
     }
