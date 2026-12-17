@@ -1822,6 +1822,22 @@
             {
               "name": "Alternate Universe",
               "isMediaSpoiler": false
+            },
+            {
+              "name": "Shounen",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Primarily Male Cast",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Revenge",
+              "isMediaSpoiler": true
+            },
+            {
+              "name": "Cultivation",
+              "isMediaSpoiler": false
             }
           ],
           "averageScore": 80,
@@ -2263,11 +2279,43 @@
               "isMediaSpoiler": false
             },
             {
+              "name": "Demons",
+              "isMediaSpoiler": false
+            },
+            {
               "name": "Seinen",
               "isMediaSpoiler": false
             },
             {
+              "name": "Vampire",
+              "isMediaSpoiler": true
+            },
+            {
               "name": "Slapstick",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Time Manipulation",
+              "isMediaSpoiler": true
+            },
+            {
+              "name": "Love Triangle",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Slavery",
+              "isMediaSpoiler": true
+            },
+            {
+              "name": "Kemonomimi",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Monster Girl",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Elf",
               "isMediaSpoiler": false
             },
             {
@@ -2757,11 +2805,23 @@
               "isMediaSpoiler": false
             },
             {
+              "name": "Gambling",
+              "isMediaSpoiler": false
+            },
+            {
               "name": "Fishing",
               "isMediaSpoiler": false
             },
             {
               "name": "Gods",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Espionage",
+              "isMediaSpoiler": true
+            },
+            {
+              "name": "Shrine Maiden",
               "isMediaSpoiler": false
             },
             {
