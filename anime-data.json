@@ -365,11 +365,11 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Nudity",
+              "name": "Male Protagonist",
               "isMediaSpoiler": false
             },
             {
-              "name": "Male Protagonist",
+              "name": "Nudity",
               "isMediaSpoiler": false
             },
             {
@@ -713,6 +713,10 @@
             },
             {
               "name": "Acrobatics",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Snowscape",
               "isMediaSpoiler": false
             },
             {
@@ -1534,7 +1538,15 @@
               "isMediaSpoiler": false
             },
             {
+              "name": "Slapstick",
+              "isMediaSpoiler": false
+            },
+            {
               "name": "Primarily Male Cast",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Dragons",
               "isMediaSpoiler": false
             },
             {
@@ -1543,6 +1555,14 @@
             },
             {
               "name": "Cultivation",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Cyborg",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Heterosexual",
               "isMediaSpoiler": false
             }
           ],
@@ -2887,94 +2907,6 @@
           "descriptionTr": "<p>The second season of <i>Sasaki to Pii-chan</i>.</p>"
         },
         {
-          "id": 200455,
-          "title": {
-            "romaji": "Yowaki MAX Reijou Nano ni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",
-            "english": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé",
-            "native": "弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった"
-          },
-          "synonyms": [
-            "ถึงฉันจะเป็นคุณหนูที่แสนขี้ขลาด แต่ก็ดันรับคำท้าพนันจากคู่หมั้นจอมเจ้าเล่ห์ซะแล้ว",
-            "Несмотря на то, что я очень робкая благородная девушка, я приняла пари от своего хитрого жениха"
-          ],
-          "startDate": {
-            "year": 2026,
-            "month": 10,
-            "day": 4
-          },
-          "coverImage": {
-            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx200455-P3XStRQMJ7Di.png",
-            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx200455-P3XStRQMJ7Di.png"
-          },
-          "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/200455-rlIXyuk0jHE3.jpg",
-          "nextAiringEpisode": null,
-          "isAdult": false,
-          "genres": [
-            "Comedy",
-            "Fantasy",
-            "Romance"
-          ],
-          "tags": [
-            {
-              "name": "Female Protagonist",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Reincarnation",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Isekai",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Royal Affairs",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Villainess",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Arranged Marriage",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Heterosexual",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "School",
-              "isMediaSpoiler": false
-            }
-          ],
-          "averageScore": 66,
-          "studios": {
-            "nodes": [
-              {
-                "name": "Jumondou"
-              }
-            ]
-          },
-          "description": "<p>I was reborn as a villainous daughter in a reverse harem otome game.<br />\n<br><br><br />\nAfter being sick with a high fever at the age of 10, Pia Rockwell suddenly remembered her past life as a university student in Japan. But far from going down the villainess route, all this super timid girl wants is to finally use her knowledge from when she was a grad student studying to get her doctorate in paleontology. Her ultimate goal is to become a commoner, excavate fossils, build a museum and then become a curator.<br />\n<br><br><br />\nSo in order to escape the villainess route and avoid being deported by her fiancé during the graduation ball, Pia decides to avoid the upcoming hurt and heartache and asks to break off her engagement to Rufus, the Prime Minister's son.<br />\n<br><br><br />\nBut will her cunning fiancé let her go that easily?</p>",
-          "externalLinks": [
-            {
-              "site": "Official Site",
-              "url": "https://yowaki-max-anime.com/"
-            },
-            {
-              "site": "Twitter",
-              "url": "https://x.com/yowaki_max/"
-            },
-            {
-              "site": "Crunchyroll",
-              "url": "https://www.crunchyroll.com/series/GT00365562"
-            }
-          ],
-          "isMyList": false,
-          "descriptionTr": "<p>I was reborn as a villainous daughter in a reverse harem otome game.<br />\n<br><br><br />\nAfter being sick with a high fever at the age of 10, Pia Rockwell suddenly remembered her past life as a university student in Japan. But far from going down the villainess route, all this super timid girl wants is to finally use her knowledge from when she was a grad student studying to get her doctorate in paleontology. Her ultimate goal is to become a commoner, excavate fossils, build a museum and then become a curator.<br />\n<br><br><br />\nSo in order to escape the villainess route and avoid being deported by her fiancé during the graduation ball, Pia decides to avoid the upcoming hurt and heartache and asks to break off her engagement to Rufus, the Prime Minister's son.<br />\n<br><br><br />\nBut will her cunning fiancé let her go that easily?</p>"
-        },
-        {
           "id": 203275,
           "title": {
             "romaji": "Demons' Crest",
@@ -3108,11 +3040,11 @@
           ],
           "tags": [
             {
-              "name": "Post-Apocalyptic",
+              "name": "Zombie",
               "isMediaSpoiler": false
             },
             {
-              "name": "Zombie",
+              "name": "Post-Apocalyptic",
               "isMediaSpoiler": false
             },
             {
@@ -4214,116 +4146,6 @@
           "descriptionTr": "<p>Urban legends come to life…Everyone’s heard an urban legend before, but few have ever come face-to-face with one. These phenomena are everywhere, existing in the shadows of reality. More and more of them have been appearing in the wake of the faceless kid sighted all over Japan. If you see her or one of the urban legends she brings―pray the boy in the red hood finds you before it’s too late. You won’t stand a chance on your own. But with his help, you may just live to see another day…<br />\n<br><br><br />\n(Source: Yen Press)</p>"
         },
         {
-          "id": 202079,
-          "title": {
-            "romaji": "Oji-san wa Kawaii Mono ga Osuki.",
-            "english": "Uncle's Obsession with Cute Things",
-            "native": "おじさんはカワイイものがお好き。"
-          },
-          "synonyms": [
-            "Pops Loves Kawaii Stuff",
-            "Ojikawa",
-            "おじかわ",
-            "Om-Om Suka yang Unyu-Unyu",
-            "รุ่นใหญ่หัวใจสุดคิวต์"
-          ],
-          "startDate": {
-            "year": 2026,
-            "month": 10,
-            "day": 4
-          },
-          "coverImage": {
-            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202079-nwBpDUms0Bab.png",
-            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202079-nwBpDUms0Bab.png"
-          },
-          "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/202079-oeULOdC1R1AR.jpg",
-          "nextAiringEpisode": null,
-          "isAdult": false,
-          "genres": [
-            "Comedy",
-            "Slice of Life"
-          ],
-          "tags": [
-            {
-              "name": "Work",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Cute Boys Doing Cute Things",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Office",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Male Protagonist",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Iyashikei",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Shoujo",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Primarily Adult Cast",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Animals",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Urban",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Otaku Culture",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Family Life",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "LGBTQ+ Themes",
-              "isMediaSpoiler": false
-            }
-          ],
-          "averageScore": 63,
-          "studios": {
-            "nodes": [
-              {
-                "name": "LIDENFILMS"
-              }
-            ]
-          },
-          "description": "<p>By day, Mitsutaka Oji is the handsome, dependable boss everyone admires. By night, he dotes on his favorite mascot, Pugtaro, and indulges his secret obsession with all things cute! He's kept his double life hidden for years—but one unexpected encounter turns everything upside down and forces Oji to face his feelings head-on!<br />\n<br><br><br />\n(Source: Crunchyroll)</p>",
-          "externalLinks": [
-            {
-              "site": "Official Site",
-              "url": "https://ojikawa.com/"
-            },
-            {
-              "site": "Twitter",
-              "url": "https://x.com/ojikawa_comic"
-            },
-            {
-              "site": "Crunchyroll",
-              "url": "https://www.crunchyroll.com/series/GT00385445/uncles-obsession-with-cute-things"
-            },
-            {
-              "site": "YouTube",
-              "url": "https://www.youtube.com/playlist?list=PLTx6Ft3jb3mg"
-            }
-          ],
-          "isMyList": false,
-          "descriptionTr": "<p>By day, Mitsutaka Oji is the handsome, dependable boss everyone admires. By night, he dotes on his favorite mascot, Pugtaro, and indulges his secret obsession with all things cute! He's kept his double life hidden for years—but one unexpected encounter turns everything upside down and forces Oji to face his feelings head-on!<br />\n<br><br><br />\n(Source: Crunchyroll)</p>"
-        },
-        {
           "id": 209463,
           "title": {
             "romaji": "Kanata Kara",
@@ -4343,7 +4165,10 @@
             "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209463-Yxk2q10RXgg8.jpg"
           },
           "bannerImage": null,
-          "nextAiringEpisode": null,
+          "nextAiringEpisode": {
+            "airingAt": 1798988400,
+            "episode": 13
+          },
           "isAdult": false,
           "genres": [
             "Adventure",
@@ -4369,6 +4194,14 @@
             },
             {
               "name": "Female Protagonist",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Demons",
+              "isMediaSpoiler": true
+            },
+            {
+              "name": "Magic",
               "isMediaSpoiler": false
             }
           ],
@@ -5412,10 +5245,7 @@
             "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218532-I1GCprJrJ5sm.png"
           },
           "bannerImage": null,
-          "nextAiringEpisode": {
-            "airingAt": 1797822000,
-            "episode": 12
-          },
+          "nextAiringEpisode": null,
           "isAdult": false,
           "genres": [
             "Comedy"
@@ -5528,6 +5358,97 @@
           ],
           "isMyList": false,
           "descriptionTr": "<p>Based on Keiko Shibata's picture book &quot;Pan Dorobou&quot; (Bread Thief). The picture books center on a piece of bread that also steals bread from bakeries in the city.<br><br><br />\n(Source: Anime News Network, edited)</p>"
+        },
+        {
+          "id": 218217,
+          "title": {
+            "romaji": "JK Dark Summoner to Deki......Teinai!?",
+            "english": "I’m Dating a Dark Summoner Omake Shorts",
+            "native": "JKダークサモナーとデキ……ていない!?"
+          },
+          "synonyms": [
+            "Dark Summoner to Dekiteiru Mini Anime Gekijou",
+            "ダークサモナーとできているミニアニメ劇場"
+          ],
+          "startDate": {
+            "year": 2026,
+            "month": 10,
+            "day": 5
+          },
+          "coverImage": {
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx218217-crIGlnQDg0bJ.png",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218217-crIGlnQDg0bJ.png"
+          },
+          "bannerImage": null,
+          "nextAiringEpisode": null,
+          "isAdult": false,
+          "genres": [
+            "Comedy",
+            "Ecchi",
+            "Fantasy",
+            "Romance"
+          ],
+          "tags": [],
+          "averageScore": null,
+          "studios": {
+            "nodes": [
+              {
+                "name": "Frontier Works"
+              }
+            ]
+          },
+          "description": "<p>A weekly mini anime shown with each episode of <i>Dark Summoner to Dekiteiru</i> exclusively on the AT-X broadcast of the TV anime and online on Abema.</p>",
+          "externalLinks": [
+            {
+              "site": "Official Site",
+              "url": "https://darksummoner.deregula.com/"
+            },
+            {
+              "site": "Twitter",
+              "url": "https://x.com/dksummon_anime"
+            }
+          ],
+          "isMyList": false,
+          "descriptionTr": "<p>A weekly mini anime shown with each episode of <i>Dark Summoner to Dekiteiru</i> exclusively on the AT-X broadcast of the TV anime and online on Abema.</p>"
+        },
+        {
+          "id": 216171,
+          "title": {
+            "romaji": "Majime na Kimi ni Hamaru Karada THE ANIMATION",
+            "english": null,
+            "native": "真面目なキミにハマるカラダ THE ANIMATION"
+          },
+          "synonyms": [
+            "Loosen Up"
+          ],
+          "startDate": {
+            "year": 2026,
+            "month": 11,
+            "day": 27
+          },
+          "coverImage": {
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216171-IhhbG5GAio2C.png",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216171-IhhbG5GAio2C.png"
+          },
+          "bannerImage": null,
+          "nextAiringEpisode": null,
+          "isAdult": true,
+          "genres": [
+            "Hentai"
+          ],
+          "tags": [],
+          "averageScore": 65,
+          "studios": {
+            "nodes": [
+              {
+                "name": "Studio 1st"
+              }
+            ]
+          },
+          "description": "<p>After entering college, Azusa Shirakawa was enjoying campus life, marking a fresh start from her high school days, when she had devoted herself entirely to judo. But a casual joke from her childhood friend, Sae, ignited a fire within her. <i>“Having a friends-with-benefits relationship isn't so bad, you know?”</i> She had brushed off those words as a joke, but—her “one-time fling” with Takuma, her serious and sincere childhood friend, awakened a desire within Azusa, and her body found itself unable to resist the pleasure. Contrary to her intentions, she found herself losing control time and time again. <i>“I never thought the day would come when I'd be getting my body in shape not for judo competitions, but for sex...”</i> She, who was supposed to be so strong-willed, finds herself “losing” to a man. He—serious yet lecherous—begins to “corrupt” her.<br />\n<br><br><br />\n(Source: Pinkpineapple, translated)</p>",
+          "externalLinks": [],
+          "isMyList": false,
+          "descriptionTr": "<p>After entering college, Azusa Shirakawa was enjoying campus life, marking a fresh start from her high school days, when she had devoted herself entirely to judo. But a casual joke from her childhood friend, Sae, ignited a fire within her. <i>“Having a friends-with-benefits relationship isn't so bad, you know?”</i> She had brushed off those words as a joke, but—her “one-time fling” with Takuma, her serious and sincere childhood friend, awakened a desire within Azusa, and her body found itself unable to resist the pleasure. Contrary to her intentions, she found herself losing control time and time again. <i>“I never thought the day would come when I'd be getting my body in shape not for judo competitions, but for sex...”</i> She, who was supposed to be so strong-willed, finds herself “losing” to a man. He—serious yet lecherous—begins to “corrupt” her.<br />\n<br><br><br />\n(Source: Pinkpineapple, translated)</p>"
         }
       ]
     }
