@@ -249,6 +249,10 @@
               "isMediaSpoiler": false
             },
             {
+              "name": "Oiran",
+              "isMediaSpoiler": false
+            },
+            {
               "name": "Female Protagonist",
               "isMediaSpoiler": false
             },
@@ -258,10 +262,6 @@
             },
             {
               "name": "Ojou-sama",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Oiran",
               "isMediaSpoiler": false
             },
             {
@@ -457,179 +457,7 @@
             }
           ],
           "isMyList": false,
-          "descriptionTr": "Burası Fujinasu Akademisi, şehrin dışında yer alan, en başarılı öğrencilerin bulunduğu özel bir lise.<br><br>Lise 1. Sınıf Ume Mizunoe, Japonca dersinde mükemmel notlara sahiptir ve birçok edebiyat ödülü almıştır.<br><br>Ancak fen bilimlerindeki berbat notları, sınıf yükseltme yeteneğini etkiliyor. Sınıf tekrarını önlemek amacıyla akademik durumunu geliştirmek amacıyla öğrenci konseyine üye olur.<br><br>Ancak öğrenci konseyinde karizmatik ama somurtkan öğrenci konseyi başkanı Kotobuki Hisako ve korkutucu ama nazik ve zarif sayman Arisu Terui ile tanışır. Diğer üyeler arasında arsız ve sevimli bir çocuk olan Tan Otori ve terk edilmiş küçük bir kediye benzeyen yönetici Komaro Michinoku yer alıyor. Bu, sevimli, uyumsuz ve ilginç öğrencilerle dolu yoğun bir öğrenci konseyini konu alan şakşak, yürekli, romantik bir komedinin başlangıcı!<br><br>(Kaynak: Öğrenci Konseyinin Bile Delikleri Var! Resmi Site)"
-        },
-        {
-          "id": 207329,
-          "title": {
-            "romaji": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
-            "english": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-            "native": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。　～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～"
-          },
-          "synonyms": [
-            "The Exiled Cheating Magician Enjoys an Unrestrained Second Life.: I Can Give \"Strengthening Points\" Not Only to Weapons, But Also to Everything, and I Can Unlock the Effect at Any Time of My Will, But are the Rest Okay?",
-            "Chii-Fuyo",
-            "チー付与",
-            "The Laid-Off Cheat-Granting Mage Enjoys a New Life",
-            "จอมเวทมอบพลังโกงผู้ถูกเนรเทศ กับชีวิตที่สองแสนสุข",
-            "Изгнанный читер-чародей наслаждается беззаботной второй жизнью"
-          ],
-          "startDate": {
-            "year": 2026,
-            "month": 10,
-            "day": 7
-          },
-          "coverImage": {
-            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207329-6VPeZIDfF4Sr.png",
-            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207329-6VPeZIDfF4Sr.png"
-          },
-          "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/207329-9IqRSKIsM3TC.jpg",
-          "nextAiringEpisode": {
-            "airingAt": 1797951600,
-            "episode": 12
-          },
-          "isAdult": false,
-          "genres": [
-            "Adventure",
-            "Comedy",
-            "Fantasy",
-            "Slice of Life"
-          ],
-          "tags": [
-            {
-              "name": "Surreal Comedy",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Slapstick",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Found Family",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Male Protagonist",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Urban Fantasy",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Anachronism",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Magic",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Exiled",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Chibi",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Rehabilitation",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Parody",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Swordplay",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Shounen",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Delinquents",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Gore",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Female Harem",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Satire",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Gangs",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Dragons",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Revenge",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Assassins",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Shapeshifting",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Estranged Family",
-              "isMediaSpoiler": true
-            }
-          ],
-          "averageScore": 73,
-          "studios": {
-            "nodes": [
-              {
-                "name": "P.A.WORKS"
-              }
-            ]
-          },
-          "description": "<p>Rein, an enchanter, is suddenly expelled from his guild one day. But instead of despairing, he declares, “Now I can do anything!” and begins reclaiming the massive number of enhancement points he once poured into his guildmates’ gear, setting off on a brand-new path as an adventurer.<br><br><br />\nGathering around him are people carrying wounds that don’t fade easily: a genius adventurer who shut her heart after her party was slaughtered, a warrior who lost her family, and an assassin raised from childhood to kill. Yet Rein never rejects their pasts or their scars—he accepts them all with bright, straightforward warmth.<br><br><br />\nThe stage is a unique fantasy world where Uzis, slingshots, and even yakuza exist side by side. But in this world, the more people rely on convenient technology, the more their magic weakens, and adventurers grow fragile.<br><br><br />\nIntelligent, vicious monsters roam freely, while in the underworld, outlaws bare their greed and ambition as schemes and betrayals intertwine. In a world where ideals and justice are easily crushed, adventurers fight on with nothing but their magic and their convictions.<br><br><br />\nThis is the story of those who have lost their place in the world finding a new way to live. Rein and his companions’ wild, free-spirited second life begins now!<br />\n<br><br>(Source: The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life Site)</p>",
-          "externalLinks": [
-            {
-              "site": "Twitter",
-              "url": "https://x.com/chi_fuyo"
-            },
-            {
-              "site": "Official Site",
-              "url": "https://sh-anime.shochiku.co.jp/chiifuyo-anime/"
-            },
-            {
-              "site": "TikTok",
-              "url": "https://www.tiktok.com/@chi_fuyo_official"
-            },
-            {
-              "site": "Crunchyroll",
-              "url": "https://www.crunchyroll.com/series/GT00384016/"
-            },
-            {
-              "site": "Official Site",
-              "url": "https://sh-anime.shochiku.co.jp/chiifuyo-anime/en"
-            },
-            {
-              "site": "YouTube",
-              "url": "https://www.youtube.com/playlist?list=PLcCDyXGi-y_w"
-            },
-            {
-              "site": "Bilibili TV",
-              "url": "https://www.bilibili.tv/en/media/2432178"
-            }
-          ],
-          "isMyList": false,
-          "descriptionTr": "Bir büyücü olan Rein, bir gün aniden loncasından atılır. Ancak umutsuzluğa kapılmak yerine, \"Artık her şeyi yapabilirim!\" ve bir zamanlar lonca arkadaşlarının donanımına aktardığı çok sayıda yükseltme puanını geri almaya başlayarak bir maceracı olarak yepyeni bir yola çıkıyor.<br><br>Etrafında kolay kolay solmayan yaralar taşıyan insanlar toplanıyor: partisi katledildikten sonra kalbini kapatan dahi bir maceracı, ailesini kaybeden bir savaşçı ve çocukluğundan beri öldürmek için yetiştirilen bir suikastçı. Ancak Rein onların geçmişlerini veya yaralarını asla reddetmez; hepsini parlak, doğrudan bir sıcaklıkla kabul eder.<br><br>Sahne, Uzi'lerin, sapanların ve hatta yakuza'ların yan yana var olduğu eşsiz bir fantezi dünyasıdır. Ancak bu dünyada, insanlar uygun teknolojiye ne kadar güvenirse, büyüleri de o kadar zayıflıyor ve maceracılar kırılganlaşıyor.<br><br>Zeki ve gaddar canavarlar özgürce dolaşırken, yeraltı dünyasında kanun kaçakları planlar ve ihanetler iç içe geçerken açgözlülüklerini ve hırslarını açığa vururlar. İdeallerin ve adaletin kolayca ezilebildiği bir dünyada maceracılar, sihirleri ve inançları dışında hiçbir şeyle savaşmaya devam etmiyorlar.<br><br>Bu, dünyadaki yerlerini kaybedenlerin yeni bir yaşam yolu bulmalarının hikayesidir. Rein ve arkadaşlarının vahşi, özgür ruhlu ikinci hayatı şimdi başlıyor!<br><br>(Kaynak: İşten Çıkarılan Hile Veren Büyücü, Yaşam Sitesinde İkinci Bir Kiralamanın Keyfini Çıkarıyor)"
+          "descriptionTr": "Burası Fujinasu Akademisi, şehrin dışında yer alan, en başarılı öğrencilerin bulunduğu özel bir lise.<br><br>Lise 1. Sınıf Ume Mizunoe, Japonca dersinde mükemmel notlara sahiptir ve birçok edebiyat ödülü almıştır.<br><br>Ancak fen bilimlerindeki berbat notları, sınıf yükseltme yeteneğini etkiliyor. Sınıf tekrarını önlemek amacıyla akademik durumunu geliştirmek amacıyla öğrenci konseyine üye olur.<br><br>Ancak öğrenci konseyinde karizmatik ama somurtkan öğrenci konseyi başkanı Kotobuki Hisako ve korkutucu ama nazik ve zarif sayman Arisu Terui ile tanışır. Diğer üyeler arasında arsız ve sevimli bir çocuk olan Tan Otori ve küçük, terk edilmiş bir kediye benzeyen yönetici Komaro Michinoku yer alıyor. Bu, sevimli, uyumsuz ve ilginç öğrencilerle dolu yoğun bir öğrenci konseyini konu alan şakşak, yürekli, romantik bir komedinin başlangıcı!<br><br>(Kaynak: Öğrenci Konseyinin Bile Delikleri Var! Resmi Site)"
         },
         {
           "id": 189123,
@@ -859,7 +687,7 @@
             }
           ],
           "isMyList": false,
-          "descriptionTr": "İzole edilmiş kız Koyuki; Eski okul idolü Miki; Minato, kişisel alan kavramı olmayan adam; ve nazik basketbol oyuncusu Youta. Beceriksiz, sinir bozucu ama bir o kadar da sevimli; birbiriyle kesişen kalplerin bu yetişkinliğe geçiş draması devam ediyor.<br><br>Koyuki ve Minato yakınlaştıkça birbirlerine karşı arkadaşlığın ötesine geçen duygular beslemeye başlarlar. Bu arada Youta, yıllardır içinde barındırdığı duyguları sonunda Miki'ye itiraf eder. Bazıları yüreklerini söylerken bazıları duygularını gizli tutarak yollarının ve birbirlerine olan hislerinin sürekli kesişmesine neden oluyor…<br><br>(Kaynak: Netflix)"
+          "descriptionTr": "İzole edilmiş kız Koyuki; Eski okul idolü Miki; Minato, kişisel alan kavramı olmayan adam; ve nazik basketbol oyuncusu Youta. Beceriksiz, sinir bozucu ama bir o kadar da sevimli; birbiriyle kesişen kalplerin bu yetişkinliğe geçiş draması devam ediyor.<br><br>Koyuki ve Minato yakınlaştıkça birbirlerine karşı arkadaşlığın ötesine geçen duygular beslemeye başlarlar. Bu sırada Youta, yıllardır içinde barındırdığı duyguları sonunda Miki'ye itiraf eder. Bazıları yüreklerini söylerken bazıları duygularını gizli tutarak yollarının ve birbirlerine olan hislerinin sürekli kesişmesine neden oluyor…<br><br>(Kaynak: Netflix)"
         },
         {
           "id": 178083,
@@ -956,6 +784,10 @@
             },
             {
               "name": "Urban Fantasy",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Age Regression",
               "isMediaSpoiler": false
             },
             {
@@ -1107,8 +939,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/206949-c5hfhixdgvy5.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1797942300,
-            "episode": 12
+            "airingAt": 1799151900,
+            "episode": 13
           },
           "isAdult": false,
           "genres": [
@@ -1229,7 +1061,7 @@
             }
           ],
           "isMyList": false,
-          "descriptionTr": "Büyük bir kahraman, kendisini alt edebilecek bir düşman bulamadığı için pişmanlık duyarak ölüm döşeğinde yenilgisiz yatıyor. Kaderiyle savaş alanı dışında başka bir yerde karşılaşmayı hiç düşünmemişti ve barışçıl ölümü, umutsuzca her şeyin farklı olmasını diliyordu... Ama birdenbire genç, zayıf Nia Liston'ın bedeninde kendine geldiğinde, önünde yepyeni bir mücadele vardı. Nia hasta bir çocuk, bu da dövüş formuna kavuşmadan önce kat etmesi gereken uzun bir yol olduğu anlamına geliyor. Artık kendisine hayatta ikinci bir şans verildiğine göre istediğini elde etmeye kararlıdır. Bu sefer savaşmak için yaşayacak ve ölecek! Acımasız Bakire'ye yol açın!<br><br>(Kaynak: J-Novel Kulübü)"
+          "descriptionTr": "Büyük bir kahraman, kendisini alt edebilecek bir düşman bulamadığı için pişmanlık duyarak ölüm döşeğinde yenilgisiz yatıyor. Kaderiyle savaş alanı dışında başka bir yerde karşılaşmayı hiç düşünmemişti ve barışçıl ölümü, umutsuzca her şeyin farklı olmasını diliyordu... Ama aniden genç, zayıf Nia Liston'ın bedenine girdiğinde, önünde yepyeni bir mücadele vardı. Nia hasta bir çocuk, bu da dövüş formuna kavuşmadan önce kat etmesi gereken uzun bir yol olduğu anlamına geliyor. Artık kendisine hayatta ikinci bir şans verildiğine göre istediğini elde etmeye kararlıdır. Bu sefer savaşmak için yaşayacak ve ölecek! Acımasız Bakire'ye yol açın!<br><br>(Kaynak: J-Novel Kulübü)"
         },
         {
           "id": 186541,
@@ -1314,6 +1146,10 @@
             {
               "name": "Robots",
               "isMediaSpoiler": false
+            },
+            {
+              "name": "Mahjong",
+              "isMediaSpoiler": false
             }
           ],
           "averageScore": 68,
@@ -1340,7 +1176,7 @@
             }
           ],
           "isMyList": false,
-          "descriptionTr": "Sato Takahiro, bir uzay gemisinde uyandığı güne kadar sıradan bir ofis çalışanı ve oyun meraklısıydı; bu gemi garip bir şekilde en sevdiği uzay nişancı oyunundan bir gemiye benziyordu. Donanımlı bir gemi, bebek dolu bir mürettebat ve keşfedilecek muhteşem bir evrenle, şansını en iyi şekilde değerlendirecek ve her zaman hayalini kurduğu hayatı yaratacak!<br><br>(Kaynak: Seven Seas Entertainment)"
+          "descriptionTr": "Sato Takahiro, bir uzay gemisinde uyandığı güne kadar sıradan bir ofis çalışanı ve oyun meraklısıydı; bu gemi garip bir şekilde en sevdiği uzay nişancı oyunundan bir gemiye benziyordu. Donanımlı bir gemi, bebek dolu bir mürettebat ve keşfedilecek fantastik bir evrenle, şansını en iyi şekilde değerlendirecek ve her zaman hayalini kurduğu hayatı yaratacak!<br><br>(Kaynak: Seven Seas Entertainment)"
         },
         {
           "id": 206814,
@@ -1479,7 +1315,7 @@
             }
           ],
           "isMyList": false,
-          "descriptionTr": "Majin Buu'ya karşı verilen şiddetli savaşın üzerinden birkaç yıl geçti ve Dünya nihayet kısa bir anlık barışa kavuştu. Aynı zamanda Yıkım Tanrısı Beerus uzun, derin uykusundan uyanır.<br><br>Beerus'un tüm gezegenleri yok etme konusundaki ezici gücünün farkında olan Kai ve Yüce Kai bile onun uyanışını büyük bir korkuyla izler… Bu sırada Beerus, Frieza'yı yenen bir Saiyan'ın söylentilerini duyar ve aniden Goku'nun karşısına çıkar.<br><br>Evrenin en güçlü varlığı Beerus'un hedefi olan Dünya büyük bir tehlikeyle karşı karşıyadır. Böylece Yıkım Tanrısı ile Goku ve müttefikleri arasında dünyayı sarsacak kozmik bir savaş başlar; tüm evreni sarsacak bir çatışma.<br><br>(Kaynak: Resmi Site)<br><br>Not: Akira Toriyama'nın orijinal mangasının daha sürükleyici ve aslına sadık bir temsili için çok sayıda yeni eklenen ve yeniden çizilen kesimler, yeniden yapılandırılmış bir anlatım ve güncellenmiş görseller içeren Dragon Ball Super'in \"Gelişmiş\" sürümü."
+          "descriptionTr": "Majin Buu'ya karşı verilen şiddetli savaşın üzerinden birkaç yıl geçti ve Dünya nihayet kısa bir anlık barışa kavuştu. Aynı zamanda Yıkım Tanrısı Beerus uzun, derin uykusundan uyanır.<br><br>Beerus'un tüm gezegenleri yok etme konusundaki ezici gücünün farkında olan Kai ve Yüce Kai bile onun uyanışını büyük bir korkuyla izler… Bu sırada Beerus, Frieza'yı yenen bir Saiyan'ın söylentilerini duyar ve aniden Goku'nun karşısına çıkar.<br><br>Evrenin en güçlü varlığı Beerus'un hedefi olan Dünya büyük bir tehlikeyle karşı karşıyadır. Böylece Yıkım Tanrısı ile Goku ve müttefikleri arasında dünyayı sarsacak kozmik bir savaş başlar; tüm evreni sarsacak bir çatışma.<br><br>(Kaynak: Resmi Site)<br><br>Not: Akira Toriyama'nın orijinal mangasının daha sürükleyici ve aslına sadık bir temsili için çok sayıda yeni eklenen ve yeniden çizilen kesimler, yeniden yapılandırılmış bir anlatım ve güncellenmiş görseller içeren Dragon Ball Super'in \"Geliştirilmiş\" sürümü."
         },
         {
           "id": 205896,
@@ -1601,7 +1437,7 @@
             }
           ],
           "isMyList": false,
-          "descriptionTr": "RPG oyuncusu Makoto Takatsuki, berbat beceriler ve istatistiklerle başka bir dünyaya fırlatılıyor. Ancak çok geçmeden Nuh adında bir tanrıçayla tanışır ve bu tanrıça, bereket karşılığında ondan ilk inananı olmasını ister.<br><br>(Kaynak: J-Novel Kulübü)"
+          "descriptionTr": "RPG oyuncusu Makoto Takatsuki, berbat beceriler ve istatistiklerle başka bir dünyaya fırlatılıyor. Ancak kısa süre sonra Nuh adında bir tanrıçayla tanışır ve bu tanrıça, bereket karşılığında ondan ilk inananı olmasını ister.<br><br>(Kaynak: J-Novel Kulübü)"
         },
         {
           "id": 152677,
@@ -1729,7 +1565,7 @@
             }
           ],
           "isMyList": false,
-          "descriptionTr": "Güzel, gümüş saçlı dedektif Siesta'nın kaçırılmasını önledikten sonra Kimihiko, Siesta ölene kadar dünyayı dolaşıp suç çözmeyle dolu bir hayat sürüyor. Bir yıl sonra yeni bir dava cinayet, komplo ve ölü ortağına kadar uzanan eski yaraları açacak!<br><br>(Kaynak: Crunchyroll)"
+          "descriptionTr": "Güzel, gümüş saçlı dedektif Siesta'nın kaçırılması olayını önledikten sonra Kimihiko, Siesta ölene kadar dünyayı dolaşıp suç çözmeyle dolu bir hayat sürer. Bir yıl sonra, yeni bir dava cinayet, komplo ve ölü ortağına kadar uzanan eski yaraları açacak!<br><br>(Kaynak: Crunchyroll)"
         },
         {
           "id": 211778,
@@ -1906,120 +1742,7 @@
             }
           ],
           "isMyList": false,
-          "descriptionTr": "Eski ailesinin hırslarını kırmak için SSS Sıralaması becerisi olan İnternet'i kullandıktan sonra Lorna, dünyayı dolaşmak için özgürdür. Bir sonraki durağı, manzaraları görmeyi ve taze deniz ürünlerinin tadına bakmayı umduğu liman kenti Aquas olacak. Ama geldiğinde, bir Haftalık Görev sayesinde burası yıkımın eşiğine gelir… İyi ki Lorna'nın tanrıları onun tarafında!<br><br>(Kaynak: Crunchyroll)"
-        },
-        {
-          "id": 209502,
-          "title": {
-            "romaji": "Shiotaiou no Satou-san ga Ore ni dake Amai",
-            "english": "The Cold Sato-san is Only Sweet to Me",
-            "native": "塩対応の佐藤さんが俺にだけ甘い"
-          },
-          "synonyms": [
-            "しおあま",
-            "ShioAma",
-            "The Salty Koharu Has a Soft Spot for Me",
-            "คุณซาโต้ยอดนักเมิน เธอหวานใส่ผมแค่คนเดียว",
-            "Не слишком ли ты сладкая, Бог соли Сато?"
-          ],
-          "startDate": {
-            "year": 2026,
-            "month": 10,
-            "day": 6
-          },
-          "coverImage": {
-            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209502-C81oN8M4Smlo.jpg",
-            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209502-C81oN8M4Smlo.jpg"
-          },
-          "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/209502-TATgyznMxQOe.jpg",
-          "nextAiringEpisode": {
-            "airingAt": 1797944400,
-            "episode": 12
-          },
-          "isAdult": false,
-          "genres": [
-            "Comedy",
-            "Romance"
-          ],
-          "tags": [
-            {
-              "name": "Heterosexual",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Photography",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Primarily Teen Cast",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "School",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Love Triangle",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Food",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Work",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Iyashikei",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Seinen",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Kuudere",
-              "isMediaSpoiler": false
-            }
-          ],
-          "averageScore": 65,
-          "studios": {
-            "nodes": [
-              {
-                "name": "Tezuka Productions"
-              }
-            ]
-          },
-          "description": "<p>Sato-san is the unattainable flower of the class. She is always cold and curt with classmates, but only I know she's actually very cute when she smiles, even if she's not much of a photographer.<br />\n<br><br><br />\nOshio-kun is friendly and lively, but only I know he works at his family's cafe after school. He does a great job with the cafe's SNS account, and his mischievous smile makes my heart skip a beat!<br />\n<br><br><br />\nInnocent and sweet, but sometimes frustrating, this is a 120%-pure fluffy story about two people falling in love for the first time.</p>",
-          "externalLinks": [
-            {
-              "site": "Twitter",
-              "url": "https://x.com/shioamaofficial"
-            },
-            {
-              "site": "TikTok",
-              "url": "https://www.tiktok.com/@shioama_official"
-            },
-            {
-              "site": "Instagram",
-              "url": "https://www.instagram.com/shioama_official"
-            },
-            {
-              "site": "Official Site",
-              "url": "https://shioama-anime.com"
-            },
-            {
-              "site": "Crunchyroll",
-              "url": "https://www.crunchyroll.com/series/GT00384014/the-cold-sato-san-is-only-sweet-to-me"
-            },
-            {
-              "site": "Bilibili TV",
-              "url": "https://www.bilibili.tv/en/media/2433556"
-            }
-          ],
-          "isMyList": false,
-          "descriptionTr": "Sato-san sınıfın ulaşılmaz çiçeğidir. Sınıf arkadaşlarına karşı her zaman soğuk ve sert davranıyor ama pek fotoğrafçı olmasa da gülümsediğinde gerçekten çok tatlı olduğunu biliyorum.<br><br>Oshio-kun arkadaş canlısı ve hayat dolu ama okuldan sonra ailesinin kafesinde çalıştığını sadece ben biliyorum. Kafenin SNS hesabını kullanarak harika bir iş çıkarıyor ve muzip gülümsemesi kalbimin atmasını sağlıyor!<br><br>Masum ve tatlı ama bazen sinir bozucu olan bu, iki kişinin ilk kez aşık olmasını konu alan %120 saf, yumuşak bir hikaye."
+          "descriptionTr": "Lorna, eski ailesinin hırslarını kırmak için SSS Sıralaması becerisi olan İnternet'i kullandıktan sonra dünyayı dolaşmakta özgürdür. Bir sonraki durağı, manzaraları görmeyi ve taze deniz ürünlerinin tadına bakmayı umduğu liman kenti Aquas olacak. Ama geldiğinde, bir Haftalık Görev sayesinde burası yıkımın eşiğindedir… İyi ki Lorna'nın tanrıları onun tarafında!<br><br>(Kaynak: Crunchyroll)"
         },
         {
           "id": 204011,
@@ -2290,7 +2013,7 @@
             }
           ],
           "isMyList": false,
-          "descriptionTr": "\"Maske\" onu takan herkese güç verir.<br><br>Bazen bu, sonsuz olasılık ya da hayal edilemeyecek bir trajedi anlamına gelir…<br><br>Efsanevi maske yapımcısı Gaston Roux'un öğrencisi Peru, \"Savaşçı Tanrının Maskesi\"nin kontrolüne girer ve istemeden arkadaşlarını, hatta kendi efendisini öldürür.<br><br>Peru, bu tür trajedilerin tekrar yaşanmasını önlemek için Gaston'un dünyaya yayılan tüm maskelerini yok etmeye yemin ediyor. İşlediği günahlarla yüzleşerek yolculuğuna çıkar. Yeni arkadaşlarla tanışmak, ardından güçlü düşmanlarla yüzleşmek. Oğlan yoluna devam ediyor. Efendisine karşı işlediği günahların kefaretini ödeyebileceği güne kadar.<br><br>(Kaynak: Vermillion Mask İngilizce Sitesi)"
+          "descriptionTr": "\"Maske\" onu takan herkese güç verir.<br><br>Bazen bu, sonsuz olasılık veya hayal edilemeyecek bir trajedi anlamına gelir…<br><br>Efsanevi maske yapımcısı Gaston Roux'un öğrencisi Peru, \"Savaşçı Tanrının Maskesi\"nin kontrolüne girer ve istemeden arkadaşlarını, hatta kendi efendisini öldürür.<br><br>Peru, bu tür trajedilerin tekrar yaşanmasını önlemek için Gaston'un dünyaya yayılan tüm maskelerini yok etmeye yemin ediyor. İşlediği günahlarla yüzleşerek yolculuğuna çıkar. Yeni arkadaşlarla tanışmak, ardından güçlü düşmanlarla yüzleşmek. Oğlan yoluna devam ediyor. Efendisine karşı işlediği günahların kefaretini ödeyebileceği güne kadar.<br><br>(Kaynak: Vermillion Mask İngilizce Sitesi)"
         },
         {
           "id": 186742,
@@ -2397,118 +2120,6 @@
           ],
           "isMyList": false,
           "descriptionTr": "Bu, Akademi Şehri'nin \"Karanlık Tarafı\"nda yaşayan dört kızın hikayesidir.<br><br>\"ESP\"nin genel bir bilim olarak kabul edildiği Akademi Şehri'nde. Barışın arkasında kamuoyuna açıklanamayacak görevler üstlenen bir Karanlık Taraf örgütü var.<br><br>\"ITEM\" dört kızdan oluşan elit bir birimdir. Takitsubo Rikou, yetenekleri olanların yaydığı AIM alanlarını okuyabiliyor ve takip edebiliyor. Patlayıcılar ve tuzaklar kullanarak savaşta başarılı olan Frenda Seivelun.<br><br>Azotu istediği zaman manipüle edebilen ve savunma rolü oynayan Kinuhata Saiai. Ve Academy City'nin gurur duyduğu 7 Espers'tan biri: Mugino Shizuri. Akademi Şehri'nin karanlığında özgürce yaşıyorlar ve sessizce gözlerini hedeflerine dikiyorlar...!<br><br>Bu, sonunda korkunç bir olaya yol açan bir karşılaşma, dostluk ve karanlığın hikayesidir!<br><br>(Kaynak: Kadokawa, çevrildi)"
-        },
-        {
-          "id": 198727,
-          "title": {
-            "romaji": "Chitose-kun wa Ramune Bin no Naka Part 2",
-            "english": "Chitose Is in the Ramune Bottle 2nd Cour",
-            "native": "千歳くんはラムネ瓶のなか 2クール"
-          },
-          "synonyms": [
-            "Chiramune",
-            "チラムネ",
-            "Chitose Is in the Ramune Bottle Part 2",
-            "ชีวิตรสโซดาของจิโตเสะคุง 2"
-          ],
-          "startDate": {
-            "year": 2026,
-            "month": 10,
-            "day": 13
-          },
-          "coverImage": {
-            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx198727-BL0JTpg0G8tq.jpg",
-            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx198727-BL0JTpg0G8tq.jpg"
-          },
-          "bannerImage": null,
-          "nextAiringEpisode": {
-            "airingAt": 1797948000,
-            "episode": 11
-          },
-          "isAdult": false,
-          "genres": [
-            "Comedy",
-            "Romance"
-          ],
-          "tags": [
-            {
-              "name": "Female Harem",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "School",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Primarily Female Cast",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Primarily Teen Cast",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Heterosexual",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Male Protagonist",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Baseball",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Philosophy",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Basketball",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Love Triangle",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Writing",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Urban",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Female Protagonist",
-              "isMediaSpoiler": false
-            }
-          ],
-          "averageScore": 79,
-          "studios": {
-            "nodes": [
-              {
-                "name": "feel."
-              }
-            ]
-          },
-          "description": "<p>The second part of <i>Chitose-kun wa Ramune Bin no Naka</i>.</p>",
-          "externalLinks": [
-            {
-              "site": "Official Site",
-              "url": "https://chiramune.com/"
-            },
-            {
-              "site": "Twitter",
-              "url": "https://x.com/anime_chiramune"
-            },
-            {
-              "site": "Crunchyroll",
-              "url": "https://www.crunchyroll.com/series/GT00364783/chitose-is-in-the-ramune-bottle"
-            }
-          ],
-          "isMyList": false,
-          "descriptionTr": "Chitose-kun wa Ramune Bin no Naka'nın ikinci kısmı."
         },
         {
           "id": 176314,
@@ -3455,7 +3066,7 @@
             }
           ],
           "isMyList": false,
-          "descriptionTr": "Sekiz krallıktan oluşan bir kıtanın kalbinde Marronnier Krallığı yatıyor. Generali Baribara'nın her biri benzersiz bir yeteneğe sahip olan ve şövalye komutanı olarak görev yapan yedi oğlu vardır. Bir gün bir prensesi kahramanca kurtarmak gibi asil bir amaca bağlı olan kardeşler, yedi komşu krallığa iyi niyet elçisi olarak yola çıkarlar. Bu bilinmeyen topraklarda onları ne gibi karşılaşmalar, denemeler ve kaderler bekliyor?<br><br>(Kaynak: Amazon Prime Videosu)"
+          "descriptionTr": "Sekiz krallıktan oluşan bir kıtanın kalbinde Marronnier Krallığı yatıyor. Generali Baribara'nın, her biri benzersiz bir yeteneğe sahip olan ve şövalye komutanı olarak görev yapan yedi oğlu vardır. Bir gün bir prensesi kahramanca kurtarmak gibi asil bir amaca bağlı olan kardeşler, yedi komşu krallığa iyi niyet elçisi olarak yola çıkarlar. Bu bilinmeyen topraklarda onları nasıl karşılaşmalar, denemeler ve kaderler bekliyor?<br><br>(Kaynak: Amazon Prime Videosu)"
         },
         {
           "id": 187316,
@@ -3478,8 +3089,8 @@
           },
           "bannerImage": null,
           "nextAiringEpisode": {
-            "airingAt": 1797949800,
-            "episode": 12
+            "airingAt": 1798554600,
+            "episode": 13
           },
           "isAdult": false,
           "genres": [
@@ -3550,116 +3161,6 @@
           ],
           "isMyList": false,
           "descriptionTr": "Riliu ve Jowy her zaman omuz omuza savaştılar ve savaş alanının ötesinde bir geleceğin hayalini kurdular. Ancak savaş Highland Krallığı'nı sardığında çocukluk arkadaşları kendilerinden çok daha büyük bir mücadelenin içine sürüklenir. Kaderin 108 Yıldızı toplanmaya başlarken, çocuklar inançlarına meydan okuyacak ve arkadaşlıklarını test edecek bir çatışmayla yüzleşmek zorundadır.<br><br>(Kaynak: Crunchyroll)<br><br>Not: İlk bölüm, standart 24 dakikalık bölümün aksine ~50 dakikalık bir çalışma süresiyle yayınlandı."
-        },
-        {
-          "id": 200294,
-          "title": {
-            "romaji": "Choujun! Choujou Senpai",
-            "english": "Super Psychic Policeman Chojo",
-            "native": "超巡！超条先輩"
-          },
-          "synonyms": [
-            "ตำรวจคู่หูพลังจิต",
-            "Патрульный-экстрасенс Тёдзё"
-          ],
-          "startDate": {
-            "year": 2026,
-            "month": 10,
-            "day": 6
-          },
-          "coverImage": {
-            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx200294-E6KIgkFaJOfG.jpg",
-            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx200294-E6KIgkFaJOfG.jpg"
-          },
-          "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/200294-PPEwId1xfGNO.jpg",
-          "nextAiringEpisode": {
-            "airingAt": 1797948000,
-            "episode": 12
-          },
-          "isAdult": false,
-          "genres": [
-            "Comedy",
-            "Slice of Life"
-          ],
-          "tags": [
-            {
-              "name": "Police",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Super Power",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Shounen",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Primarily Adult Cast",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Real Robot",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Surreal Comedy",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Parody",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Meta",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Urban",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Crossover",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Tokusatsu",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Card Battle",
-              "isMediaSpoiler": true
-            }
-          ],
-          "averageScore": 65,
-          "studios": {
-            "nodes": [
-              {
-                "name": "Arvo Animation"
-              }
-            ]
-          },
-          "description": "<p>The ultimate police duo is here to keep the peace! Rookie officer Nao just joined the force. She’s got a black belt in judo and earned the nickname “Gorilla” for her insane strength. Then there’s her partner Chojo, who wields every psychic power imaginable. But for a guy who can read minds, he still can’t seem to read the room. Now, these two are taking on crime together in Chinjuku.<br />\n<br><br><br />\n(Source: Crunchyroll)</p>",
-          "externalLinks": [
-            {
-              "site": "Official Site",
-              "url": "https://chojun-anime.com/"
-            },
-            {
-              "site": "Twitter",
-              "url": "https://twitter.com/Chojun_Anime/"
-            },
-            {
-              "site": "Crunchyroll",
-              "url": "https://www.crunchyroll.com/series/GT00384013/super-psychic-policeman-chojo"
-            },
-            {
-              "site": "YouTube",
-              "url": "https://www.youtube.com/show/VLPLOokMcLWT1nA?sbp=KgtPeUx3a1g0Q0djTUAB"
-            }
-          ],
-          "isMyList": false,
-          "descriptionTr": "Nihai polis ikilisi barışı korumak için burada! Çaylak subay Nao teşkilata yeni katıldı. Judoda siyah kuşak sahibidir ve çılgın gücünden dolayı \"Goril\" lakabını kazanmıştır. Bir de akla gelebilecek her türlü psişik gücü kullanan ortağı Chojo var. Ancak zihin okuyabilen bir adama göre hâlâ odayı okuyamıyor gibi görünüyor. Şimdi bu ikisi Chinjuku'da suça birlikte göğüs geriyorlar.<br><br>(Kaynak: Crunchyroll)"
         },
         {
           "id": 203473,
@@ -3831,87 +3332,7 @@
             }
           ],
           "isMyList": false,
-          "descriptionTr": "Noriko bir gün okuldan eve dönerken kendisini beklenmedik bir şekilde tuhaf ve sıra dışı bir fantastik dünyanın içinde bulur. Kurtarılıp Izark adında yakışıklı bir genç adamla arkadaş olunca sorunları katlanarak artar. Cesur ve cesaretli olabilir ama Izark'ın içinde akla gelebilecek en karanlık kötülük gizleniyor. Ve eski bir kehanete göre Noriko, bu kötülüğü serbest bırakacak güce sahiptir. Şimdi, amansız bir şekilde birbirine bağlı olan bu iki alışılmadık müttefik, hem harika hem de düşmanca bir dünyada yol almak zorunda.<br><br>(Kaynak: VIZ Medya)"
-        },
-        {
-          "id": 216895,
-          "title": {
-            "romaji": "Aoki Denshou: Welsh & Shedar",
-            "english": "Welsh & Shedar",
-            "native": "蒼き伝承 ウェルシュ&シェーダー"
-          },
-          "synonyms": [],
-          "startDate": {
-            "year": 2026,
-            "month": 10,
-            "day": 2
-          },
-          "coverImage": {
-            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216895-Ofx4FSKFa4CQ.jpg",
-            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216895-Ofx4FSKFa4CQ.jpg"
-          },
-          "bannerImage": null,
-          "nextAiringEpisode": null,
-          "isAdult": false,
-          "genres": [
-            "Adventure",
-            "Fantasy"
-          ],
-          "tags": [
-            {
-              "name": "Male Protagonist",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Dragons",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Magic",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Food",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Medieval",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Adoption",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Prophecy",
-              "isMediaSpoiler": false
-            }
-          ],
-          "averageScore": 58,
-          "studios": {
-            "nodes": [
-              {
-                "name": "Studio Massket"
-              }
-            ]
-          },
-          "description": "<p>The story of Aoki Denshou Welsh &amp; Shedar follows Welsh, a teenage boy from the country who loves to cook, and Shedar, a young prince who is destined to become king one day. When the two young men with very different lives are thrown together by a chance encounter, the wheels of fate begin to turn, and soon they must work together to bring about a peaceful future by stopping a cruel despot from conquering the world.<br><br><br />\n(Source: Crunchyroll)</p>",
-          "externalLinks": [
-            {
-              "site": "Official Site",
-              "url": "https://welshandshedar-anime.com/"
-            },
-            {
-              "site": "Twitter",
-              "url": "https://x.com/WelshAndShedar"
-            },
-            {
-              "site": "YouTube",
-              "url": "https://www.youtube.com/channel/UC9_koculzguUeaTpeYJ3aSA"
-            }
-          ],
-          "isMyList": false,
-          "descriptionTr": "Aoki Denshou Welsh & Shedar'ın hikayesi, taşralı, yemek yapmayı seven genç bir çocuk olan Welsh'i ve kaderinde bir gün kral olacak genç bir prens olan Shedar'ı konu alıyor. Birbirinden çok farklı hayatlara sahip iki genç adam şans eseri bir karşılaşma sonucu bir araya gelince kaderin çarkları dönmeye başlar ve çok geçmeden zalim bir despotun dünyayı fethetmesini engelleyerek barışçıl bir gelecek yaratmak için birlikte çalışmak zorunda kalırlar.<br><br>(Kaynak: Crunchyroll)"
+          "descriptionTr": "Noriko bir gün okuldan eve dönerken kendisini beklenmedik bir şekilde tuhaf ve sıra dışı bir fantezi dünyasının içinde bulur. Kurtarılıp Izark adında yakışıklı bir genç adamla arkadaş olunca sorunları katlanarak artar. Cesur ve cesaretli olabilir ama Izark'ın içinde akla gelebilecek en karanlık kötülük gizleniyor. Ve eski bir kehanete göre Noriko, bu kötülüğü serbest bırakacak güce sahiptir. Şimdi, amansız bir şekilde birbirine bağlı olan bu iki alışılmadık müttefik, hem harika hem de düşmanca bir dünyada yol almak zorunda.<br><br>(Kaynak: VIZ Medya)"
         },
         {
           "id": 213658,
@@ -3989,7 +3410,7 @@
             }
           ],
           "isMyList": false,
-          "descriptionTr": "Diamond no Ace II. Perde'nin devamı: İkinci Sezon."
+          "descriptionTr": "Diamond no Ace perde II: İkinci Sezon'un devamı."
         },
         {
           "id": 199594,
@@ -4185,7 +3606,7 @@
             }
           ],
           "isMyList": false,
-          "descriptionTr": "Ooarai Kız takımının ve kendilerini tankın yoluna adamış diğer öğrencilerin (etraflarını saran renkli karakterlerle birlikte) anlatılmamış günlük yaşamlarına ve okullar arası etkileşimlerine derinlemesine bir bakış!<br><br>(Kaynak: Resmi Web Sitesi, tercüme)<br><br>Not: Dizinin Aralık 2025'ten itibaren Japonya'da dört bölümlük bir tiyatro ön gösterimi yapıldı. Düzenli TV yayını Ekim 2026'da başladı.<br><br>• Bölüm 1, 26 Aralık 2025'te sinemalarda gösterime girecek.<br><br>• Bölüm 2, 30 Ocak 2026'da sinemalarda gösterime girecek.<br><br>• 3. Bölüm 6 Mart 2026'da sinemalarda gösterime girecek.<br><br>• Bölüm 4, 10 Nisan 2026'da sinemalarda gösterime girecek."
+          "descriptionTr": "Ooarai Kız takımının ve kendilerini tankın yoluna adamış diğer öğrencilerin (onları çevreleyen renkli karakterlerle birlikte) anlatılmamış günlük yaşamlarına ve okullar arası etkileşimlerine derinlemesine bir bakış!<br><br>(Kaynak: Resmi Web Sitesi, tercüme)<br><br>Not: Dizinin Aralık 2025'ten itibaren Japonya'da dört bölümlük bir tiyatro ön gösterimi yapıldı. Düzenli TV yayını Ekim 2026'da başladı.<br><br>• Bölüm 1, 26 Aralık 2025'te sinemalarda gösterime girecek.<br><br>• Bölüm 2, 30 Ocak 2026'da sinemalarda gösterime girecek.<br><br>• Bölüm 3, 6 Mart 2026'da sinemalarda gösterime girecek.<br><br>• Bölüm 4, 10 Nisan 2026'da sinemalarda gösterime girecek."
         },
         {
           "id": 199426,
@@ -4262,7 +3683,7 @@
               "isMediaSpoiler": true
             }
           ],
-          "averageScore": 61,
+          "averageScore": 62,
           "studios": {
             "nodes": [
               {
@@ -4398,7 +3819,7 @@
             }
           ],
           "isMyList": false,
-          "descriptionTr": "Hikaye, robot Dandivine'ın gizemli Aposdoll'u yenmesinden 20 yıl sonra geçiyor. Dünya artık huzur içinde. Ancak Dandivine'in oyuncaklarına güvenen oyuncak üreticisi Kasuga düşüşe geçti. Böylece Kasuga'nın başkanı Genjuro Shijima, Dandivine'in yeniden canlanması için dua etti ve Aposdoll aniden geri döndü. Lise öğrencisi Gekiha Shijima, Dandivine'in eski baş pilotu olan amcası Yusaku Kuroiwa'dan dev robotu bizzat pilotluk yapması için bir davet alır.<br><br>(Kaynak: Anime Haber Ağı)"
+          "descriptionTr": "Hikaye, robot Dandivine'ın gizemli Aposdoll'u yenmesinden 20 yıl sonra geçiyor. Dünya artık huzur içinde. Ancak Dandivine'in oyuncaklarına güvenen oyuncak üreticisi Kasuga düşüşe geçti. Böylece Kasuga'nın başkanı Genjuro Shijima, Dandivine'in yeniden canlanması için dua etti ve Aposdoll aniden geri döndü. Lise öğrencisi Gekiha Shijima, Dandivine'in eski ana pilotu olan amcası Yusaku Kuroiwa'dan dev robotu bizzat pilotluk yapması için bir davet alır.<br><br>(Kaynak: Anime Haber Ağı)"
         },
         {
           "id": 179876,
@@ -4418,10 +3839,7 @@
             "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx179876-Wg62CAzp5WQ1.jpg"
           },
           "bannerImage": null,
-          "nextAiringEpisode": {
-            "airingAt": 1797957900,
-            "episode": 11
-          },
+          "nextAiringEpisode": null,
           "isAdult": false,
           "genres": [
             "Mecha",
@@ -4571,8 +3989,8 @@
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/187990-iDUZ4BGtmEct.jpg",
           "nextAiringEpisode": {
-            "airingAt": 1797948000,
-            "episode": 11
+            "airingAt": 1798552800,
+            "episode": 12
           },
           "isAdult": false,
           "genres": [
@@ -4935,7 +4353,7 @@
             "Romance"
           ],
           "tags": [],
-          "averageScore": null,
+          "averageScore": 53,
           "studios": {
             "nodes": [
               {
@@ -5048,7 +4466,7 @@
           "description": "<p>Kazu reunites with his childhood friend, Shion, for the first time in a long while. He falls for her all over again as he realizes she’s become even more beautiful, but despite this long-awaited reunion, she seems somehow distant… Shion is harboring a secret Kazu knows nothing about. Though Shion also harbors secret feelings for Kazu, her father, with practiced ease, runs his hands over her sensitive spots and forces her to be “friendly” with him once again today…!<br />\n<br><br><br />\n(Source: Getchu, translated)</p>",
           "externalLinks": [],
           "isMyList": false,
-          "descriptionTr": "Kazu, çocukluk arkadaşı Shion ile uzun aradan sonra ilk kez yeniden bir araya gelir. Onun daha da güzelleştiğini fark ettiğinde ona yeniden aşık olur, ancak bu uzun zamandır beklenen buluşmaya rağmen, o bir şekilde mesafeli görünmektedir... Shion, Kazu'nun hakkında hiçbir şey bilmediği bir sır saklamaktadır. Shion aynı zamanda Kazu'ya karşı gizli duygular beslese de babası, alışılmış bir rahatlıkla ellerini onun hassas noktalarının üzerinde gezdiriyor ve onu bugün bir kez daha onunla \"arkadaşça\" olmaya zorluyor...!<br><br>(Kaynak: Getchu, tercüme)"
+          "descriptionTr": "Kazu, çocukluk arkadaşı Shion ile uzun süre sonra ilk kez yeniden bir araya gelir. Onun daha da güzelleştiğini fark ettiğinde ona yeniden aşık olur, ancak bu uzun zamandır beklenen buluşmaya rağmen, o bir şekilde mesafeli görünmektedir... Shion, Kazu'nun hakkında hiçbir şey bilmediği bir sır saklamaktadır. Shion aynı zamanda Kazu'ya karşı gizli duygular beslese de babası, alışılmış bir rahatlıkla ellerini onun hassas noktalarının üzerinde gezdiriyor ve onu bugün bir kez daha onunla \"arkadaşça\" olmaya zorluyor...!<br><br>(Kaynak: Getchu, tercüme)"
         },
         {
           "id": 218938,
@@ -5183,6 +4601,70 @@
           "descriptionTr": "Jitaku Studio'nun erotik oyununa dayanmaktadır.<br><br>Hatsune Nijo'nun zevkleri, bir çocukluk arkadaşının annesinin etkisiyle tamamen çarpıtılmış ve onu gyaru (kız) modası ve kültürüne karşı yoğun bir takıntıya bırakmıştı.<br><br>Yıllar sonra, Hatsune'nin saplantısı daha da derinleşti; ideal gyaru kişiliğini kendisi somutlaştırmak için karşı cinsin kıyafetlerini giymeye başladığı noktaya kadar. Sonra bir gün, küçük kız kardeşi Tsukune Nijo'dan bir mesaj aldı: \"Hey, Abi! Yani, okulum yakın zamanda öğrencilerin günlük kıyafetler giymelerine izin vermeye başladı...\" \"Eğer hâlâ bu 'kız' olayını seviyorsan, neden benimle okula gelmiyorsun?\" Onun bu sapkın takıntısının tedavisi yoktu. Bu yüzden bunu benimsemeye ve hayatı kendi şartlarına göre yaşamaya karar verdi! Bu kararlılıkla Hatsune memleketine döndü ve okula transfer olmaya karar verdi. Yeni bir okul hayatı başlıyor; onun farklı kıyafetlerini giyen ikinci kişiliğini tamamen kabul eden ve kutlayan gyaru kızlarıyla birlikte geçirilen bir hayat!<br><br>(Kaynak: Pembe ananas, çevrildi)"
         },
         {
+          "id": 209709,
+          "title": {
+            "romaji": "Sirotan",
+            "english": null,
+            "native": "しろたん"
+          },
+          "synonyms": [],
+          "startDate": {
+            "year": 2026,
+            "month": 10,
+            "day": 3
+          },
+          "coverImage": {
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209709-Wz8BKL1fm5MC.png",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209709-Wz8BKL1fm5MC.png"
+          },
+          "bannerImage": null,
+          "nextAiringEpisode": null,
+          "isAdult": false,
+          "genres": [],
+          "tags": [
+            {
+              "name": "Kids",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Iyashikei",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Animals",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Coastal",
+              "isMediaSpoiler": false
+            }
+          ],
+          "averageScore": null,
+          "studios": {
+            "nodes": [
+              {
+                "name": "Lesprit"
+              }
+            ]
+          },
+          "description": "",
+          "externalLinks": [
+            {
+              "site": "YouTube",
+              "url": "https://www.youtube.com/@AnimeSirotan_off"
+            },
+            {
+              "site": "Official Site",
+              "url": "https://www.tv-asahi.co.jp/sirotan/"
+            },
+            {
+              "site": "Twitter",
+              "url": "https://x.com/anime_sirotan"
+            }
+          ],
+          "isMyList": false
+        },
+        {
           "id": 208367,
           "title": {
             "romaji": "Duel Masters LOST: Danzai no Shounen",
@@ -5231,6 +4713,222 @@
           ],
           "isMyList": false,
           "descriptionTr": "Duel Masters LOST'un devamı: Boukyaku no Taiyou."
+        },
+        {
+          "id": 215989,
+          "title": {
+            "romaji": "Ochiru Part Tsuma - Toshishita Otoko to no Jouji ni Oboreta Hate ni...",
+            "english": null,
+            "native": "堕ちるパート妻 年下男との情事に溺れた果てに…"
+          },
+          "synonyms": [
+            "Fallen Part-Time Wife: Succumbing to an Affair with a Younger Man"
+          ],
+          "startDate": {
+            "year": 2026,
+            "month": 11,
+            "day": 27
+          },
+          "coverImage": {
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx215989-jXzvgQ6QVAhj.png",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx215989-jXzvgQ6QVAhj.png"
+          },
+          "bannerImage": null,
+          "nextAiringEpisode": {
+            "airingAt": 1801148400,
+            "episode": 2
+          },
+          "isAdult": true,
+          "genres": [
+            "Hentai"
+          ],
+          "tags": [
+            {
+              "name": "Boobjob",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Masturbation",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Large Breasts",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Age Gap",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "MILF",
+              "isMediaSpoiler": false
+            }
+          ],
+          "averageScore": null,
+          "studios": {
+            "nodes": [
+              {
+                "name": "Suzuki Mirano petit"
+              }
+            ]
+          },
+          "description": "<p>Based on the erotic game by Studio Pork.<br />\n<br><br><br />\nSunao Saiki, who had just moved into an apartment, was a student preparing for college entrance exams. He began his new life living alone with a somber expression. However, after meeting the wife of the couple next door and being captivated by her beauty, Sunao’s new life began to brighten up. <i>“I’m Ayano Shinonome, your neighbor. Nice to meet you.”</i> By chance, Sunao ended up working at the same part-time job as Ayano. As Ayano kindly looked out for him both at work and in the apartment, Sunao gradually found himself drawn to her. But she was a married woman. Sunao tried to hold back, yet his feelings were impossible to suppress, and he spent his days torn by inner conflict. At the same time, Ayano, too, began to see the likeness of her first love in Sunao and started to view him as a man… The memory of a first love, the warmth of a married woman. Separated by just a single wall, a dangerous romance begins to blossom.<br />\n<br><br><br />\n(Source: Getchu, translated)</p>",
+          "externalLinks": [],
+          "isMyList": false,
+          "descriptionTr": "Studio Pork'un erotik oyununa dayanmaktadır.<br><br>Bir apartman dairesine yeni taşınan Sunao Saiki, üniversiteye giriş sınavlarına hazırlanan bir öğrenciydi. Yeni hayatına kasvetli bir ifadeyle yalnız yaşayarak başladı. Ancak yan komşu çiftin eşiyle tanışıp onun güzelliğinden büyülenen Sunao'nun yeni hayatı renklenmeye başlar. \"Ben Ayano Shinonome, komşunuz. Tanıştığımıza memnun oldum.\" Şans eseri Sunao, Ayano ile aynı yarı zamanlı işte çalışmaya başladı. Ayano hem işte hem de dairede ona nazik bir şekilde göz kulak olurken, Sunao yavaş yavaş ona ilgi duymaya başladı. Ama o evli bir kadındı. Sunao kendini tutmaya çalıştı ama duygularını bastırmak imkansızdı ve günlerini iç çatışmalarla parçalanarak geçirdi. Aynı zamanda Ayano da ilk aşkının benzerini Sunao'da görmeye ve onu bir erkek olarak görmeye başlamıştır... İlk aşkın anısı, evli bir kadının sıcaklığı. Aralarında tek bir duvarla ayrılan tehlikeli bir aşk filizlenmeye başlar.<br><br>(Kaynak: Getchu, tercüme)"
+        },
+        {
+          "id": 206215,
+          "title": {
+            "romaji": "Wu Dong Qiankun 7",
+            "english": null,
+            "native": "武动乾坤 第7季"
+          },
+          "synonyms": [
+            "Martial Universe 7th Season"
+          ],
+          "startDate": {
+            "year": 2026,
+            "month": 11,
+            "day": 29
+          },
+          "coverImage": {
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206215-bmriRWFtSSo0.jpg",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206215-bmriRWFtSSo0.jpg"
+          },
+          "bannerImage": null,
+          "nextAiringEpisode": {
+            "airingAt": 1798336800,
+            "episode": 7
+          },
+          "isAdult": false,
+          "genres": [
+            "Action",
+            "Adventure",
+            "Fantasy"
+          ],
+          "tags": [
+            {
+              "name": "Full CGI",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Cultivation",
+              "isMediaSpoiler": false
+            }
+          ],
+          "averageScore": null,
+          "studios": {
+            "nodes": [
+              {
+                "name": "Motion Magic"
+              }
+            ]
+          },
+          "description": "<p>The seventh season of <i>Wu Dong Qiankun</i>.</p>",
+          "externalLinks": [
+            {
+              "site": "Tencent Video",
+              "url": "https://v.qq.com/x/cover/mzc002006ukshj8/i4101r1xqf1.html"
+            }
+          ],
+          "isMyList": false,
+          "descriptionTr": "Wu Dong Qiankun'un yedinci sezonu."
+        },
+        {
+          "id": 214974,
+          "title": {
+            "romaji": "Da Xia Shou Mu Ren",
+            "english": "The Guardian of Daxia",
+            "native": "大夏守墓人"
+          },
+          "synonyms": [],
+          "startDate": {
+            "year": 2026,
+            "month": 9,
+            "day": 30
+          },
+          "coverImage": {
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214974-fM9q0ki7fCVl.jpg",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214974-fM9q0ki7fCVl.jpg"
+          },
+          "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/214974-jMZ2CpV2lKip.jpg",
+          "nextAiringEpisode": {
+            "airingAt": 1797991200,
+            "episode": 27
+          },
+          "isAdult": false,
+          "genres": [
+            "Action",
+            "Fantasy"
+          ],
+          "tags": [
+            {
+              "name": "Full CGI",
+              "isMediaSpoiler": false
+            }
+          ],
+          "averageScore": null,
+          "studios": {
+            "nodes": [
+              {
+                "name": "Soyep"
+              }
+            ]
+          },
+          "description": "<p>Ten years ago, after a blood moon lasted three days, monsters, deities, mystic eyes, and ghost stories came in succession. As the mysterious and the uncanny fall upon the human world. Horror and despair roam the land. As humans, should we kneel in submission, wail in tears, or unsheathe our blades? This is a new age, and this age belongs to the transcendent! Opening the gate to the transcendent, Su Bai beholds a new world...<br />\n<br><br><br />\n(Source: WeTV)</p>",
+          "externalLinks": [
+            {
+              "site": "Tencent Video",
+              "url": "https://v.qq.com/x/cover/mzc00200kums5rm/c41011ty8o9.html"
+            },
+            {
+              "site": "WeTV",
+              "url": "https://wetv.vip/en/album/u8v9n7jt737ky4v"
+            }
+          ],
+          "isMyList": false,
+          "descriptionTr": "On yıl önce, üç gün süren kanlı ayın ardından canavarlar, tanrılar, mistik gözler ve hayalet hikayeleri art arda ortaya çıktı. Gizemli ve tekinsiz insan dünyasının üzerine çökerken. Ülkede korku ve umutsuzluk kol geziyor. İnsanlar olarak boyun eğip diz çökmeli miyiz, gözyaşları içinde feryat mı etmeliyiz, yoksa kılıçlarımızı kınından mı çıkarmalıyız? Bu yeni bir çağdır ve bu çağ aşkın olana aittir! Aşkınlığa giden kapıyı açan Su Bai, yeni bir dünyaya tanık olur...<br><br>(Kaynak: WeTV)"
+        },
+        {
+          "id": 214443,
+          "title": {
+            "romaji": "Hitori Tsuma",
+            "english": null,
+            "native": "ヒトリ妻"
+          },
+          "synonyms": [],
+          "startDate": {
+            "year": 2026,
+            "month": 10,
+            "day": 30
+          },
+          "coverImage": {
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214443-0xrurj3XnjFD.png",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx214443-0xrurj3XnjFD.png"
+          },
+          "bannerImage": null,
+          "nextAiringEpisode": {
+            "airingAt": 1798124400,
+            "episode": 2
+          },
+          "isAdult": true,
+          "genres": [
+            "Hentai"
+          ],
+          "tags": [],
+          "averageScore": null,
+          "studios": {
+            "nodes": [
+              {
+                "name": "Nur"
+              }
+            ]
+          },
+          "description": "<p>Here we go again… Yukina had come to visit her husband, who’d been injured at work, but she was dumbfounded to see him striking up conversations with every woman in sight. She ignored him and sat down on a bench in the hallway. Then, a cup of coffee was handed to her. It was from Yuto, a young man visiting his girlfriend—whom he’d met recently—and who was doting on her with a friendly, refreshing charm. For Yukina, who couldn’t help but compare him to her husband, it was just a distraction—perfect for simply watching—and she was supposed to be savoring that moment…<br />\n<br><br><br />\nAfter seeing a flyer for a part-time job at a newly opened café, she rushed in. Standing across from her at the counter was Yuto, the man she’d met at the hospital. She was hired on the spot, and at the newly opened shop, it was just her and Yuto, the owner… For this married woman, who had devoted herself entirely to her husband, this new encounter marked the beginning of a daily life steeped in transgression—lewd, maddening, and utterly intoxicating…<br />\n<br><br><br />\n(Source: Getchu, translated)</p>",
+          "externalLinks": [],
+          "isMyList": false,
+          "descriptionTr": "İşte yine başlıyoruz... Yukina iş yerinde yaralanan kocasını ziyarete gelmişti ama onun gördüğü her kadınla sohbet ettiğini görünce şaşkına döndü. Onu umursamadı ve koridordaki bir banka oturdu. Daha sonra kendisine bir fincan kahve ikram edildi. Mesaj, yakın zamanda tanıştığı kız arkadaşını ziyaret eden ve arkadaş canlısı, canlandırıcı bir çekicilikle ona bağlı olan genç bir adam olan Yuto'dan geliyordu. Onu kocasıyla karşılaştırmadan edemeyen Yukina için bu sadece dikkat dağıtıcı bir şeydi - sadece izlemek için mükemmeldi - ve o anın tadını çıkarması gerekiyordu...<br><br>Yeni açılan bir kafede yarı zamanlı bir iş ilanı gördükten sonra içeri daldı. Tezgahta karşısında, hastanede tanıştığı adam Yuto duruyordu. Hemen işe alındı ve yeni açılan mağazada sadece o ve sahibi Yuto vardı... Kendini tamamen kocasına adayan bu evli kadın için bu yeni karşılaşma, günahlarla dolu - ahlaksız, çıldırtıcı ve son derece sarhoş edici - bir günlük yaşamın başlangıcına işaret ediyordu...<br><br>(Kaynak: Getchu, tercüme)"
         }
       ]
     }
