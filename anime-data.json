@@ -834,91 +834,6 @@
           "descriptionTr": "<p>Sequel to <i>Tokyo Revengers: Tenjiku-hen</i>.</p>"
         },
         {
-          "id": 172192,
-          "title": {
-            "romaji": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
-            "english": "A Returner's Magic Should be Special Season 2",
-            "native": "帰還者の魔法は特別です 第2期"
-          },
-          "synonyms": [
-            "Gwihwanjaui Mabeobeun",
-            "Teukbyeolhaeya Hamnida",
-            "귀환자의 마법은 특별해야 합니다",
-            "พลังขั้นเทพของจอมเวทจุติใหม่ ซีซั่น 2"
-          ],
-          "startDate": {
-            "year": 2026,
-            "month": 10,
-            "day": 8
-          },
-          "coverImage": {
-            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx172192-W7P5xEUaxF3y.jpg",
-            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx172192-W7P5xEUaxF3y.jpg"
-          },
-          "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/172192-jibcmb7wdbzk.jpg",
-          "nextAiringEpisode": {
-            "airingAt": 1798040700,
-            "episode": 12
-          },
-          "isAdult": false,
-          "genres": [
-            "Action",
-            "Adventure",
-            "Fantasy"
-          ],
-          "tags": [
-            {
-              "name": "Swordplay",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Magic",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Male Protagonist",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "CGI",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Alternate Universe",
-              "isMediaSpoiler": true
-            }
-          ],
-          "averageScore": 69,
-          "studios": {
-            "nodes": [
-              {
-                "name": "Arvo Animation"
-              }
-            ]
-          },
-          "description": "<p>In a land dominated by the formidable Shadow Worlds, most of humanity has been destroyed. To rescue their planet from impending doom, six brave heroes fight a perilous battle…and fail. But there’s a glimpse of hope when Desir, one of the last mages, is suddenly sent back in time 13 years! Now armed with knowledge of the grim future, can he alter the course of history and save the world?<br />\n<br><br><br />\n(Source: Crunchyroll)</p>",
-          "externalLinks": [
-            {
-              "site": "Twitter",
-              "url": "https://twitter.com/returners_magic"
-            },
-            {
-              "site": "Official Site",
-              "url": "https://returners-magic.com/"
-            },
-            {
-              "site": "Crunchyroll",
-              "url": "https://www.crunchyroll.com/series/GEXH3W207/a-returners-magic-should-be-special"
-            },
-            {
-              "site": "Bilibili TV",
-              "url": "https://www.bilibili.tv/en/media/2432495"
-            }
-          ],
-          "isMyList": false,
-          "descriptionTr": "<p>In a land dominated by the formidable Shadow Worlds, most of humanity has been destroyed. To rescue their planet from impending doom, six brave heroes fight a perilous battle…and fail. But there’s a glimpse of hope when Desir, one of the last mages, is suddenly sent back in time 13 years! Now armed with knowledge of the grim future, can he alter the course of history and save the world?<br />\n<br><br><br />\n(Source: Crunchyroll)</p>"
-        },
-        {
           "id": 206949,
           "title": {
             "romaji": "Kyouran Reijou Nia Liston",
@@ -1464,8 +1379,8 @@
           },
           "bannerImage": null,
           "nextAiringEpisode": {
-            "airingAt": 1798029000,
-            "episode": 12
+            "airingAt": 1798633800,
+            "episode": 13
           },
           "isAdult": false,
           "genres": [
@@ -1566,183 +1481,6 @@
           ],
           "isMyList": false,
           "descriptionTr": "<p>After thwarting a hijacking with beautiful, silver-haired detective Siesta, Kimihiko leads a life of globe-trotting and crime-solving—until Siesta dies. A year later, a new case will open old wounds as it threads murder, conspiracy, and his dead partner!<br />\n<br><br><br />\n(Source: Crunchyroll)</p>"
-        },
-        {
-          "id": 211778,
-          "title": {
-            "romaji": "Sekai Saikyou no Majo, Hajimemashita",
-            "english": "The World's Strongest Witch",
-            "native": "世界最強の魔女、始めました"
-          },
-          "synonyms": [
-            "Sekai Saikyou no Majo, Hajimemashita: Watashi dake \"Kouryaku Site\" wo Mireru Sekai de Jiyuu ni Ikimasu",
-            "世界最強の魔女、始めました　～私だけ『攻略サイト』を見れる世界で自由に生きます～",
-            "Sekamajo",
-            "せかまじょ",
-            "แม่มดสุดแกร่งแห่งปฐพี ออกโรงแล้วค่ะ"
-          ],
-          "startDate": {
-            "year": 2026,
-            "month": 10,
-            "day": 7
-          },
-          "coverImage": {
-            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211778-0MXK5HqVFBYH.jpg",
-            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211778-0MXK5HqVFBYH.jpg"
-          },
-          "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/211778-ZbXEhqfFkj62.jpg",
-          "nextAiringEpisode": {
-            "airingAt": 1798030800,
-            "episode": 12
-          },
-          "isAdult": false,
-          "genres": [
-            "Action",
-            "Comedy",
-            "Fantasy"
-          ],
-          "tags": [
-            {
-              "name": "Cute Girls Doing Cute Things",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Meta",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Magic",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Parody",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Primarily Female Cast",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Female Protagonist",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Virtual World",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Travel",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Clone",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Estranged Family",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Medieval",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Dragons",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Cult",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Elf",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Dungeon",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Coastal",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Witch",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Shounen",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Gambling",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Fishing",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Gods",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Espionage",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Shrine Maiden",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Pandemic",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Religion",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Spearplay",
-              "isMediaSpoiler": false
-            }
-          ],
-          "averageScore": 71,
-          "studios": {
-            "nodes": [
-              {
-                "name": "Bridge"
-              },
-              {
-                "name": "Aisle"
-              }
-            ]
-          },
-          "description": "<p>After using her SSS-Rank skill, Internet, to crush her former family’s ambitions, Lorna is free to travel the world. Her next stop is the port town of Aquas, where she hopes to see the sights and chow down on some fresh seafood. But when she arrives, the place is on the brink of destruction thanks to a certain Weekly Quest… Good thing Lorna has the gods on her side!<br />\n<br><br><br />\n(Source: Crunchyroll)</p>",
-          "externalLinks": [
-            {
-              "site": "Official Site",
-              "url": "https://sekamajo-anime.com/"
-            },
-            {
-              "site": "Twitter",
-              "url": "https://x.com/sekamajo_anime"
-            },
-            {
-              "site": "Crunchyroll",
-              "url": "https://www.crunchyroll.com/series/GT00384009/the-worlds-strongest-witch"
-            },
-            {
-              "site": "Bilibili TV",
-              "url": "https://www.bilibili.tv/en/media/2432827"
-            },
-            {
-              "site": "YouTube",
-              "url": "https://www.youtube.com/playlist?list=PLLJ_VmZxSJuY"
-            }
-          ],
-          "isMyList": false,
-          "descriptionTr": "<p>After using her SSS-Rank skill, Internet, to crush her former family’s ambitions, Lorna is free to travel the world. Her next stop is the port town of Aquas, where she hopes to see the sights and chow down on some fresh seafood. But when she arrives, the place is on the brink of destruction thanks to a certain Weekly Quest… Good thing Lorna has the gods on her side!<br />\n<br><br><br />\n(Source: Crunchyroll)</p>"
         },
         {
           "id": 204011,
@@ -1893,6 +1631,54 @@
             {
               "name": "Crossdressing",
               "isMediaSpoiler": false
+            },
+            {
+              "name": "Female Harem",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Shounen",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Primarily Female Cast",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Female Protagonist",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Nudity",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "War",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Fitness",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Maids",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Bisexual",
+              "isMediaSpoiler": true
+            },
+            {
+              "name": "Cult",
+              "isMediaSpoiler": true
+            },
+            {
+              "name": "Elf",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Found Family",
+              "isMediaSpoiler": true
             },
             {
               "name": "Class Struggle",
@@ -2122,176 +1908,6 @@
           "descriptionTr": "<p>This is a story of four girls living in the &quot;Dark Side&quot; of Academy City.<br><br />\n<br><br />\nIn Academy City where &quot;ESP&quot; has been recognized as a general science. Behind the peace, there is a Dark Side organization that undertakes missions that cannot be made public.<br><br />\n<br><br />\n&quot;ITEM&quot; is an elite unit consisting of four girls. Takitsubo Rikou is able to read and track the AIM fields emitted by those with abilities. Frenda Seivelun, who excels in combat using explosives and traps.<br><br />\n<br><br />\nKinuhata Saiai, who can manipulate nitrogen at will and plays a defensive role. And one of the 7 Espers that Academy City is proud of: Mugino Shizuri. They live freely in the darkness of the Academy City, and quietly set their sights on their target...!<br><br />\n<br><br />\nThis is a story of encounter, friendship, and darkness that eventually leads to a terrible incident!<br><br />\n<br><br />\n(Source: Kadokawa, translated)</p>"
         },
         {
-          "id": 176314,
-          "title": {
-            "romaji": "Sasaki to Pii-chan Season 2",
-            "english": "Sasaki and Peeps Season 2",
-            "native": "佐々木とピーちゃん シーズン２"
-          },
-          "synonyms": [
-            "佐々木とピーちゃん 第２期",
-            "Sasaki to Pii-chan 2nd Season",
-            "ささピー 2",
-            "SasaPii 2",
-            "ซาซากิกับพีจัง ซีซั่น 2"
-          ],
-          "startDate": {
-            "year": 2026,
-            "month": 10,
-            "day": 7
-          },
-          "coverImage": {
-            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx176314-lpvca6vjmkeO.jpg",
-            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx176314-lpvca6vjmkeO.jpg"
-          },
-          "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/176314-nj2hmqbGQ9HJ.jpg",
-          "nextAiringEpisode": {
-            "airingAt": 1798030800,
-            "episode": 12
-          },
-          "isAdult": false,
-          "genres": [
-            "Comedy",
-            "Fantasy",
-            "Mahou Shoujo"
-          ],
-          "tags": [
-            {
-              "name": "Magic",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Military",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Henshin",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Crossover",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Dragons",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Urban Fantasy",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Urban",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Death Game",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Proxy Battle",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Medieval",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Male Protagonist",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Economics",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Conspiracy",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Yandere",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Female Harem",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Politics",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Isekai",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Animals",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Language Barrier",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Royal Affairs",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Estranged Family",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Demons",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Angels",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Gore",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Vore",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Police",
-              "isMediaSpoiler": false
-            }
-          ],
-          "averageScore": 70,
-          "studios": {
-            "nodes": [
-              {
-                "name": "SILVER LINK."
-              }
-            ]
-          },
-          "description": "<p>The second season of <i>Sasaki to Pii-chan</i>.</p>",
-          "externalLinks": [
-            {
-              "site": "Twitter",
-              "url": "https://twitter.com/sasaki_pichan"
-            },
-            {
-              "site": "Official Site",
-              "url": "https://sasapi-anime.com/"
-            },
-            {
-              "site": "Crunchyroll",
-              "url": "https://www.crunchyroll.com/series/G5PHNM935/sasaki-and-peeps"
-            },
-            {
-              "site": "Bilibili TV",
-              "url": "https://www.bilibili.tv/en/media/2412591"
-            }
-          ],
-          "isMyList": false,
-          "descriptionTr": "<p>The second season of <i>Sasaki to Pii-chan</i>.</p>"
-        },
-        {
           "id": 203275,
           "title": {
             "romaji": "Demons' Crest",
@@ -2485,6 +2101,10 @@
               "isMediaSpoiler": false
             },
             {
+              "name": "Virtual World",
+              "isMediaSpoiler": true
+            },
+            {
               "name": "Gyaru",
               "isMediaSpoiler": false
             },
@@ -2503,10 +2123,6 @@
             {
               "name": "Fashion",
               "isMediaSpoiler": false
-            },
-            {
-              "name": "Virtual World",
-              "isMediaSpoiler": true
             }
           ],
           "averageScore": 58,
@@ -3014,11 +2630,11 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Crossdressing",
+              "name": "Royal Affairs",
               "isMediaSpoiler": false
             },
             {
-              "name": "Royal Affairs",
+              "name": "Crossdressing",
               "isMediaSpoiler": false
             },
             {
@@ -3031,10 +2647,6 @@
             },
             {
               "name": "Female Protagonist",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Male Harem",
               "isMediaSpoiler": false
             },
             {
@@ -3218,7 +2830,7 @@
               "isMediaSpoiler": false
             }
           ],
-          "averageScore": 52,
+          "averageScore": 51,
           "studios": {
             "nodes": [
               {
@@ -3386,7 +2998,7 @@
               "isMediaSpoiler": false
             }
           ],
-          "averageScore": 83,
+          "averageScore": 84,
           "studios": {
             "nodes": [
               {
@@ -3737,10 +3349,7 @@
             "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213068-aFSedkY5bQ4m.png"
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/213068-EQba2gbIKAy5.jpg",
-          "nextAiringEpisode": {
-            "airingAt": 1798039800,
-            "episode": 12
-          },
+          "nextAiringEpisode": null,
           "isAdult": false,
           "genres": [
             "Action",
@@ -4048,7 +3657,15 @@
               "isMediaSpoiler": false
             },
             {
+              "name": "Ghost",
+              "isMediaSpoiler": true
+            },
+            {
               "name": "Gyaru",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Tokusatsu",
               "isMediaSpoiler": false
             }
           ],
@@ -4081,94 +3698,6 @@
           ],
           "isMyList": false,
           "descriptionTr": "<p>Sergeant Keroro comes to conquer Earth, only to get captured and stuck living with the Hinata family!<br><br />\n<br><br />\n(Source: Crunchyroll)</p>"
-        },
-        {
-          "id": 199068,
-          "title": {
-            "romaji": "Shin Tennis no Ouji-sama: U-17 WORLD CUP Kesshou Member Ketteisen",
-            "english": "The Prince of Tennis II U-17 WORLD CUP: Final Member Selection Match",
-            "native": "新テニスの王子様 U-17 WORLD CUP 決勝メンバー決定戦"
-          },
-          "synonyms": [],
-          "startDate": {
-            "year": 2026,
-            "month": 10,
-            "day": 1
-          },
-          "coverImage": {
-            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199068-2afNaytl50Ko.png",
-            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199068-2afNaytl50Ko.png"
-          },
-          "bannerImage": null,
-          "nextAiringEpisode": {
-            "airingAt": 1798038000,
-            "episode": 13
-          },
-          "isAdult": false,
-          "genres": [
-            "Action",
-            "Comedy",
-            "Sports"
-          ],
-          "tags": [
-            {
-              "name": "Shounen",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Male Protagonist",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Primarily Male Cast",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Ensemble Cast",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Tennis",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Foreign",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Primarily Teen Cast",
-              "isMediaSpoiler": false
-            }
-          ],
-          "averageScore": 59,
-          "studios": {
-            "nodes": [
-              {
-                "name": "M.S.C"
-              }
-            ]
-          },
-          "description": "<p>Old rivalries reignite as Team Japan players face off to earn spots in the lineup for the World Cup final.<br />\n<br><br><br />\n(Source: Crunchyroll News)</p>",
-          "externalLinks": [
-            {
-              "site": "Twitter",
-              "url": "https://x.com/shintenianime"
-            },
-            {
-              "site": "Official Site",
-              "url": "http://tenipuri.jp/u17/selection-match/"
-            },
-            {
-              "site": "YouTube",
-              "url": "https://www.youtube.com/@アニメ新テニスの王子様オフィシャ"
-            },
-            {
-              "site": "Crunchyroll",
-              "url": "https://www.crunchyroll.com/series/G65VP3106/the-prince-of-tennis-ii"
-            }
-          ],
-          "isMyList": false,
-          "descriptionTr": "<p>Old rivalries reignite as Team Japan players face off to earn spots in the lineup for the World Cup final.<br />\n<br><br><br />\n(Source: Crunchyroll News)</p>"
         },
         {
           "id": 194207,
@@ -4897,6 +4426,191 @@
           "externalLinks": [],
           "isMyList": false,
           "descriptionTr": "<p>Takeru, a married salaryman on a business trip to the countryside, meets Nazuna Tokiwa—a &quot;gal&quot;—through a dating app. Nazuna is a calculated &quot;little devil&quot; type who actively uses her charms to ensnare men. Shortly after meeting, the two engage in a passionate sexual encounter in a “sex den”—a secluded house tucked away in a remote corner of the countryside—<br />\n<br><br><br />\n(Source: Showten, translated)</p>"
+        },
+        {
+          "id": 216617,
+          "title": {
+            "romaji": "Futanari Jinja wa Otome Ochinpo Soudansho",
+            "english": null,
+            "native": "ふたなり神社は乙女おチ○ポ相談所"
+          },
+          "synonyms": [],
+          "startDate": {
+            "year": 2026,
+            "month": 12,
+            "day": 4
+          },
+          "coverImage": {
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216617-EfEXreUg9Zn4.png",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216617-EfEXreUg9Zn4.png"
+          },
+          "bannerImage": null,
+          "nextAiringEpisode": {
+            "airingAt": 1801753200,
+            "episode": 3
+          },
+          "isAdult": true,
+          "genres": [
+            "Hentai"
+          ],
+          "tags": [
+            {
+              "name": "Threesome",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Futanari",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "LGBTQ+ Themes",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Yuri",
+              "isMediaSpoiler": false
+            }
+          ],
+          "averageScore": null,
+          "studios": {
+            "nodes": []
+          },
+          "description": "",
+          "externalLinks": [],
+          "isMyList": false
+        },
+        {
+          "id": 216620,
+          "title": {
+            "romaji": "Lingjing Xingzhe",
+            "english": "Spiritual Realm Walker",
+            "native": "灵境行者"
+          },
+          "synonyms": [],
+          "startDate": {
+            "year": 2026,
+            "month": 9,
+            "day": 3
+          },
+          "coverImage": {
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216620-gmh5YqN85UQn.jpg",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216620-gmh5YqN85UQn.jpg"
+          },
+          "bannerImage": null,
+          "nextAiringEpisode": null,
+          "isAdult": false,
+          "genres": [
+            "Action",
+            "Adventure",
+            "Supernatural"
+          ],
+          "tags": [
+            {
+              "name": "Full CGI",
+              "isMediaSpoiler": false
+            }
+          ],
+          "averageScore": null,
+          "studios": {
+            "nodes": [
+              {
+                "name": "Motion Magic"
+              }
+            ]
+          },
+          "description": "<p>Its Spiritual Realms are bizarre and full of twists. After a mysterious black card turns him into a Night Wandering Deity, protagonist Zhang Yuanqing is pulled into a conspiracy-laden struggle between two rival camps of justice and evil.<br><br>(Source: WeTV)</p>",
+          "externalLinks": [
+            {
+              "site": "Tencent Video",
+              "url": "https://v.qq.com/x/cover/mzc0020082u0tna/l41027ih4yx.html"
+            },
+            {
+              "site": "WeTV",
+              "url": "https://wetv.vip/en/album/4k07bqf0y57nfnl"
+            },
+            {
+              "site": "YouTube",
+              "url": "https://www.youtube.com/playlist?list=PLe-UOCnEc6J8"
+            }
+          ],
+          "isMyList": false,
+          "descriptionTr": "<p>Its Spiritual Realms are bizarre and full of twists. After a mysterious black card turns him into a Night Wandering Deity, protagonist Zhang Yuanqing is pulled into a conspiracy-laden struggle between two rival camps of justice and evil.<br><br>(Source: WeTV)</p>"
+        },
+        {
+          "id": 217941,
+          "title": {
+            "romaji": "Hitozuma to Netorare Ryokou Jou: Hajimete no Netorare",
+            "english": null,
+            "native": "人妻と寝取られ旅行 上巻 初めての寝取られ"
+          },
+          "synonyms": [],
+          "startDate": {
+            "year": 2026,
+            "month": 12,
+            "day": 11
+          },
+          "coverImage": {
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217941-mKLQabW8POTj.png",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217941-mKLQabW8POTj.png"
+          },
+          "bannerImage": null,
+          "nextAiringEpisode": {
+            "airingAt": 1802358000,
+            "episode": 2
+          },
+          "isAdult": true,
+          "genres": [
+            "Hentai"
+          ],
+          "tags": [],
+          "averageScore": null,
+          "studios": {
+            "nodes": []
+          },
+          "description": "<p>Up until that day, Yumiko had always thought the neighborhood association president was a good-natured man with a constant, cheerful smile. But he was a man who skillfully exploited people’s good intentions—and Yumiko, unable to refuse him, found herself accompanying him on a scouting trip for the association’s upcoming hot spring excursion. Upon arrival, she found the room comfortable, the hot springs soothing, and the dinner and drinks delicious. Sensing the president’s thoughtful gestures, it didn’t take long for her to let her guard down and set aside her initial wariness. Having lowered her defenses, she drifted into a deep sleep. When she awoke, the president was looming over her, forcefully thrusting his penis inside her. Though initially bewildered, she found herself completely captivated in an instant. Three months later, the time for the neighborhood trip arrived. Even as she felt a sense of resentment, she found both her body and her heart being swept along.<br />\n<br><br><br />\n(Source: Mediabank, translated)</p>",
+          "externalLinks": [],
+          "isMyList": false,
+          "descriptionTr": "<p>Up until that day, Yumiko had always thought the neighborhood association president was a good-natured man with a constant, cheerful smile. But he was a man who skillfully exploited people’s good intentions—and Yumiko, unable to refuse him, found herself accompanying him on a scouting trip for the association’s upcoming hot spring excursion. Upon arrival, she found the room comfortable, the hot springs soothing, and the dinner and drinks delicious. Sensing the president’s thoughtful gestures, it didn’t take long for her to let her guard down and set aside her initial wariness. Having lowered her defenses, she drifted into a deep sleep. When she awoke, the president was looming over her, forcefully thrusting his penis inside her. Though initially bewildered, she found herself completely captivated in an instant. Three months later, the time for the neighborhood trip arrived. Even as she felt a sense of resentment, she found both her body and her heart being swept along.<br />\n<br><br><br />\n(Source: Mediabank, translated)</p>"
+        },
+        {
+          "id": 217459,
+          "title": {
+            "romaji": "Anemone",
+            "english": null,
+            "native": "姉モネ"
+          },
+          "synonyms": [],
+          "startDate": {
+            "year": 2026,
+            "month": 12,
+            "day": 25
+          },
+          "coverImage": {
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217459-Ndh8043V6SLZ.png",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217459-Ndh8043V6SLZ.png"
+          },
+          "bannerImage": null,
+          "nextAiringEpisode": {
+            "airingAt": 1798124400,
+            "episode": 1
+          },
+          "isAdult": true,
+          "genres": [
+            "Hentai"
+          ],
+          "tags": [],
+          "averageScore": null,
+          "studios": {
+            "nodes": [
+              {
+                "name": "Nur"
+              }
+            ]
+          },
+          "description": "<p><i>&quot;Never before had I experienced anything like this—let alone something this intense.&quot;</i><br />\n<br><br><br />\nExhausted by life with an indifferent, selfish husband, Ayaha—having signed up for a &quot;mom-katsu&quot; (sugar dating) site out of mere curiosity—found herself in a one-time, illicit encounter with a man she met there. Realizing how dangerous it was, Ayaha decided to leave that moment in the past, never looking back. But now, that same man stands before her—as her own daughter’s boyfriend.<br />\n<br><br><br />\n<i>&quot;No—you’re my daughter’s boyfriend, aren’t you? You need to forget about what happened back then...&quot;</i><br />\n<br><br><br />\nAyaha tries to pretend it never happened, only to learn that for him, too, that encounter had remained an unforgettable, smoldering memory. The warmth and tenderness she had tried so hard to forget—along with a pleasure so intense it threatened to drown her—something she could never have found with her husband. As the feelings she had kept locked away were drawn back toward him, Ayaha could no longer hide the throbbing, swelling ache deep within her body.<br />\n<br><br><br />\n(Source: Getchu, translated)</p>",
+          "externalLinks": [],
+          "isMyList": false,
+          "descriptionTr": "<p><i>&quot;Never before had I experienced anything like this—let alone something this intense.&quot;</i><br />\n<br><br><br />\nExhausted by life with an indifferent, selfish husband, Ayaha—having signed up for a &quot;mom-katsu&quot; (sugar dating) site out of mere curiosity—found herself in a one-time, illicit encounter with a man she met there. Realizing how dangerous it was, Ayaha decided to leave that moment in the past, never looking back. But now, that same man stands before her—as her own daughter’s boyfriend.<br />\n<br><br><br />\n<i>&quot;No—you’re my daughter’s boyfriend, aren’t you? You need to forget about what happened back then...&quot;</i><br />\n<br><br><br />\nAyaha tries to pretend it never happened, only to learn that for him, too, that encounter had remained an unforgettable, smoldering memory. The warmth and tenderness she had tried so hard to forget—along with a pleasure so intense it threatened to drown her—something she could never have found with her husband. As the feelings she had kept locked away were drawn back toward him, Ayaha could no longer hide the throbbing, swelling ache deep within her body.<br />\n<br><br><br />\n(Source: Getchu, translated)</p>"
         }
       ]
     }
