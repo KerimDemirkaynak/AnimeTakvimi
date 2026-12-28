@@ -168,7 +168,10 @@
             "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx206814-PVVzRbf1IQpe.jpg"
           },
           "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/206814-ARuwrZJAGONN.jpg",
-          "nextAiringEpisode": null,
+          "nextAiringEpisode": {
+            "airingAt": 1799590500,
+            "episode": 13
+          },
           "isAdult": false,
           "genres": [
             "Action",
@@ -1216,108 +1219,6 @@
           "descriptionTr": "<p>On her way home from school one day, Noriko is unexpectedly plunged into a strange and extraordinary fantasy world. Her troubles compound exponentially when she is rescued and befriended by a handsome young man by the name of Izark. He may be brave and courageous, but inside Izark lurks the darkest evil imaginable. And according to an ancient prophecy, Noriko possesses the power to unleash that evil. Now, inexorably bound together, these two unlikely allies must navigate a world both wondrous and hostile.<br />\n<br><br><br />\n(Source: VIZ Media)</p>"
         },
         {
-          "id": 199426,
-          "title": {
-            "romaji": "Hotel Inhumans 2nd Season",
-            "english": "HOTEL INHUMANS Season 2",
-            "native": "ホテル・インヒューマンズ 第2期"
-          },
-          "synonyms": [
-            "โรงแรมเพชฌฆาต ซีซัน 2"
-          ],
-          "startDate": {
-            "year": 2026,
-            "month": 10,
-            "day": 4
-          },
-          "coverImage": {
-            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199426-0nBgTV9BrcJn.jpg",
-            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199426-0nBgTV9BrcJn.jpg"
-          },
-          "bannerImage": null,
-          "nextAiringEpisode": null,
-          "isAdult": false,
-          "genres": [
-            "Action",
-            "Drama"
-          ],
-          "tags": [
-            {
-              "name": "Episodic",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Work",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Crime",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Inn",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Assassins",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Male Protagonist",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Female Protagonist",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Guns",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Boys' Love",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Yuri",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "LGBTQ+ Themes",
-              "isMediaSpoiler": true
-            }
-          ],
-          "averageScore": 62,
-          "studios": {
-            "nodes": [
-              {
-                "name": "Bridge"
-              }
-            ]
-          },
-          "description": "<p>The second season of <i>Hotel Inhumans</i>.</p>",
-          "externalLinks": [
-            {
-              "site": "Twitter",
-              "url": "https://x.com/HIH_PR"
-            },
-            {
-              "site": "Official Site",
-              "url": "https://hotel-inhumans.com/"
-            },
-            {
-              "site": "Crunchyroll",
-              "url": "https://www.crunchyroll.com/series/GXJHM3G08/hotel-inhumans"
-            },
-            {
-              "site": "YouTube",
-              "url": "https://www.youtube.com/playlist?list=PLL3w2EaZKrjI"
-            }
-          ],
-          "isMyList": false,
-          "descriptionTr": "<p>The second season of <i>Hotel Inhumans</i>.</p>"
-        },
-        {
           "id": 215835,
           "title": {
             "romaji": "Umayuru: Full Gate!",
@@ -1609,58 +1510,6 @@
           ],
           "isMyList": false,
           "descriptionTr": "<p>Sergeant Keroro comes to conquer Earth, only to get captured and stuck living with the Hinata family!<br><br />\n<br><br />\n(Source: Crunchyroll)</p>"
-        },
-        {
-          "id": 218217,
-          "title": {
-            "romaji": "JK Dark Summoner to Deki......Teinai!?",
-            "english": "I’m Dating a Dark Summoner Omake Shorts",
-            "native": "JKダークサモナーとデキ……ていない!?"
-          },
-          "synonyms": [
-            "Dark Summoner to Dekiteiru Mini Anime Gekijou",
-            "ダークサモナーとできているミニアニメ劇場"
-          ],
-          "startDate": {
-            "year": 2026,
-            "month": 10,
-            "day": 5
-          },
-          "coverImage": {
-            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx218217-crIGlnQDg0bJ.png",
-            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218217-crIGlnQDg0bJ.png"
-          },
-          "bannerImage": null,
-          "nextAiringEpisode": null,
-          "isAdult": false,
-          "genres": [
-            "Comedy",
-            "Ecchi",
-            "Fantasy",
-            "Romance"
-          ],
-          "tags": [],
-          "averageScore": 55,
-          "studios": {
-            "nodes": [
-              {
-                "name": "Frontier Works"
-              }
-            ]
-          },
-          "description": "<p>A weekly mini anime shown with each episode of <i>Dark Summoner to Dekiteiru</i> exclusively on the AT-X broadcast of the TV anime and online on Abema.</p>",
-          "externalLinks": [
-            {
-              "site": "Official Site",
-              "url": "https://darksummoner.deregula.com/"
-            },
-            {
-              "site": "Twitter",
-              "url": "https://x.com/dksummon_anime"
-            }
-          ],
-          "isMyList": false,
-          "descriptionTr": "<p>A weekly mini anime shown with each episode of <i>Dark Summoner to Dekiteiru</i> exclusively on the AT-X broadcast of the TV anime and online on Abema.</p>"
         },
         {
           "id": 194207,
