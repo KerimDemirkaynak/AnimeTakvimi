@@ -654,7 +654,7 @@
         {
           "id": 195448,
           "title": {
-            "romaji": "MONOGATARI Series: OFF & MONSTER Season Wazamonogatari: Karen Ogre",
+            "romaji": "MONOGATARI Series: OFF & MONSTER Season - Wazamonogatari: Karen Ogre",
             "english": null,
             "native": "〈物語〉シリーズ オフ&モンスターシーズン 業物語 かれんオウガ"
           },
@@ -665,8 +665,8 @@
             "day": 31
           },
           "coverImage": {
-            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195448-tdRfXlBhpWF0.jpg",
-            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195448-tdRfXlBhpWF0.jpg"
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195448-S7Pw4XDOkfvw.jpg",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx195448-S7Pw4XDOkfvw.jpg"
           },
           "bannerImage": null,
           "nextAiringEpisode": {
@@ -713,7 +713,7 @@
               }
             ]
           },
-          "description": "<p>Continuation of <i> Monogatari Series: Off &amp; Monster Season</i>.</p>",
+          "description": "<p>Continuation of <i> Monogatari Series: Off &amp; Monster Season</i>.<br><br><br />\nKaren Ogre follows the titular Araragi sister as she prepares to reach the next stage of her karate journey. Now in her first year of high school, she heads to three different monstrous mountains to conquer them all, though someone – or something! – mysterious awaits her at the peak.<br />\n<br><br><br />\n(Source: Crunchyroll News)</p>",
           "externalLinks": [
             {
               "site": "Official Site",
@@ -738,10 +738,14 @@
             {
               "site": "TikTok",
               "url": "https://www.tiktok.com/@monogatari_anime"
+            },
+            {
+              "site": "Crunchyroll",
+              "url": "https://www.crunchyroll.com/series/GNVHKN9W2/monogatari-series-off--monster-season"
             }
           ],
           "isMyList": false,
-          "descriptionTr": "<p>Continuation of <i> Monogatari Series: Off &amp; Monster Season</i>.</p>"
+          "descriptionTr": "<p>Continuation of <i> Monogatari Series: Off &amp; Monster Season</i>.<br><br><br />\nKaren Ogre follows the titular Araragi sister as she prepares to reach the next stage of her karate journey. Now in her first year of high school, she heads to three different monstrous mountains to conquer them all, though someone – or something! – mysterious awaits her at the peak.<br />\n<br><br><br />\n(Source: Crunchyroll News)</p>"
         },
         {
           "id": 218039,
@@ -1537,73 +1541,6 @@
           "externalLinks": [],
           "isMyList": false,
           "descriptionTr": "<p>After entering college, Azusa Shirakawa was enjoying campus life, marking a fresh start from her high school days, when she had devoted herself entirely to judo. But a casual joke from her childhood friend, Sae, ignited a fire within her. <i>“Having a friends-with-benefits relationship isn't so bad, you know?”</i> She had brushed off those words as a joke, but—her “one-time fling” with Takuma, her serious and sincere childhood friend, awakened a desire within Azusa, and her body found itself unable to resist the pleasure. Contrary to her intentions, she found herself losing control time and time again. <i>“I never thought the day would come when I'd be getting my body in shape not for judo competitions, but for sex...”</i> She, who was supposed to be so strong-willed, finds herself “losing” to a man. He—serious yet lecherous—begins to “corrupt” her.<br />\n<br><br><br />\n(Source: Pinkpineapple, translated)</p>"
-        },
-        {
-          "id": 218938,
-          "title": {
-            "romaji": "Hotaru no Yomeiri: Choitashi",
-            "english": null,
-            "native": "ホタルの嫁入り ちょいたし"
-          },
-          "synonyms": [
-            "Hotaru no Yomeiri Mini Anime",
-            "ホタルの嫁入りミニアニメ"
-          ],
-          "startDate": {
-            "year": 2026,
-            "month": 10,
-            "day": 12
-          },
-          "coverImage": {
-            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx218938-i29Q90gbQcZQ.png",
-            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx218938-i29Q90gbQcZQ.png"
-          },
-          "bannerImage": null,
-          "nextAiringEpisode": null,
-          "isAdult": false,
-          "genres": [
-            "Comedy",
-            "Romance"
-          ],
-          "tags": [
-            {
-              "name": "Historical",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Female Protagonist",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Chibi",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Heterosexual",
-              "isMediaSpoiler": false
-            }
-          ],
-          "averageScore": null,
-          "studios": {
-            "nodes": [
-              {
-                "name": "NOKID"
-              }
-            ]
-          },
-          "description": "<p>Mini anime for <i>Hotari no Yomeiri</i> released on YouTube.</p>",
-          "externalLinks": [
-            {
-              "site": "YouTube",
-              "url": "https://www.youtube.com/playlist?list=PLV77yjiLf5Gc"
-            },
-            {
-              "site": "Twitter",
-              "url": "https://x.com/hotaru_anime_pr"
-            }
-          ],
-          "isMyList": false,
-          "descriptionTr": "<p>Mini anime for <i>Hotari no Yomeiri</i> released on YouTube.</p>"
         },
         {
           "id": 216926,
