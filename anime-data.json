@@ -617,7 +617,7 @@
               "isMediaSpoiler": false
             }
           ],
-          "averageScore": 69,
+          "averageScore": 68,
           "studios": {
             "nodes": [
               {
@@ -1202,79 +1202,6 @@
           ],
           "isMyList": false,
           "descriptionTr": "<p>&quot;Umayuru&quot; is a short anime series featuring pint-sized Uma Musume! This time, it’s a &quot;Full-Gate&quot; three-minute race where <em>all</em> the Uma Musume take to the track! A super-sized, laid-back gathering with everyone!</p>"
-        },
-        {
-          "id": 187990,
-          "title": {
-            "romaji": "Battle Spirits [Re] Zekkai no Kuu",
-            "english": "Battle Spirits [Re] Zekkai No Ku",
-            "native": "Battle Spirits [Re] 絶界の空"
-          },
-          "synonyms": [
-            "Battle Spirits [Re]: ห้วงมิติเขตแดนสัมบูรณ์"
-          ],
-          "startDate": {
-            "year": 2026,
-            "month": 10,
-            "day": 6
-          },
-          "coverImage": {
-            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx187990-tNyQPmr9TkYi.png",
-            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187990-tNyQPmr9TkYi.png"
-          },
-          "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/187990-iDUZ4BGtmEct.jpg",
-          "nextAiringEpisode": {
-            "airingAt": 1798552800,
-            "episode": 12
-          },
-          "isAdult": false,
-          "genres": [
-            "Action",
-            "Fantasy"
-          ],
-          "tags": [
-            {
-              "name": "Card Battle",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Male Protagonist",
-              "isMediaSpoiler": false
-            }
-          ],
-          "averageScore": 52,
-          "studios": {
-            "nodes": [
-              {
-                "name": "Bandai Namco Pictures"
-              }
-            ]
-          },
-          "description": "<p>Keio 3, Hinomoto, Eito. As the Bakumatsu throws Japan into turmoil, young Kuu Bashin dreams of becoming stronger through Standard Battle Spirits. His world changes when he encounters Ajara Zetsu, a wandering samurai and formidable Eternal Battler pursued by anti-shogunate forces. As the worlds of Standard and Eternal Battle collide, Kuu is pulled into Zetsu’s journey—and sets history in motion.<br><br><br />\n(Source: Crunchyroll)</p>",
-          "externalLinks": [
-            {
-              "site": "Twitter",
-              "url": "https://x.com/bs_official"
-            },
-            {
-              "site": "Twitter",
-              "url": "https://x.com/bs_animation"
-            },
-            {
-              "site": "Official Site",
-              "url": "https://www.bn-pictures.co.jp/battlespirits/"
-            },
-            {
-              "site": "Crunchyroll",
-              "url": "https://www.crunchyroll.com/series/GT00385703/battle-spirits-re-zekkai-no-ku"
-            },
-            {
-              "site": "YouTube",
-              "url": "https://www.youtube.com/playlist?list=PLWdHQdMNZfrM"
-            }
-          ],
-          "isMyList": false,
-          "descriptionTr": "<p>Keio 3, Hinomoto, Eito. As the Bakumatsu throws Japan into turmoil, young Kuu Bashin dreams of becoming stronger through Standard Battle Spirits. His world changes when he encounters Ajara Zetsu, a wandering samurai and formidable Eternal Battler pursued by anti-shogunate forces. As the worlds of Standard and Eternal Battle collide, Kuu is pulled into Zetsu’s journey—and sets history in motion.<br><br><br />\n(Source: Crunchyroll)</p>"
         },
         {
           "id": 216557,
@@ -1878,56 +1805,6 @@
           "isMyList": false
         },
         {
-          "id": 208367,
-          "title": {
-            "romaji": "Duel Masters LOST: Danzai no Shounen",
-            "english": null,
-            "native": "Duel Masters LOST ～断罪の少年～"
-          },
-          "synonyms": [],
-          "startDate": {
-            "year": 2026,
-            "month": 10,
-            "day": 9
-          },
-          "coverImage": {
-            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx208367-qWKRaOpokGoG.jpg",
-            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx208367-qWKRaOpokGoG.jpg"
-          },
-          "bannerImage": null,
-          "nextAiringEpisode": null,
-          "isAdult": false,
-          "genres": [
-            "Adventure",
-            "Supernatural"
-          ],
-          "tags": [],
-          "averageScore": null,
-          "studios": {
-            "nodes": [
-              {
-                "name": "J.C.STAFF"
-              },
-              {
-                "name": "Shogakukan Music & Digital Entertainment"
-              }
-            ]
-          },
-          "description": "<p>Sequel to <i> Duel Masters LOST: Boukyaku no Taiyou</i>.</p>",
-          "externalLinks": [
-            {
-              "site": "Official Site",
-              "url": "https://www.shopro.co.jp/anime/duelmasters_lost/"
-            },
-            {
-              "site": "Twitter",
-              "url": "https://x.com/duema_anime"
-            }
-          ],
-          "isMyList": false,
-          "descriptionTr": "<p>Sequel to <i> Duel Masters LOST: Boukyaku no Taiyou</i>.</p>"
-        },
-        {
           "id": 206215,
           "title": {
             "romaji": "Wu Dong Qiankun 7",
@@ -1984,6 +1861,56 @@
           ],
           "isMyList": false,
           "descriptionTr": "<p>The seventh season of <i>Wu Dong Qiankun</i>.</p>"
+        },
+        {
+          "id": 208367,
+          "title": {
+            "romaji": "Duel Masters LOST: Danzai no Shounen",
+            "english": null,
+            "native": "Duel Masters LOST ～断罪の少年～"
+          },
+          "synonyms": [],
+          "startDate": {
+            "year": 2026,
+            "month": 10,
+            "day": 9
+          },
+          "coverImage": {
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx208367-qWKRaOpokGoG.jpg",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx208367-qWKRaOpokGoG.jpg"
+          },
+          "bannerImage": null,
+          "nextAiringEpisode": null,
+          "isAdult": false,
+          "genres": [
+            "Adventure",
+            "Supernatural"
+          ],
+          "tags": [],
+          "averageScore": null,
+          "studios": {
+            "nodes": [
+              {
+                "name": "J.C.STAFF"
+              },
+              {
+                "name": "Shogakukan Music & Digital Entertainment"
+              }
+            ]
+          },
+          "description": "<p>Sequel to <i> Duel Masters LOST: Boukyaku no Taiyou</i>.</p>",
+          "externalLinks": [
+            {
+              "site": "Official Site",
+              "url": "https://www.shopro.co.jp/anime/duelmasters_lost/"
+            },
+            {
+              "site": "Twitter",
+              "url": "https://x.com/duema_anime"
+            }
+          ],
+          "isMyList": false,
+          "descriptionTr": "<p>Sequel to <i> Duel Masters LOST: Boukyaku no Taiyou</i>.</p>"
         },
         {
           "id": 215527,
