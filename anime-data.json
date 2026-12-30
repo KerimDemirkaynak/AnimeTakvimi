@@ -145,7 +145,7 @@
             }
           ],
           "isMyList": false,
-          "descriptionTr": "Büyük bir kahraman, kendisini alt edebilecek bir düşman bulamadığı için pişmanlık duyarak ölüm döşeğinde yenilgisiz yatıyor. Kaderiyle savaş alanı dışında başka bir yerde karşılaşmayı hiç düşünmemişti ve barışçıl ölümü, umutsuzca her şeyin farklı olmasını diliyordu... Ama aniden genç, zayıf Nia Liston'ın bedenine girdiğinde, önünde yepyeni bir mücadele vardı. Nia hasta bir çocuk, bu da dövüş formuna kavuşmadan önce kat etmesi gereken uzun bir yol olduğu anlamına geliyor. Artık kendisine hayatta ikinci bir şans verildiğine göre istediğini elde etmeye kararlıdır. Bu sefer savaşmak için yaşayacak ve ölecek! Acımasız Bakire'ye yol açın!<br><br>(Kaynak: J-Novel Kulübü)"
+          "descriptionTr": "<p>A great hero lies undefeated on her deathbed, regretting that she never found a foe who could take her down. She never intended to meet her fate anywhere other than on the battlefield, and her peaceful demise has her wishing desperately that things could have been different... But when she suddenly comes to in the body of the young, frail Nia Liston, she’s got an all-new fight ahead of her. Nia is a sickly child, meaning she has a long way to go before she’s in fighting form. Now that she’s been given a second shot at life, however, she’s determined to get what she wants. She’s going to live—and die—for battle this time! Make way for the Merciless Maiden!<br><br />\n<br><br />\n(Source: J-Novel Club)</p>"
         },
         {
           "id": 206814,
@@ -284,135 +284,7 @@
             }
           ],
           "isMyList": false,
-          "descriptionTr": "Majin Buu'ya karşı verilen şiddetli savaşın üzerinden birkaç yıl geçti ve Dünya nihayet kısa bir anlık barışa kavuştu. Aynı zamanda Yıkım Tanrısı Beerus uzun, derin uykusundan uyanır.<br><br>Beerus'un tüm gezegenleri yok etme konusundaki ezici gücünün farkında olan Kai ve Yüce Kai bile onun uyanışını büyük bir korkuyla izler… Bu sırada Beerus, Frieza'yı yenen bir Saiyan'ın söylentilerini duyar ve aniden Goku'nun karşısına çıkar.<br><br>Evrenin en güçlü varlığı Beerus'un hedefi olan Dünya büyük bir tehlikeyle karşı karşıyadır. Böylece Yıkım Tanrısı ile Goku ve müttefikleri arasında dünyayı sarsacak kozmik bir savaş başlar; tüm evreni sarsacak bir çatışma.<br><br>(Kaynak: Resmi Site)<br><br>Not: Akira Toriyama'nın orijinal mangasının daha sürükleyici ve aslına sadık bir temsili için çok sayıda yeni eklenen ve yeniden çizilen kesimler, yeniden yapılandırılmış bir anlatım ve güncellenmiş görseller içeren Dragon Ball Super'in \"Geliştirilmiş\" sürümü."
-        },
-        {
-          "id": 152677,
-          "title": {
-            "romaji": "Tantei wa Mou, Shindeiru. Season 2",
-            "english": "The Detective Is Already Dead Season 2",
-            "native": "探偵はもう、死んでいる。Season2"
-          },
-          "synonyms": [
-            "The Detective Is Already Dead Season 2",
-            "La detective esta muerta. 2",
-            "Tanmoshi 2",
-            "นักสืบตายเเล้ว ภาค 2",
-            "たんもし 2"
-          ],
-          "startDate": {
-            "year": 2026,
-            "month": 10,
-            "day": 7
-          },
-          "coverImage": {
-            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx152677-gtJbgjE94lCN.png",
-            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx152677-gtJbgjE94lCN.png"
-          },
-          "bannerImage": null,
-          "nextAiringEpisode": {
-            "airingAt": 1798633800,
-            "episode": 13
-          },
-          "isAdult": false,
-          "genres": [
-            "Comedy",
-            "Drama",
-            "Mystery",
-            "Romance",
-            "Supernatural"
-          ],
-          "tags": [
-            {
-              "name": "Heterosexual",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Detective",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Male Protagonist",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Female Protagonist",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Aliens",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Dissociative Identities",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Vampire",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Idol",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Fugitive",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Kaiju",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Assassins",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Body Horror",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Shapeshifting",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "VTuber",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Orphan",
-              "isMediaSpoiler": true
-            },
-            {
-              "name": "Human Experimentation",
-              "isMediaSpoiler": true
-            }
-          ],
-          "averageScore": 69,
-          "studios": {
-            "nodes": [
-              {
-                "name": "ENGI"
-              }
-            ]
-          },
-          "description": "<p>After thwarting a hijacking with beautiful, silver-haired detective Siesta, Kimihiko leads a life of globe-trotting and crime-solving—until Siesta dies. A year later, a new case will open old wounds as it threads murder, conspiracy, and his dead partner!<br />\n<br><br><br />\n(Source: Crunchyroll)</p>",
-          "externalLinks": [
-            {
-              "site": "Twitter",
-              "url": "https://twitter.com/tanteiwamou_"
-            },
-            {
-              "site": "Official Site",
-              "url": "https://tanmoshi-anime.jp/Season2/"
-            },
-            {
-              "site": "Crunchyroll",
-              "url": "https://www.crunchyroll.com/the-detective-is-already-dead"
-            }
-          ],
-          "isMyList": false,
-          "descriptionTr": "Güzel, gümüş saçlı dedektif Siesta'nın kaçırılmasını önledikten sonra Kimihiko, Siesta ölene kadar dünyayı dolaşıp suç çözmeyle dolu bir hayat sürüyor. Bir yıl sonra, yeni bir dava cinayet, komplo ve ölü ortağına kadar uzanan eski yaraları açacak!<br><br>(Kaynak: Crunchyroll)"
+          "descriptionTr": "<p>Several years have passed since the fierce battle against Majin Buu, and Earth has finally regained a brief moment of peace. At the same time, Beerus, the God of Destruction, awakens from his long, deep sleep.<br><br />\nEven Kai and Supreme Kai, aware of Beerus's overwhelming power to destroy entire planets, watch his awakening with great fear… Meanwhile, Beerus hears rumors of a Saiyan who defeated Frieza—and suddenly appears before Goku.<br><br />\nTargeted by Beerus, the strongest being in the universe, Earth is in grave danger. Thus begins an earth-shattering cosmic battle between the God of Destruction and Goku and his alliesa—a conflict that will shake the entire universe.<br />\n<br><br><br />\n(Source: Official Site)<br />\n<br><br><br />\n<i>Note: “Enhanced” edition of Dragon Ball Super, featuring a large volume of newly added and redrawn cuts, a reconstructed narrative, and updated visuals for a more immersive and faithful representation of Akira Toriyama’s original manga.</i></p>"
         },
         {
           "id": 203275,
@@ -485,7 +357,7 @@
               "isMediaSpoiler": true
             }
           ],
-          "averageScore": 52,
+          "averageScore": 51,
           "studios": {
             "nodes": [
               {
@@ -509,7 +381,7 @@
             }
           ],
           "isMyList": false,
-          "descriptionTr": "Altıncı sınıf öğrencisi Yuuma Ashihara ve ikiz kız kardeşi Sawa, yepyeni bir sanal gerçeklik MMORPG'si olan Actual Magic'i oynuyorlar ve aniden gerçek dünyayla kaynaşmaya başlıyorlar. Tüm bu kaos ve kafa karışıklığının ortasında, Yuuma'nın sınıf arkadaşı Sumika ile karşılaşması da dahil olmak üzere ölümün her köşede gizlendiği ortaya çıkar. Daha önce sınıfının en tatlı kızlarından biriydi ama o zamandan beri korkunç bir dönüşüm geçirdi; oyunun korkunç canavarlarından birine dönüştü! Sword Art Online ve Accel World'ün yazarından, VR ve AR'nin ötesinde, oyun ve gerçekliğin bir ve aynı olduğu ve hayatta kalmanın sadece başlangıç ​​olduğu bir hikaye geliyor!<br><br>(Kaynak: Yen Press)"
+          "descriptionTr": "<p>Sixth-grader Yuuma Ashihara and his twin sister, Sawa, are playing Actual Magic, a brand-new virtual reality MMORPG, when it suddenly begins fusing with the real world. Amid all the chaos and confusion, it becomes clear that death is lurking around every corner, including when Yuuma runs into his classmate Sumika. Before, she was one of the cutest girls in his class, but she’s since undergone a terrible metamorphosis—into one of the game’s horrifying monsters! From the author of Sword Art Online and Accel World comes a story beyond VR and AR, where gaming and reality are one and the same…and staying alive is just the beginning!<br />\n<br><br><br />\n(Source: Yen Press)</p>"
         },
         {
           "id": 178868,
@@ -649,7 +521,7 @@
             }
           ],
           "isMyList": false,
-          "descriptionTr": "Hikaru Shidou, Umi Ryuuzaki ve Fuu Hououji Cephiro'dan değil. Tokyo Kulesi'ne yaptıkları okul gezisinde üç kızın aklı, sihir ve harikalarla dolu farklı dünyalardan başka her şeydedir. Ta ki Cephiro'nun Sütunu Prenses Emeraude, Sihir Şövalyelerine dünyasını kurtarmaları için haykırana kadar - ve bu üçü de öyle!<br><br>(Kaynak: Crunchyroll)"
+          "descriptionTr": "<p>Hikaru Shidou, Umi Ryuuzaki, and Fuu Hououji aren't from Cephiro. While on a school field trip to the Tokyo Tower, the three girls' minds are on anything but different worlds filled with magic and wonder. That is, until Princess Emeraude, the Pillar of Cephiro, cries out for the Magic Knights to save her world--and that just happens to be those three!<br />\n<br><br></p>\n<p>(Source: Crunchyroll)</p>"
         },
         {
           "id": 195448,
@@ -681,11 +553,11 @@
           ],
           "tags": [
             {
-              "name": "Philosophy",
+              "name": "Urban Fantasy",
               "isMediaSpoiler": false
             },
             {
-              "name": "Urban Fantasy",
+              "name": "Philosophy",
               "isMediaSpoiler": false
             },
             {
@@ -697,11 +569,11 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Vampire",
+              "name": "Coming of Age",
               "isMediaSpoiler": false
             },
             {
-              "name": "Coming of Age",
+              "name": "Vampire",
               "isMediaSpoiler": false
             }
           ],
@@ -745,7 +617,7 @@
             }
           ],
           "isMyList": false,
-          "descriptionTr": "Monogatari Serisinin devamı: Off & Monster Season.<br><br>Karen Ogre, karate yolculuğunun bir sonraki aşamasına geçmeye hazırlanan Araragi kız kardeşini takip ediyor. Şimdi lisenin ilk yılında, biri ya da bir şey olsa da hepsini fethetmek için üç farklı canavar dağa gidiyor! – zirvede gizemli bir şey onu bekliyor.<br><br>(Kaynak: Crunchyroll Haberleri)"
+          "descriptionTr": "<p>Continuation of <i> Monogatari Series: Off &amp; Monster Season</i>.<br><br><br />\nKaren Ogre follows the titular Araragi sister as she prepares to reach the next stage of her karate journey. Now in her first year of high school, she heads to three different monstrous mountains to conquer them all, though someone – or something! – mysterious awaits her at the peak.<br />\n<br><br><br />\n(Source: Crunchyroll News)</p>"
         },
         {
           "id": 218039,
@@ -825,7 +697,7 @@
             }
           ],
           "isMyList": false,
-          "descriptionTr": "Gizemli bir vampir kız olan Lavinia,<br><br>ve Yoh, kaderinde ona hizmet edecek çocuk…<br><br>Lavinia, insanlardan gizlenerek inzivaya çekilerek yaşadı.<br><br>eski efendisinin geride bıraktığı tahtta.<br><br>Artık vampirler Tokyo'da toplanıyor.<br><br>Lavinia bu dünyada hayatta kalabilecek mi?<br><br>Veya──<br><br>(Kaynak: Resmi İnternet Sitesi)"
+          "descriptionTr": "<p>Lavinia, a mysterious vampire girl,<br><br />\nand Yoh, the boy destined to serve her…<br><br></p>\n<p>Lavinia has lived in seclusion, hidden from the human world,<br><br />\nupon a throne left behind by her former master.<br><br />\nNow, vampires are gathering in Tokyo.<br><br></p>\n<p>Can Lavinia survive in this world?<br><br></p>\n<p>Or──<br><br></p>\n<p>(Source: Official Website)</p>"
         },
         {
           "id": 212799,
@@ -938,7 +810,7 @@
             }
           ],
           "isMyList": false,
-          "descriptionTr": "Sekiz krallıktan oluşan bir kıtanın kalbinde Marronnier Krallığı yatıyor. Generali Baribara'nın, her biri eşsiz bir yeteneğe sahip olan ve şövalye komutanı olarak görev yapan yedi oğlu vardır. Bir gün bir prensesi kahramanca kurtarmak gibi asil bir amaca bağlı olan kardeşler, yedi komşu krallığa iyi niyet elçisi olarak yola çıkarlar. Bu bilinmeyen topraklarda onları ne gibi karşılaşmalar, denemeler ve kaderler bekliyor?<br><br>(Kaynak: Amazon Prime Videosu)"
+          "descriptionTr": "<p>At the heart of a continent of eight kingdoms lies the Marronnier Kingdom. Its general, Baribara, has seven sons, each with a unique gift and serving as a knight commander. Bound by a single noble cause of heroically rescuing a princess someday, the brothers set out as goodwill ambassadors to the seven neighboring kingdoms. What encounters, trials, and destinies await them in these unknown lands?<br />\n<br><br><br />\n(Source: Amazon Prime Video)</p>"
         },
         {
           "id": 187316,
@@ -1032,7 +904,7 @@
             }
           ],
           "isMyList": false,
-          "descriptionTr": "Riliu ve Jowy her zaman omuz omuza savaştılar ve savaş alanının ötesinde bir geleceğin hayalini kurdular. Ancak savaş Highland Krallığı'nı sardığında çocukluk arkadaşları kendilerinden çok daha büyük bir mücadelenin içine sürüklenir. Kaderin 108 Yıldızı toplanmaya başladığında, çocuklar inançlarına meydan okuyacak ve dostluklarını test edecek bir çatışmayla yüzleşmek zorunda kalacaklar.<br><br>(Kaynak: Crunchyroll)<br><br>Not: İlk bölüm, standart 24 dakikalık bölümün aksine ~50 dakikalık bir çalışma süresiyle yayınlandı."
+          "descriptionTr": "<p>Riliu and Jowy have always fought side by side, dreaming of a future beyond the battlefield. But when war engulfs the Highland Kingdom, the childhood friends are swept into a struggle far greater than themselves. As the 108 Stars of Destiny begin to gather, the boys must face a conflict that will challenge their beliefs and put their friendship to the test.<br><br></p>\n<p>(Source: Crunchyroll)<br><br></p>\n<p><i>Note: The first episode aired with a runtime of ~50 minutes as opposed to the standard 24 minute long episode.</i></p>"
         },
         {
           "id": 209463,
@@ -1122,7 +994,7 @@
             }
           ],
           "isMyList": false,
-          "descriptionTr": "Noriko bir gün okuldan eve dönerken kendisini beklenmedik bir şekilde tuhaf ve sıra dışı bir fantastik dünyanın içinde bulur. Kurtarılıp Izark adında yakışıklı bir genç adamla arkadaş olunca sorunları katlanarak artar. Cesur ve cesaretli olabilir ama Izark'ın içinde akla gelebilecek en karanlık kötülük gizleniyor. Ve eski bir kehanete göre Noriko, bu kötülüğü serbest bırakacak güce sahiptir. Şimdi, amansız bir şekilde birbirine bağlı olan bu iki alışılmadık müttefik, hem harika hem de düşmanca bir dünyada yol almak zorunda.<br><br>(Kaynak: VIZ Medya)"
+          "descriptionTr": "<p>On her way home from school one day, Noriko is unexpectedly plunged into a strange and extraordinary fantasy world. Her troubles compound exponentially when she is rescued and befriended by a handsome young man by the name of Izark. He may be brave and courageous, but inside Izark lurks the darkest evil imaginable. And according to an ancient prophecy, Noriko possesses the power to unleash that evil. Now, inexorably bound together, these two unlikely allies must navigate a world both wondrous and hostile.<br />\n<br><br><br />\n(Source: VIZ Media)</p>"
         },
         {
           "id": 215835,
@@ -1205,7 +1077,7 @@
             }
           ],
           "isMyList": false,
-          "descriptionTr": "\"Umayuru\" küçük boyutlu Uma Musume'un yer aldığı kısa bir anime dizisidir! Bu sefer tüm Uma Musume'un piste çıktığı üç dakikalık bir \"Tam Kapı\" yarışı var! Herkesle süper büyüklükte, rahat bir toplantı!"
+          "descriptionTr": "<p>&quot;Umayuru&quot; is a short anime series featuring pint-sized Uma Musume! This time, it’s a &quot;Full-Gate&quot; three-minute race where <em>all</em> the Uma Musume take to the track! A super-sized, laid-back gathering with everyone!</p>"
         },
         {
           "id": 216557,
@@ -1350,7 +1222,7 @@
             }
           ],
           "isMyList": false,
-          "descriptionTr": "Çavuş Keroro Dünya'yı fethetmeye gelir ama yakalanır ve Hinata ailesiyle birlikte yaşamaya mahsur kalır!<br><br>(Kaynak: Crunchyroll)"
+          "descriptionTr": "<p>Sergeant Keroro comes to conquer Earth, only to get captured and stuck living with the Hinata family!<br><br />\n<br><br />\n(Source: Crunchyroll)</p>"
         },
         {
           "id": 194207,
@@ -1432,7 +1304,7 @@
             }
           ],
           "isMyList": false,
-          "descriptionTr": "Keiko Shibata'nın \"Pan Dorobou\" (Ekmek Hırsızı) adlı resimli kitabına dayanmaktadır. Resimli kitaplar şehirdeki fırınlardan da ekmek çalan bir ekmek parçasına odaklanıyor.<br><br>(Kaynak: Anime Haber Ağı, düzenlendi)"
+          "descriptionTr": "<p>Based on Keiko Shibata's picture book &quot;Pan Dorobou&quot; (Bread Thief). The picture books center on a piece of bread that also steals bread from bakeries in the city.<br><br><br />\n(Source: Anime News Network, edited)</p>"
         },
         {
           "id": 216171,
@@ -1471,7 +1343,7 @@
           "description": "<p>After entering college, Azusa Shirakawa was enjoying campus life, marking a fresh start from her high school days, when she had devoted herself entirely to judo. But a casual joke from her childhood friend, Sae, ignited a fire within her. <i>“Having a friends-with-benefits relationship isn't so bad, you know?”</i> She had brushed off those words as a joke, but—her “one-time fling” with Takuma, her serious and sincere childhood friend, awakened a desire within Azusa, and her body found itself unable to resist the pleasure. Contrary to her intentions, she found herself losing control time and time again. <i>“I never thought the day would come when I'd be getting my body in shape not for judo competitions, but for sex...”</i> She, who was supposed to be so strong-willed, finds herself “losing” to a man. He—serious yet lecherous—begins to “corrupt” her.<br />\n<br><br><br />\n(Source: Pinkpineapple, translated)</p>",
           "externalLinks": [],
           "isMyList": false,
-          "descriptionTr": "Azusa Shirakawa, üniversiteye girdikten sonra kampüs hayatının tadını çıkarıyordu ve kendini tamamen judoya adadığı lise günlerine yeni bir başlangıç ​​yapıyordu. Ancak çocukluk arkadaşı Sae'nin sıradan bir şakası onun içinde bir ateş yaktı. \"Faydalı bir arkadaş ilişkisine sahip olmak o kadar da kötü değil, biliyor musun?\" Bu sözleri şaka olsun diye geçiştirmişti ama ciddi ve samimi çocukluk arkadaşı Takuma'yla olan \"bir seferlik kaçışı\" Azusa'da bir arzu uyandırdı ve bedeni bu zevke karşı koyamayacak durumdaydı. Niyetinin aksine, defalarca kontrolü kaybettiğini fark etti. “Vücudumu judo müsabakaları için değil de seks için şekillendireceğim bir günün geleceğini hiç düşünmemiştim…” Bu kadar iradeli olması gereken kadın, kendini bir erkeğe “kaybederken” buluyor. Ciddi ama şehvet düşkünü adam onu ​​\"yozlaştırmaya\" başlar.<br><br>(Kaynak: Pembe ananas, çevrildi)"
+          "descriptionTr": "<p>After entering college, Azusa Shirakawa was enjoying campus life, marking a fresh start from her high school days, when she had devoted herself entirely to judo. But a casual joke from her childhood friend, Sae, ignited a fire within her. <i>“Having a friends-with-benefits relationship isn't so bad, you know?”</i> She had brushed off those words as a joke, but—her “one-time fling” with Takuma, her serious and sincere childhood friend, awakened a desire within Azusa, and her body found itself unable to resist the pleasure. Contrary to her intentions, she found herself losing control time and time again. <i>“I never thought the day would come when I'd be getting my body in shape not for judo competitions, but for sex...”</i> She, who was supposed to be so strong-willed, finds herself “losing” to a man. He—serious yet lecherous—begins to “corrupt” her.<br />\n<br><br><br />\n(Source: Pinkpineapple, translated)</p>"
         },
         {
           "id": 216926,
@@ -1514,7 +1386,7 @@
               "isMediaSpoiler": false
             }
           ],
-          "averageScore": 60,
+          "averageScore": 61,
           "studios": {
             "nodes": [
               {
@@ -1525,7 +1397,7 @@
           "description": "<p>Kazu reunites with his childhood friend, Shion, for the first time in a long while. He falls for her all over again as he realizes she’s become even more beautiful, but despite this long-awaited reunion, she seems somehow distant… Shion is harboring a secret Kazu knows nothing about. Though Shion also harbors secret feelings for Kazu, her father, with practiced ease, runs his hands over her sensitive spots and forces her to be “friendly” with him once again today…!<br />\n<br><br><br />\n(Source: Getchu, translated)</p>",
           "externalLinks": [],
           "isMyList": false,
-          "descriptionTr": "Kazu, çocukluk arkadaşı Shion ile uzun aradan sonra ilk kez yeniden bir araya gelir. Onun daha da güzelleştiğini fark ettiğinde ona yeniden aşık olur, ancak bu uzun zamandır beklenen buluşmaya rağmen, o bir şekilde mesafeli görünmektedir... Shion, Kazu'nun hakkında hiçbir şey bilmediği bir sır saklamaktadır. Shion aynı zamanda Kazu'ya karşı gizli duygular beslese de babası, ustaca bir rahatlıkla ellerini onun hassas noktalarının üzerinde gezdiriyor ve onu bugün bir kez daha onunla \"arkadaşça\" olmaya zorluyor...!<br><br>(Kaynak: Getchu, tercüme)"
+          "descriptionTr": "<p>Kazu reunites with his childhood friend, Shion, for the first time in a long while. He falls for her all over again as he realizes she’s become even more beautiful, but despite this long-awaited reunion, she seems somehow distant… Shion is harboring a secret Kazu knows nothing about. Though Shion also harbors secret feelings for Kazu, her father, with practiced ease, runs his hands over her sensitive spots and forces her to be “friendly” with him once again today…!<br />\n<br><br><br />\n(Source: Getchu, translated)</p>"
         },
         {
           "id": 217009,
@@ -1587,7 +1459,7 @@
           "description": "<p>Based on the erotic game by Jitaku Studio.<br />\n<br><br><br />\nHatsune Nijo’s tastes were thoroughly warped by the influence of a childhood friend’s mother, leaving him with an intense obsession with <i>gyaru</i> (gal) fashion and culture.<br />\nYears later, Hatsune’s fixation had only deepened—to the point where he began cross-dressing to embody his ideal <i>gyaru</i> persona himself. Then, one day, he received a message from his younger sister, Tsukune Nijo: <i>&quot;Hey, Big Bro! So, my school recently started allowing students to wear casual clothes...&quot; &quot;If you're still into that whole 'gal' thing, why not come to school with me?&quot;</i> There was no curing this twisted obsession of his. So, he decided to simply embrace it and live life on his own terms! With that resolve, Hatsune returned to his hometown and decided to transfer into the school. A new school life begins—one spent alongside <i>gyaru</i> girls who fully accept and celebrate his cross-dressing alter ego!<br />\n<br><br><br />\n(Source: Pinkpineapple, translated)</p>",
           "externalLinks": [],
           "isMyList": false,
-          "descriptionTr": "Jitaku Studio'nun erotik oyununa dayanmaktadır.<br><br>Hatsune Nijo'nun zevkleri, bir çocukluk arkadaşının annesinin etkisiyle tamamen çarpıtılmış ve onu gyaru (kız) modası ve kültürüne karşı yoğun bir takıntıya bırakmıştı.<br><br>Yıllar sonra, Hatsune'nin saplantısı daha da derinleşti; ideal gyaru kişiliğini kendisi somutlaştırmak için karşı cinsin kıyafetlerini giymeye başladığı noktaya kadar. Sonra bir gün, küçük kız kardeşi Tsukune Nijo'dan bir mesaj aldı: \"Hey, Abi! Yani, okulum yakın zamanda öğrencilerin günlük kıyafetler giymelerine izin vermeye başladı...\" \"Eğer hâlâ bu 'kız' olayını seviyorsan, neden benimle okula gelmiyorsun?\" Onun bu sapkın takıntısının tedavisi yoktu. Bu yüzden bunu benimsemeye ve hayatı kendi şartlarına göre yaşamaya karar verdi! Bu kararlılıkla Hatsune memleketine döndü ve okula transfer olmaya karar verdi. Yeni bir okul hayatı başlıyor; onun farklı kıyafetlerini giyen ikinci kişiliğini tamamen kabul eden ve kutlayan gyaru kızlarıyla birlikte geçirilen bir hayat!<br><br>(Kaynak: Pembe ananas, çevrildi)"
+          "descriptionTr": "<p>Based on the erotic game by Jitaku Studio.<br />\n<br><br><br />\nHatsune Nijo’s tastes were thoroughly warped by the influence of a childhood friend’s mother, leaving him with an intense obsession with <i>gyaru</i> (gal) fashion and culture.<br />\nYears later, Hatsune’s fixation had only deepened—to the point where he began cross-dressing to embody his ideal <i>gyaru</i> persona himself. Then, one day, he received a message from his younger sister, Tsukune Nijo: <i>&quot;Hey, Big Bro! So, my school recently started allowing students to wear casual clothes...&quot; &quot;If you're still into that whole 'gal' thing, why not come to school with me?&quot;</i> There was no curing this twisted obsession of his. So, he decided to simply embrace it and live life on his own terms! With that resolve, Hatsune returned to his hometown and decided to transfer into the school. A new school life begins—one spent alongside <i>gyaru</i> girls who fully accept and celebrate his cross-dressing alter ego!<br />\n<br><br><br />\n(Source: Pinkpineapple, translated)</p>"
         },
         {
           "id": 215989,
@@ -1650,7 +1522,7 @@
           "description": "<p>Based on the erotic game by Studio Pork.<br />\n<br><br><br />\nSunao Saiki, who had just moved into an apartment, was a student preparing for college entrance exams. He began his new life living alone with a somber expression. However, after meeting the wife of the couple next door and being captivated by her beauty, Sunao’s new life began to brighten up. <i>“I’m Ayano Shinonome, your neighbor. Nice to meet you.”</i> By chance, Sunao ended up working at the same part-time job as Ayano. As Ayano kindly looked out for him both at work and in the apartment, Sunao gradually found himself drawn to her. But she was a married woman. Sunao tried to hold back, yet his feelings were impossible to suppress, and he spent his days torn by inner conflict. At the same time, Ayano, too, began to see the likeness of her first love in Sunao and started to view him as a man… The memory of a first love, the warmth of a married woman. Separated by just a single wall, a dangerous romance begins to blossom.<br />\n<br><br><br />\n(Source: Getchu, translated)</p>",
           "externalLinks": [],
           "isMyList": false,
-          "descriptionTr": "Studio Pork'un erotik oyununa dayanmaktadır.<br><br>Bir apartman dairesine yeni taşınan Sunao Saiki, üniversiteye giriş sınavlarına hazırlanan bir öğrenciydi. Yeni hayatına kasvetli bir ifadeyle yalnız yaşayarak başladı. Ancak yan komşu çiftin eşiyle tanışıp onun güzelliğinden büyülenen Sunao'nun yeni hayatı renklenmeye başlar. \"Ben Ayano Shinonome, komşunuz. Tanıştığımıza memnun oldum.\" Şans eseri Sunao, Ayano ile aynı yarı zamanlı işte çalışmaya başladı. Ayano hem işte hem de dairede ona nazik bir şekilde göz kulak olurken, Sunao yavaş yavaş ona doğru çekildiğini fark etti. Ama o evli bir kadındı. Sunao kendini tutmaya çalıştı ama duygularını bastırmak imkansızdı ve günlerini iç çatışmalarla parçalanarak geçirdi. Aynı zamanda Ayano da ilk aşkının benzerini Sunao'da görmeye ve onu bir erkek olarak görmeye başlamıştır... İlk aşkın anısı, evli bir kadının sıcaklığı. Aralarında tek bir duvarla ayrılan tehlikeli bir aşk filizlenmeye başlar.<br><br>(Kaynak: Getchu, tercüme)"
+          "descriptionTr": "<p>Based on the erotic game by Studio Pork.<br />\n<br><br><br />\nSunao Saiki, who had just moved into an apartment, was a student preparing for college entrance exams. He began his new life living alone with a somber expression. However, after meeting the wife of the couple next door and being captivated by her beauty, Sunao’s new life began to brighten up. <i>“I’m Ayano Shinonome, your neighbor. Nice to meet you.”</i> By chance, Sunao ended up working at the same part-time job as Ayano. As Ayano kindly looked out for him both at work and in the apartment, Sunao gradually found himself drawn to her. But she was a married woman. Sunao tried to hold back, yet his feelings were impossible to suppress, and he spent his days torn by inner conflict. At the same time, Ayano, too, began to see the likeness of her first love in Sunao and started to view him as a man… The memory of a first love, the warmth of a married woman. Separated by just a single wall, a dangerous romance begins to blossom.<br />\n<br><br><br />\n(Source: Getchu, translated)</p>"
         },
         {
           "id": 214974,
@@ -1705,7 +1577,7 @@
             }
           ],
           "isMyList": false,
-          "descriptionTr": "On yıl önce, üç gün süren kanlı ayın ardından canavarlar, tanrılar, mistik gözler ve hayalet hikayeleri art arda ortaya çıktı. Gizemli ve tekinsiz insan dünyasının üzerine çökerken. Ülkede korku ve umutsuzluk kol geziyor. İnsanlar olarak boyun eğip diz çökmeli miyiz, gözyaşları içinde feryat mı etmeliyiz, yoksa kılıçlarımızı kınından mı çıkarmalıyız? Bu yeni bir çağdır ve bu çağ aşkın olana aittir! Aşkınlığa giden kapıyı açan Su Bai, yeni bir dünyaya tanık olur...<br><br>(Kaynak: WeTV)"
+          "descriptionTr": "<p>Ten years ago, after a blood moon lasted three days, monsters, deities, mystic eyes, and ghost stories came in succession. As the mysterious and the uncanny fall upon the human world. Horror and despair roam the land. As humans, should we kneel in submission, wail in tears, or unsheathe our blades? This is a new age, and this age belongs to the transcendent! Opening the gate to the transcendent, Su Bai beholds a new world...<br />\n<br><br><br />\n(Source: WeTV)</p>"
         },
         {
           "id": 214443,
@@ -1742,7 +1614,7 @@
           "description": "<p>Here we go again… Yukina had come to visit her husband, who’d been injured at work, but she was dumbfounded to see him striking up conversations with every woman in sight. She ignored him and sat down on a bench in the hallway. Then, a cup of coffee was handed to her. It was from Yuto, a young man visiting his girlfriend—whom he’d met recently—and who was doting on her with a friendly, refreshing charm. For Yukina, who couldn’t help but compare him to her husband, it was just a distraction—perfect for simply watching—and she was supposed to be savoring that moment…<br />\n<br><br><br />\nAfter seeing a flyer for a part-time job at a newly opened café, she rushed in. Standing across from her at the counter was Yuto, the man she’d met at the hospital. She was hired on the spot, and at the newly opened shop, it was just her and Yuto, the owner… For this married woman, who had devoted herself entirely to her husband, this new encounter marked the beginning of a daily life steeped in transgression—lewd, maddening, and utterly intoxicating…<br />\n<br><br><br />\n(Source: Getchu, translated)</p>",
           "externalLinks": [],
           "isMyList": false,
-          "descriptionTr": "İşte yine başlıyoruz... Yukina iş yerinde yaralanan kocasını ziyarete gelmişti ama onun gördüğü her kadınla sohbet ettiğini görünce şaşkına döndü. Onu umursamadı ve koridordaki bir banka oturdu. Daha sonra kendisine bir fincan kahve ikram edildi. Mesaj, yakın zamanda tanıştığı kız arkadaşını ziyaret eden ve arkadaş canlısı, canlandırıcı bir çekicilikle ona bağlı olan genç bir adam olan Yuto'dan geliyordu. Onu kocasıyla karşılaştırmadan edemeyen Yukina için bu sadece dikkat dağıtıcı bir şeydi - sadece izlemek için mükemmeldi - ve o anın tadını çıkarması gerekiyordu...<br><br>Yeni açılan bir kafede yarı zamanlı bir iş ilanı gördükten sonra içeri daldı. Tezgahta karşısında, hastanede tanıştığı adam Yuto duruyordu. Hemen işe alındı ve yeni açılan mağazada sadece o ve sahibi Yuto vardı... Kendini tamamen kocasına adayan bu evli kadın için bu yeni karşılaşma, günahlarla dolu - ahlaksız, çıldırtıcı ve son derece sarhoş edici - bir günlük yaşamın başlangıcına işaret ediyordu...<br><br>(Kaynak: Getchu, tercüme)"
+          "descriptionTr": "<p>Here we go again… Yukina had come to visit her husband, who’d been injured at work, but she was dumbfounded to see him striking up conversations with every woman in sight. She ignored him and sat down on a bench in the hallway. Then, a cup of coffee was handed to her. It was from Yuto, a young man visiting his girlfriend—whom he’d met recently—and who was doting on her with a friendly, refreshing charm. For Yukina, who couldn’t help but compare him to her husband, it was just a distraction—perfect for simply watching—and she was supposed to be savoring that moment…<br />\n<br><br><br />\nAfter seeing a flyer for a part-time job at a newly opened café, she rushed in. Standing across from her at the counter was Yuto, the man she’d met at the hospital. She was hired on the spot, and at the newly opened shop, it was just her and Yuto, the owner… For this married woman, who had devoted herself entirely to her husband, this new encounter marked the beginning of a daily life steeped in transgression—lewd, maddening, and utterly intoxicating…<br />\n<br><br><br />\n(Source: Getchu, translated)</p>"
         },
         {
           "id": 209709,
@@ -1864,7 +1736,7 @@
             }
           ],
           "isMyList": false,
-          "descriptionTr": "Wu Dong Qiankun'un yedinci sezonu."
+          "descriptionTr": "<p>The seventh season of <i>Wu Dong Qiankun</i>.</p>"
         },
         {
           "id": 208367,
@@ -1914,7 +1786,7 @@
             }
           ],
           "isMyList": false,
-          "descriptionTr": "Duel Masters LOST'un devamı: Boukyaku no Taiyou."
+          "descriptionTr": "<p>Sequel to <i> Duel Masters LOST: Boukyaku no Taiyou</i>.</p>"
         },
         {
           "id": 215527,
@@ -1950,7 +1822,7 @@
           "description": "<p>Takeru, a married salaryman on a business trip to the countryside, meets Nazuna Tokiwa—a &quot;gal&quot;—through a dating app. Nazuna is a calculated &quot;little devil&quot; type who actively uses her charms to ensnare men. Shortly after meeting, the two engage in a passionate sexual encounter in a “sex den”—a secluded house tucked away in a remote corner of the countryside—<br />\n<br><br><br />\n(Source: Showten, translated)</p>",
           "externalLinks": [],
           "isMyList": false,
-          "descriptionTr": "Kırsal kesime iş gezisine çıkan evli bir maaşlı adam olan Takeru, bir flört uygulaması aracılığıyla bir \"kız\" olan Nazuna Tokiwa ile tanışır. Nazuna, erkekleri tuzağa düşürmek için cazibesini aktif olarak kullanan, hesaplı bir \"küçük şeytan\" tipidir. Buluştuktan kısa bir süre sonra ikili, kırsal bölgenin ücra bir köşesine gizlenmiş tenha bir ev olan bir \"seks odasında\" tutkulu bir cinsel ilişkiye girer.<br><br>(Kaynak: Showten, tercüme)"
+          "descriptionTr": "<p>Takeru, a married salaryman on a business trip to the countryside, meets Nazuna Tokiwa—a &quot;gal&quot;—through a dating app. Nazuna is a calculated &quot;little devil&quot; type who actively uses her charms to ensnare men. Shortly after meeting, the two engage in a passionate sexual encounter in a “sex den”—a secluded house tucked away in a remote corner of the countryside—<br />\n<br><br><br />\n(Source: Showten, translated)</p>"
         },
         {
           "id": 216617,
@@ -2059,7 +1931,7 @@
             }
           ],
           "isMyList": false,
-          "descriptionTr": "Ruhsal Alemleri tuhaf ve sürprizlerle doludur. Gizemli bir siyah kartın onu Gece Gezgini Tanrısı'na dönüştürmesinin ardından, baş kahraman Zhang Yuanqing, adalet ve kötülüğün iki rakip kampı arasındaki komplo yüklü bir mücadelenin içine çekilir.<br><br>(Kaynak: WeTV)"
+          "descriptionTr": "<p>Its Spiritual Realms are bizarre and full of twists. After a mysterious black card turns him into a Night Wandering Deity, protagonist Zhang Yuanqing is pulled into a conspiracy-laden struggle between two rival camps of justice and evil.<br><br>(Source: WeTV)</p>"
         },
         {
           "id": 217459,
@@ -2099,7 +1971,7 @@
           "description": "<p><i>&quot;Never before had I experienced anything like this—let alone something this intense.&quot;</i><br />\n<br><br><br />\nExhausted by life with an indifferent, selfish husband, Ayaha—having signed up for a &quot;mom-katsu&quot; (sugar dating) site out of mere curiosity—found herself in a one-time, illicit encounter with a man she met there. Realizing how dangerous it was, Ayaha decided to leave that moment in the past, never looking back. But now, that same man stands before her—as her own daughter’s boyfriend.<br />\n<br><br><br />\n<i>&quot;No—you’re my daughter’s boyfriend, aren’t you? You need to forget about what happened back then...&quot;</i><br />\n<br><br><br />\nAyaha tries to pretend it never happened, only to learn that for him, too, that encounter had remained an unforgettable, smoldering memory. The warmth and tenderness she had tried so hard to forget—along with a pleasure so intense it threatened to drown her—something she could never have found with her husband. As the feelings she had kept locked away were drawn back toward him, Ayaha could no longer hide the throbbing, swelling ache deep within her body.<br />\n<br><br><br />\n(Source: Getchu, translated)</p>",
           "externalLinks": [],
           "isMyList": false,
-          "descriptionTr": "\"Bırakın bu kadar yoğun bir şeyi, daha önce hiç böyle bir şey yaşamamıştım.\"<br><br>Kayıtsız, bencil bir kocayla yaşamaktan yorulan Ayaha - sırf merakından dolayı bir \"anne-katsu\" (şeker flört) sitesine kaydoldu - kendini orada tanıştığı bir adamla tek seferlik, yasadışı bir karşılaşmanın içinde buldu. Bunun ne kadar tehlikeli olduğunu anlayan Ayaha, bir daha arkasına bakmadan o anı geçmişte bırakmaya karar verdi. Ama şimdi aynı adam, kendi kızının erkek arkadaşı olarak karşısında duruyor.<br><br>\"Hayır, sen kızımın erkek arkadaşısın, değil mi? O zamanlar olanları unutman lazım...\"<br><br>Ayaha bu olay hiç yaşanmamış gibi davranmaya çalışır ancak bu karşılaşmanın onun için de unutulmaz, için için yanan bir anı olarak kaldığını öğrenir. Unutmak için çok uğraştığı sıcaklık ve şefkatin yanı sıra, onu boğmakla tehdit edecek kadar yoğun bir zevk, kocasıyla asla bulamayacağı bir şeydi. Kilitli tuttuğu duygular ona doğru çekilirken, Ayaha artık vücudunun derinliklerindeki zonklayan, şişen ağrıyı gizleyemiyordu.<br><br>(Kaynak: Getchu, tercüme)"
+          "descriptionTr": "<p><i>&quot;Never before had I experienced anything like this—let alone something this intense.&quot;</i><br />\n<br><br><br />\nExhausted by life with an indifferent, selfish husband, Ayaha—having signed up for a &quot;mom-katsu&quot; (sugar dating) site out of mere curiosity—found herself in a one-time, illicit encounter with a man she met there. Realizing how dangerous it was, Ayaha decided to leave that moment in the past, never looking back. But now, that same man stands before her—as her own daughter’s boyfriend.<br />\n<br><br><br />\n<i>&quot;No—you’re my daughter’s boyfriend, aren’t you? You need to forget about what happened back then...&quot;</i><br />\n<br><br><br />\nAyaha tries to pretend it never happened, only to learn that for him, too, that encounter had remained an unforgettable, smoldering memory. The warmth and tenderness she had tried so hard to forget—along with a pleasure so intense it threatened to drown her—something she could never have found with her husband. As the feelings she had kept locked away were drawn back toward him, Ayaha could no longer hide the throbbing, swelling ache deep within her body.<br />\n<br><br><br />\n(Source: Getchu, translated)</p>"
         },
         {
           "id": 217941,
@@ -2135,7 +2007,7 @@
           "description": "<p>Up until that day, Yumiko had always thought the neighborhood association president was a good-natured man with a constant, cheerful smile. But he was a man who skillfully exploited people’s good intentions—and Yumiko, unable to refuse him, found herself accompanying him on a scouting trip for the association’s upcoming hot spring excursion. Upon arrival, she found the room comfortable, the hot springs soothing, and the dinner and drinks delicious. Sensing the president’s thoughtful gestures, it didn’t take long for her to let her guard down and set aside her initial wariness. Having lowered her defenses, she drifted into a deep sleep. When she awoke, the president was looming over her, forcefully thrusting his penis inside her. Though initially bewildered, she found herself completely captivated in an instant. Three months later, the time for the neighborhood trip arrived. Even as she felt a sense of resentment, she found both her body and her heart being swept along.<br />\n<br><br><br />\n(Source: Mediabank, translated)</p>",
           "externalLinks": [],
           "isMyList": false,
-          "descriptionTr": "O güne kadar Yumiko, mahalle derneği başkanının sürekli neşeli bir gülümsemeye sahip, iyi huylu bir adam olduğunu düşünmüştü. Ancak o, insanların iyi niyetini ustaca sömüren bir adamdı ve onu reddedemeyen Yumiko, kendisini derneğin yaklaşan kaplıca gezisi için bir keşif gezisinde ona eşlik ederken buldu. Vardığında odayı rahat, kaplıcaları rahatlatıcı, akşam yemeğini ve içecekleri lezzetli buldu. Başkanın düşünceli hareketlerini hissedince, gardını düşürmesi ve ilk baştaki ihtiyatlı tavrını bir kenara bırakması uzun sürmedi. Savunmasını azaltarak derin bir uykuya daldı. Uyandığında, başkan ona doğru geliyordu ve penisini zorla onun içine sokuyordu. Başlangıçta şaşkına dönse de, bir anda kendini tamamen büyülenmiş buldu. Üç ay sonra mahalle gezisinin zamanı geldi. Bir kırgınlık duygusu hissetse bile hem bedeninin hem de kalbinin sürüklendiğini fark etti.<br><br>(Kaynak: Mediabank, tercüme)"
+          "descriptionTr": "<p>Up until that day, Yumiko had always thought the neighborhood association president was a good-natured man with a constant, cheerful smile. But he was a man who skillfully exploited people’s good intentions—and Yumiko, unable to refuse him, found herself accompanying him on a scouting trip for the association’s upcoming hot spring excursion. Upon arrival, she found the room comfortable, the hot springs soothing, and the dinner and drinks delicious. Sensing the president’s thoughtful gestures, it didn’t take long for her to let her guard down and set aside her initial wariness. Having lowered her defenses, she drifted into a deep sleep. When she awoke, the president was looming over her, forcefully thrusting his penis inside her. Though initially bewildered, she found herself completely captivated in an instant. Three months later, the time for the neighborhood trip arrived. Even as she felt a sense of resentment, she found both her body and her heart being swept along.<br />\n<br><br><br />\n(Source: Mediabank, translated)</p>"
         },
         {
           "id": 217458,
@@ -2181,7 +2053,67 @@
           "description": "<p>Based on the erotic doujin game by MuscleRunSnake (マッスルランスネーク).</p>",
           "externalLinks": [],
           "isMyList": false,
-          "descriptionTr": "MuscleRunSnake'in erotik doujin oyununa dayanmaktadır."
+          "descriptionTr": "<p>Based on the erotic doujin game by MuscleRunSnake (マッスルランスネーク).</p>"
+        },
+        {
+          "id": 220171,
+          "title": {
+            "romaji": "Mu Shen Ji 5",
+            "english": null,
+            "native": "牧神记5"
+          },
+          "synonyms": [
+            "Tales of Herding Gods 5",
+            "牧神记 伍"
+          ],
+          "startDate": {
+            "year": 2026,
+            "month": 10,
+            "day": 18
+          },
+          "coverImage": {
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220171-4uKHYiPstQ0t.jpg",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220171-4uKHYiPstQ0t.jpg"
+          },
+          "bannerImage": null,
+          "nextAiringEpisode": null,
+          "isAdult": false,
+          "genres": [
+            "Action",
+            "Adventure",
+            "Fantasy"
+          ],
+          "tags": [
+            {
+              "name": "Full CGI",
+              "isMediaSpoiler": false
+            }
+          ],
+          "averageScore": null,
+          "studios": {
+            "nodes": [
+              {
+                "name": "Sparkly Key Animation"
+              }
+            ]
+          },
+          "description": "<p>The fifth part of <i>Mu Shen Ji</i>.</p>",
+          "externalLinks": [
+            {
+              "site": "YouTube",
+              "url": "https://www.youtube.com/playlist?list=PLBakWosU0sfjzq5MHaM7L_y7RzT6tGfps"
+            },
+            {
+              "site": "Bilibili",
+              "url": "https://www.bilibili.com/bangumi/media/md21082961"
+            },
+            {
+              "site": "Bilibili TV",
+              "url": "https://www.bilibili.tv/en/media/2117053"
+            }
+          ],
+          "isMyList": false,
+          "descriptionTr": "<p>The fifth part of <i>Mu Shen Ji</i>.</p>"
         },
         {
           "id": 213298,
@@ -2248,67 +2180,7 @@
             }
           ],
           "isMyList": false,
-          "descriptionTr": "Gakken'in dört panelli çizgi romanlarıyla herkesin keyif alabileceği son derece popüler resimli ansiklopedi serisi, sonunda bir TV animesine uyarlanıyor!<br><br>Canlılar hakkındaki şaşırtıcı yönleri ve eğlenceli gerçekleri keşfedin; size \"Vay be!\" dedirtecek sırlarla dolu.<br><br>Sevimli sanat tarzıyla korkutucu şeyleri bile eğlenceli ve izlemesi kolay hale getiren bu yeni anime türünün keyfini çıkarın.<br><br>(Kaynak: Resmi Site, tercüme)"
-        },
-        {
-          "id": 220171,
-          "title": {
-            "romaji": "Mu Shen Ji 5",
-            "english": null,
-            "native": "牧神记5"
-          },
-          "synonyms": [
-            "Tales of Herding Gods 5",
-            "牧神记 伍"
-          ],
-          "startDate": {
-            "year": 2026,
-            "month": 10,
-            "day": 18
-          },
-          "coverImage": {
-            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220171-4uKHYiPstQ0t.jpg",
-            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220171-4uKHYiPstQ0t.jpg"
-          },
-          "bannerImage": null,
-          "nextAiringEpisode": null,
-          "isAdult": false,
-          "genres": [
-            "Action",
-            "Adventure",
-            "Fantasy"
-          ],
-          "tags": [
-            {
-              "name": "Full CGI",
-              "isMediaSpoiler": false
-            }
-          ],
-          "averageScore": null,
-          "studios": {
-            "nodes": [
-              {
-                "name": "Sparkly Key Animation"
-              }
-            ]
-          },
-          "description": "<p>The fifth part of <i>Mu Shen Ji</i>.</p>",
-          "externalLinks": [
-            {
-              "site": "YouTube",
-              "url": "https://www.youtube.com/playlist?list=PLBakWosU0sfjzq5MHaM7L_y7RzT6tGfps"
-            },
-            {
-              "site": "Bilibili",
-              "url": "https://www.bilibili.com/bangumi/media/md21082961"
-            },
-            {
-              "site": "Bilibili TV",
-              "url": "https://www.bilibili.tv/en/media/2117053"
-            }
-          ],
-          "isMyList": false,
-          "descriptionTr": "Mu Shen Ji'nin beşinci kısmı."
+          "descriptionTr": "<p>Gakken's hugely popular illustrated encyclopedia series, which everyone can enjoy with its laid-back four-panel comics, is finally being adapted into a TV anime!<br />\n<br><br><br />\nDiscover surprising aspects and fun facts about living creatures—full of secrets that will make you say, &quot;Wow!&quot;<br />\n<br><br><br />\nEnjoy this new kind of anime that makes even scary things fun and easy to watch, with its cute art style.<br />\n<br><br><br />\n(Source: Official Site, translated)</p>"
         },
         {
           "id": 207217,
@@ -2391,7 +2263,7 @@
             }
           ],
           "isMyList": false,
-          "descriptionTr": "Bugün kedi yavrusu Ünyan'ın teslimat kuryesi olacağı gün! Giyiniyor, kahvaltı yapıyor, çantasını topluyor… Başlamak için can atıyor ama yol boyunca pek çok ilk var! Bu küçük kedi yavrusu kurye için yoğun bir sabah!<br><br>(Kaynak: YouTube)"
+          "descriptionTr": "<p>Today’s the day Unyan the kitten becomes a delivery courier! Getting dressed, eating breakfast, packing his bag…He’s eager to get started, but there are so many firsts along the way! It’s a busy morning for this little kitten courier!<br><br></p>\n<p>(Source: YouTube)</p>"
         },
         {
           "id": 214593,
@@ -2543,7 +2415,7 @@
             }
           ],
           "isMyList": false,
-          "descriptionTr": "PetitCure: Precure Fairies'in dördüncü sezonu."
+          "descriptionTr": "<p>Fourth season of PetitCure: Precure Fairies.</p>"
         },
         {
           "id": 218011,
@@ -2623,7 +2495,7 @@
             }
           ],
           "isMyList": false,
-          "descriptionTr": "Hikaye, pek de anlaşamayan bir rakun köpeğinin ve rakun köpeğini kızdırmayı seven yaramaz bir tilkinin günlük yaşamlarına odaklanıyor. İkisi bir dağda birlikte yaşayan yakın arkadaşlardır. Diğer arkadaşları arasında kurt, ayı, tavşan ve kuşlar bulunur.<br><br>(Kaynak: Anime Haber Ağı)"
+          "descriptionTr": "<p>The story centers on the daily lives of a raccoon dog who is not quite with it and a mischievous fox who likes to tease the raccoon dog. The two are close friends who live together on a mountain. Their other friends include a wolf, a bear, a rabbit, and birds.<br><br>(Source: Anime News Network)</p>"
         },
         {
           "id": 217628,
@@ -2684,7 +2556,7 @@
             }
           ],
           "isMyList": false,
-          "descriptionTr": "Wanmei Shijie'nin yedinci sezonu.<br><br>Not: 287-338. Bölümleri içerir."
+          "descriptionTr": "<p>The seventh season of <i>Wanmei Shijie</i>.<br><br><br />\n<i>Note: Includes Episodes 287-338.</i></p>"
         },
         {
           "id": 215298,
@@ -2734,7 +2606,7 @@
             }
           ],
           "isMyList": false,
-          "descriptionTr": "Modern bir paralı asker olan Qin Aofeng, büyülü canavarların yönettiği bir fantezi dünyasına girer. Bir erkek olarak yaşarken, \"Hiçbir işe yaramayan Yedinci Genç Efendi\" unvanını bir kenara bırakır ve nesilde bir kez görülen bir yetenek olarak yükselir. Bu arayışı onu Parıldama Kıtası, Kuzey Sürgün Ülkesi ve Tanrıların Kıtası boyunca ailesini aramak ve ilahi düzene meydan okumak için taşıyor.<br><br>(Kaynak: WeTV)"
+          "descriptionTr": "<p>Qin Aofeng, a modern mercenary, crosses into a fantasy realm ruled by magical beasts. Living as a man, she sheds the title of &quot;Good-for-nothing Seventh Young Master&quot; and rises as a once-in-a-generation talent. Her quest carries her across the Radiance Continent, the Northern Exile Land, and the Continent of the Gods in search of her family and a challenge to the divine order.<br />\n<br><br><br />\n(Source: WeTV)</p>"
         },
         {
           "id": 214968,
@@ -2795,7 +2667,7 @@
             }
           ],
           "isMyList": false,
-          "descriptionTr": "Nezumi-kun no Chokki'nin ikinci sezonu (TV)"
+          "descriptionTr": "<p>Second season of Nezumi-kun no Chokki (TV)</p>"
         },
         {
           "id": 216860,
@@ -2857,7 +2729,7 @@
             }
           ],
           "isMyList": false,
-          "descriptionTr": "Punirunes'un dördüncü sezonu."
+          "descriptionTr": "<p>Fourth season of <i>Punirunes</i>.</p>"
         },
         {
           "id": 217577,
@@ -2916,7 +2788,7 @@
             }
           ],
           "isMyList": false,
-          "descriptionTr": "Mazenchu, her türden yiyeceğin gençliklerini yaşayabileceği, arkadaşlıklar, rekabetler ve acı tatlı aşklar kurabileceği bir okulda geçiyor.<br><br>(Kaynak: Anime Haber Ağı)"
+          "descriptionTr": "<p>Mazenchu is set in a school where all kinds of food can live out their youth and form friendships, rivalries, and bittersweet romances.<br />\n<br><br><br />\n(Source: Anime News Network)</p>"
         },
         {
           "id": 218679,
@@ -2967,7 +2839,7 @@
             }
           ],
           "isMyList": false,
-          "descriptionTr": "Emotion Kingdom, yılın en büyük müzikal kutlamasına hazırlanıyor: Emotion Festival!<br><br>Tam festival başlamak üzereyken, etkinliğin başrolünü üstlenmeye hazırlanan efsanevi Efsane Teenieping'ler aniden ortadan kaybolur ve tüm festival tehlikeye girer.<br><br>Prenses Romi, onları bulup festivali kurtarmak için yeni bir Kraliyet Teenieping grubuyla iş birliği yapıyor!"
+          "descriptionTr": "<p>The Emotion Kingdom is getting ready for its biggest musical celebration of the year: the Emotion Festival!</p>\n<p>Just as the festival is about to begin, the legendary Legend Teeniepings set to headline the event suddenly disappear, putting the whole festival in jeopardy.</p>\n<p>Princess Romi teams up with a new group of Royal Teeniepings to find them and save the festival!</p>"
         },
         {
           "id": 219507,
@@ -3026,7 +2898,7 @@
             }
           ],
           "isMyList": false,
-          "descriptionTr": "Ocha-ken için yeni web kısa animesi<br><br>Ocha-ken'ler her zaman çay içer, tatlı yerler ve etrafta dolaşıp istediklerini yaparlar.<br><br>Sizlerin de dinlendirici bir mola vermenizi istiyoruz. Farkında olmadan kendinizi fazla çalıştırıp yorulmuyor musunuz?<br><br>Bir ara yine bir animede Tea Dogs'la rahatlayalım!"
+          "descriptionTr": "<p>New web short anime for Ocha-ken<br />\n<br><br><br />\nThe Ocha-ken are always drinking tea, eating sweets, and just lounging around doing whatever they want.<br />\nWe want you to take a relaxing break too. Aren't you unknowingly overworking yourself and getting tired?<br />\nLet's relax with the Tea Dogs in an anime again sometime!</p>"
         }
       ]
     }
