@@ -957,7 +957,6 @@
             "native": "描くなるうえは"
           },
           "synonyms": [
-            "Now That We Draw",
             "Раз уж мы рисуем"
           ],
           "startDate": {
@@ -1460,6 +1459,85 @@
           "descriptionTr": "<p>The second cour of <i>Futsutsuka na Akujo de wa Gozaimasu ga: Suuguu Chouso Torikae Den</i>.<br><br />\n<br><br />\nThrough the actions of Reirin and Keigetsu, the series of disturbances caused by a curse in the inner court have settled down.<br><br />\nThrough their swap, Reirin and Keigetsu learned of each other’s character, and a friendship was budding between the two of them.<br><br />\n<br><br />\nSeasons pass, and we are now at early autumn. The location of the ritual where the Crown Prince and the Maidens wish for a bountiful harvest (the Harvest Festival) has been set within the southern lands ruled by the Shu clan. With no consort as guardian, Keigetsu arduously continues with preparations despite feeling the pressure as the host of the Harvest Festival. Meanwhile, Reirin is wholeheartedly supporting Keigetsu while being thrilled about her first royal outing.<br><br />\n<br><br />\nHowever, right upon arrival, an unforeseen accident occurs and the ritual is interrupted. An agitated Keigetsu’s spell runs out of control, and she once again swaps bodies with Reirin. On top of that, among all the confusion, the post-swap Reirin is abducted...!?<br><br />\n<br><br />\nReirin’s two overprotective brothers Kou Keikou and Kou Keishou get involved and the situation heads in an unexpected direction.<br><br />\nWho is the new mastermind who is sneaking up in order to frame Keigetsu...?<br><br />\n<br><br />\nThe gratifying tale of switched fates brought to you by two girls who are polar opposites—the curtain rises on the second act, &quot;The First Royal Outing&quot; Arc!<br><br />\n<br><br />\n(Source: Though I Am an Inept Villainess Official Site)</p>"
         },
         {
+          "id": 202503,
+          "title": {
+            "romaji": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
+            "english": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
+            "native": "魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる"
+          },
+          "synonyms": [
+            "Tensei Elf ni Yoru 900-Nen no Yuukku Slow Life",
+            "Эльф-реинкарнатор, достигший вершин магии, стал живой легендой благодаря своей долгой жизни"
+          ],
+          "startDate": {
+            "year": 2026,
+            "month": 12,
+            "day": 31
+          },
+          "coverImage": {
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202503-JaapiDgTKFy8.png",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202503-JaapiDgTKFy8.png"
+          },
+          "bannerImage": null,
+          "nextAiringEpisode": {
+            "airingAt": 1799247600,
+            "episode": 2
+          },
+          "isAdult": false,
+          "genres": [
+            "Action",
+            "Adventure",
+            "Fantasy"
+          ],
+          "tags": [
+            {
+              "name": "Medieval",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Reincarnation",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Magic",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Isekai",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Elf",
+              "isMediaSpoiler": false
+            }
+          ],
+          "averageScore": 71,
+          "studios": {
+            "nodes": [
+              {
+                "name": "Studio Palette"
+              }
+            ]
+          },
+          "description": "<p>After his ordinary life is cut short, Liese is reborn as an elf with a 1,000-year lifespan. Determined to make every minute count, he sets out on a journey of heroic feats, chance encounters, inevitable goodbyes, and a reunion with a girl he once saved. Mastering magic along the way, Liese begins to shape an everlasting legacy.<br><br></p>\n<p>(Source: Crunchyroll)<br />\n<br><br><br />\n<i>Note: Streamed a week in advance of the TV broadcast on ABEMA and d anime store beginning December 31st, 2026. Regular broadcasting began on January 7th, 2027.</i></p>",
+          "externalLinks": [
+            {
+              "site": "Official Site",
+              "url": "https://tenseielf.asmik-ace.co.jp/"
+            },
+            {
+              "site": "Twitter",
+              "url": "https://x.com/tenseielf"
+            },
+            {
+              "site": "Crunchyroll",
+              "url": "https://www.crunchyroll.com/series/GT00392352"
+            }
+          ],
+          "isMyList": false,
+          "descriptionTr": "<p>After his ordinary life is cut short, Liese is reborn as an elf with a 1,000-year lifespan. Determined to make every minute count, he sets out on a journey of heroic feats, chance encounters, inevitable goodbyes, and a reunion with a girl he once saved. Mastering magic along the way, Liese begins to shape an everlasting legacy.<br><br></p>\n<p>(Source: Crunchyroll)<br />\n<br><br><br />\n<i>Note: Streamed a week in advance of the TV broadcast on ABEMA and d anime store beginning December 31st, 2026. Regular broadcasting began on January 7th, 2027.</i></p>"
+        },
+        {
           "id": 196333,
           "title": {
             "romaji": "Hirayasumi",
@@ -1550,74 +1628,6 @@
           ],
           "isMyList": false,
           "descriptionTr": "<p>With a carefree outlook on life, Hiroto knows better than anyone that slowing down is sometimes the best way to move forward. </p>\n<p><br><br><br />\nAt 29 years old, carefree Hiroto Ikuta doesn’t have a girlfriend, a full-time job, or a plan for the future—and he couldn’t be happier. Hiroto’s breezy attitude isn’t easy for everyone to understand, though. In a world filled with anxiety, confusion, and grief, Hiroto and the people who surround him are all just doing their best to figure out this thing called life. </p>\n<p><br><br><br />\nAfter developing an unlikely friendship with the grouchy old granny who lives in his neighborhood, Hiroto suddenly finds himself inheriting not just her house, but some rather difficult emotions as well. His 18-year-old cousin Natsumi moves in with him, but as a struggling art student, she has her own troubles to deal with and may just put Hiroto’s easygoing lifestyle to the test.<br />\n<br><br><br />\n(Source: VIZ Media)</p>"
-        },
-        {
-          "id": 186741,
-          "title": {
-            "romaji": "Himekishi-sama no Himo",
-            "english": "The Kept Man of the Princess Knight",
-            "native": "姫騎士様のヒモ"
-          },
-          "synonyms": [
-            "Himehimo"
-          ],
-          "startDate": {
-            "year": 2027,
-            "month": 1,
-            "day": 3
-          },
-          "coverImage": {
-            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186741-jfAFI71jie1x.jpg",
-            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186741-jfAFI71jie1x.jpg"
-          },
-          "bannerImage": null,
-          "nextAiringEpisode": {
-            "airingAt": 1798986600,
-            "episode": 1
-          },
-          "isAdult": false,
-          "genres": [
-            "Action",
-            "Adventure",
-            "Comedy",
-            "Fantasy",
-            "Romance"
-          ],
-          "tags": [
-            {
-              "name": "Seinen",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Ojou-sama",
-              "isMediaSpoiler": false
-            }
-          ],
-          "averageScore": null,
-          "studios": {
-            "nodes": [
-              {
-                "name": "BLADE"
-              }
-            ]
-          },
-          "description": "<p>In Gray Neighbor, Arwin fights through a lawless city and its vast dungeon to reclaim her homeland. Known as the Crimson Princess Knight, she stands worlds apart from Matthew, the kept man who lives off her wealth and wastes his days on booze and women. But their strange bond conceals a secret. Will it lead them towards a brighter future, or drag them toward tragedy?<br />\n<BR><BR><br />\n(Source: Crunchyroll)</p>",
-          "externalLinks": [
-            {
-              "site": "Twitter",
-              "url": "https://x.com/himehimo0410"
-            },
-            {
-              "site": "Official Site",
-              "url": "https://himehimo.jp/"
-            },
-            {
-              "site": "Crunchyroll",
-              "url": "https://www.crunchyroll.com/series/GT00385540"
-            }
-          ],
-          "isMyList": false,
-          "descriptionTr": "<p>In Gray Neighbor, Arwin fights through a lawless city and its vast dungeon to reclaim her homeland. Known as the Crimson Princess Knight, she stands worlds apart from Matthew, the kept man who lives off her wealth and wastes his days on booze and women. But their strange bond conceals a secret. Will it lead them towards a brighter future, or drag them toward tragedy?<br />\n<BR><BR><br />\n(Source: Crunchyroll)</p>"
         },
         {
           "id": 219548,
@@ -1723,6 +1733,74 @@
           ],
           "isMyList": false,
           "descriptionTr": "<p>Fuuta Okeya, a 14-year-old student, can see ghosts and wears a bandage on his left cheek to hide his striking birthmark. One day, a girl with a scar on her forehead named Kouko Ishigami, accompanied by a ghost of a tall and friendly man, transfers into his class.<br />\n<br><br><br />\nFuuta quickly takes a liking to Kouko, wondering if it might be love at first sight. After waking up crying from a strange dream involving her, he feels a nostalgic connection to Kouko and becomes determined to befriend her. However, a chain of events forces Fuuta to reveal his birthmark to Kouko, to which she declares him to be the enemy of her life. A furious Kouko explains that the two are bound by reincarnation, and that Fuuta's birthmark is a curse she engraved on him in one of their past lives to recognize and eventually defeat him.<br />\n<br><br><br />\nKouko brings out a circular object made of flames known as the &quot;spirit circle&quot; and attacks Fuuta, pushing him off a flight of stairs. As he falls, Fuuta is thrown back into the insight of one of his previous lives. Spirit Circle chronicles Fuuta's journey back and forth his several past lives as he gradually unravels the mysteries behind his apparent bad blood with Kouko.</p>"
+        },
+        {
+          "id": 186741,
+          "title": {
+            "romaji": "Himekishi-sama no Himo",
+            "english": "The Kept Man of the Princess Knight",
+            "native": "姫騎士様のヒモ"
+          },
+          "synonyms": [
+            "Himehimo"
+          ],
+          "startDate": {
+            "year": 2027,
+            "month": 1,
+            "day": 3
+          },
+          "coverImage": {
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186741-jfAFI71jie1x.jpg",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186741-jfAFI71jie1x.jpg"
+          },
+          "bannerImage": null,
+          "nextAiringEpisode": {
+            "airingAt": 1798986600,
+            "episode": 1
+          },
+          "isAdult": false,
+          "genres": [
+            "Action",
+            "Adventure",
+            "Comedy",
+            "Fantasy",
+            "Romance"
+          ],
+          "tags": [
+            {
+              "name": "Seinen",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Ojou-sama",
+              "isMediaSpoiler": false
+            }
+          ],
+          "averageScore": null,
+          "studios": {
+            "nodes": [
+              {
+                "name": "BLADE"
+              }
+            ]
+          },
+          "description": "<p>In Gray Neighbor, Arwin fights through a lawless city and its vast dungeon to reclaim her homeland. Known as the Crimson Princess Knight, she stands worlds apart from Matthew, the kept man who lives off her wealth and wastes his days on booze and women. But their strange bond conceals a secret. Will it lead them towards a brighter future, or drag them toward tragedy?<br />\n<BR><BR><br />\n(Source: Crunchyroll)</p>",
+          "externalLinks": [
+            {
+              "site": "Twitter",
+              "url": "https://x.com/himehimo0410"
+            },
+            {
+              "site": "Official Site",
+              "url": "https://himehimo.jp/"
+            },
+            {
+              "site": "Crunchyroll",
+              "url": "https://www.crunchyroll.com/series/GT00385540"
+            }
+          ],
+          "isMyList": false,
+          "descriptionTr": "<p>In Gray Neighbor, Arwin fights through a lawless city and its vast dungeon to reclaim her homeland. Known as the Crimson Princess Knight, she stands worlds apart from Matthew, the kept man who lives off her wealth and wastes his days on booze and women. But their strange bond conceals a secret. Will it lead them towards a brighter future, or drag them toward tragedy?<br />\n<BR><BR><br />\n(Source: Crunchyroll)</p>"
         },
         {
           "id": 188892,
@@ -1865,6 +1943,10 @@
               "isMediaSpoiler": false
             },
             {
+              "name": "Steampunk",
+              "isMediaSpoiler": false
+            },
+            {
               "name": "Foreign",
               "isMediaSpoiler": false
             },
@@ -1874,6 +1956,10 @@
             },
             {
               "name": "Isekai",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Detective",
               "isMediaSpoiler": false
             }
           ],
@@ -1996,85 +2082,6 @@
           ],
           "isMyList": false,
           "descriptionTr": "<p>They said Aia was destined to be a model, and Jun was bullied for her freckles. Together, they will take back the power to define themselves in an inspirational fashion manga that asks cutting questions about what it really means to be beautiful—and what it takes to overcome an arbitrary system that seems to respect talent over hard work.<br />\n<br><br><br />\n(Source: Kodansha USA)</p>"
-        },
-        {
-          "id": 202503,
-          "title": {
-            "romaji": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
-            "english": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend",
-            "native": "魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる"
-          },
-          "synonyms": [
-            "Tensei Elf ni Yoru 900-Nen no Yuukku Slow Life",
-            "Эльф-реинкарнатор, достигший вершин магии, стал живой легендой благодаря своей долгой жизни"
-          ],
-          "startDate": {
-            "year": 2026,
-            "month": 12,
-            "day": 31
-          },
-          "coverImage": {
-            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202503-JaapiDgTKFy8.png",
-            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx202503-JaapiDgTKFy8.png"
-          },
-          "bannerImage": null,
-          "nextAiringEpisode": {
-            "airingAt": 1799247600,
-            "episode": 2
-          },
-          "isAdult": false,
-          "genres": [
-            "Action",
-            "Adventure",
-            "Fantasy"
-          ],
-          "tags": [
-            {
-              "name": "Medieval",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Reincarnation",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Magic",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Isekai",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Elf",
-              "isMediaSpoiler": false
-            }
-          ],
-          "averageScore": 71,
-          "studios": {
-            "nodes": [
-              {
-                "name": "Studio Palette"
-              }
-            ]
-          },
-          "description": "<p>After his ordinary life is cut short, Liese is reborn as an elf with a 1,000-year lifespan. Determined to make every minute count, he sets out on a journey of heroic feats, chance encounters, inevitable goodbyes, and a reunion with a girl he once saved. Mastering magic along the way, Liese begins to shape an everlasting legacy.<br><br></p>\n<p>(Source: Crunchyroll)<br />\n<br><br><br />\n<i>Note: Streamed a week in advance of the TV broadcast on ABEMA and d anime store beginning December 31st, 2026. Regular broadcasting began on January 7th, 2027.</i></p>",
-          "externalLinks": [
-            {
-              "site": "Official Site",
-              "url": "https://tenseielf.asmik-ace.co.jp/"
-            },
-            {
-              "site": "Twitter",
-              "url": "https://x.com/tenseielf"
-            },
-            {
-              "site": "Crunchyroll",
-              "url": "https://www.crunchyroll.com/series/GT00392352"
-            }
-          ],
-          "isMyList": false,
-          "descriptionTr": "<p>After his ordinary life is cut short, Liese is reborn as an elf with a 1,000-year lifespan. Determined to make every minute count, he sets out on a journey of heroic feats, chance encounters, inevitable goodbyes, and a reunion with a girl he once saved. Mastering magic along the way, Liese begins to shape an everlasting legacy.<br><br></p>\n<p>(Source: Crunchyroll)<br />\n<br><br><br />\n<i>Note: Streamed a week in advance of the TV broadcast on ABEMA and d anime store beginning December 31st, 2026. Regular broadcasting began on January 7th, 2027.</i></p>"
         },
         {
           "id": 190244,
@@ -2593,6 +2600,105 @@
           "descriptionTr": "<p><i>“What you’re about to experience is nothing less than the living history of Rakugo.”</i> <br><br></p>\n<p>Inspired by her Rakugoka father, Akane Ousaki aims to become a Shin'uchi. After graduating high school, she formally joins Shiguma's school. Now known as Akane Arakawa, she takes her first steps as a Rakugoka. She arrives at Yasaka-tei, a traditional, bustling Rakugo theater. Surrounded by Shin'uchi, Akane finally begins her training at the heart of Rakugo performers.<br />\nA full-fledged story of Rakugo, where master storytellers compete.<br><br></p>\n<p>The Zenza Arc begins!<br />\n<br><br><br />\n(Source: Akane-banashi Global, edited)</p>"
         },
         {
+          "id": 213497,
+          "title": {
+            "romaji": "Sudachi no Maoujou",
+            "english": "The Fledgling Demon Lord's Starter Shop",
+            "native": "すだちの魔王城"
+          },
+          "synonyms": [
+            "Замок начинающего владыки демонов"
+          ],
+          "startDate": {
+            "year": 2026,
+            "month": 12,
+            "day": 31
+          },
+          "coverImage": {
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213497-bi5uWSWWtGmH.jpg",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213497-bi5uWSWWtGmH.jpg"
+          },
+          "bannerImage": null,
+          "nextAiringEpisode": {
+            "airingAt": 1799332200,
+            "episode": 2
+          },
+          "isAdult": false,
+          "genres": [
+            "Action",
+            "Adventure",
+            "Comedy",
+            "Fantasy"
+          ],
+          "tags": [
+            {
+              "name": "Shounen",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Demons",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Magic",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Slapstick",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Economics",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Rural",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Medicine",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Shapeshifting",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Orphan",
+              "isMediaSpoiler": true
+            }
+          ],
+          "averageScore": 70,
+          "studios": {
+            "nodes": [
+              {
+                "name": "project No.9"
+              }
+            ]
+          },
+          "description": "<p>Ten years after the hero’s victory over the demon lord, the once-bustling village of Beginnerville has fallen quiet. Villager works to keep The Nest, his late father’s legendary item shop, afloat by picking up odd jobs. Then one day a mysterious girl with golden eyes appears before Villager, kicking off a dramatic new chapter in his otherwise ordinary life!<br><br>(Source: Crunchyroll)<br><br><br />\n<i>Note: Streamed four days in advance of the TV broadcast on Prime Video and Crunchyroll beginning December 31st, 2026. Regular broadcasting began on January 4th, 2027.</i></p>",
+          "externalLinks": [
+            {
+              "site": "Twitter",
+              "url": "https://x.com/sudachi_anime"
+            },
+            {
+              "site": "Official Site",
+              "url": "https://www.sudachi-anime.com/"
+            },
+            {
+              "site": "Crunchyroll",
+              "url": "https://www.crunchyroll.com/series/GT00392351"
+            },
+            {
+              "site": "YouTube",
+              "url": "https://www.youtube.com/channel/UCZvKvBwTrGi2Pg3hlJWkkaA"
+            }
+          ],
+          "isMyList": false,
+          "descriptionTr": "<p>Ten years after the hero’s victory over the demon lord, the once-bustling village of Beginnerville has fallen quiet. Villager works to keep The Nest, his late father’s legendary item shop, afloat by picking up odd jobs. Then one day a mysterious girl with golden eyes appears before Villager, kicking off a dramatic new chapter in his otherwise ordinary life!<br><br>(Source: Crunchyroll)<br><br><br />\n<i>Note: Streamed four days in advance of the TV broadcast on Prime Video and Crunchyroll beginning December 31st, 2026. Regular broadcasting began on January 4th, 2027.</i></p>"
+        },
+        {
           "id": 200578,
           "title": {
             "romaji": "Isshiki-san wa Koi wo Shiritai.",
@@ -3087,6 +3193,95 @@
           "descriptionTr": "<p>Sequel to the fifth and final season of <i>Golden Kamuy</i>.</p>"
         },
         {
+          "id": 207782,
+          "title": {
+            "romaji": "Odebu Akujo ni Tensei Shitara, Naze ka Last Boss Ouji-sama ni Shuuchaku Sareteimasu",
+            "english": "The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
+            "native": "おデブ悪女に転生したら、なぜかラスボス王子様に執着されています"
+          },
+          "synonyms": [
+            "When I Reincarnated as a Chubby Villainess, For Some Reason, I'm Being Relentlessly Pursued by the Final Boss Prince!"
+          ],
+          "startDate": {
+            "year": 2027,
+            "month": 1,
+            "day": 1
+          },
+          "coverImage": {
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207782-jmxrbTF1tLob.jpg",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207782-jmxrbTF1tLob.jpg"
+          },
+          "bannerImage": null,
+          "nextAiringEpisode": {
+            "airingAt": 1799415000,
+            "episode": 2
+          },
+          "isAdult": false,
+          "genres": [
+            "Fantasy",
+            "Romance"
+          ],
+          "tags": [
+            {
+              "name": "Yandere",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Heterosexual",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Female Protagonist",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Villainess",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Josei",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Reincarnation",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Isekai",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Body Image",
+              "isMediaSpoiler": false
+            }
+          ],
+          "averageScore": null,
+          "studios": {
+            "nodes": [
+              {
+                "name": "Studio Lings"
+              }
+            ]
+          },
+          "description": "<p>After dying of illness, she has been reincarnated as Celine, the selfish, fat, villainous duchess, sister of the heroine of a popular novel.<br />\nIf she stays this way, she will be killed by the hero prince and die a miserable death, just as in the novel. She vows to reform herself with all her might and begins to struggle, but she finds herself caught up in unexpected doting and obsession..!<br><br />\nWill Celine be able to find &quot;peaceful happiness&quot;?<br />\n<br><br><br />\nA fantasy love story about a reincarnation in another world where she is loved too much by a Yandere.<br />\n<br><br><br />\n(Source: Pocket Comics)</p>",
+          "externalLinks": [
+            {
+              "site": "Official Site",
+              "url": "https://odebuakujo-anime.com/"
+            },
+            {
+              "site": "Twitter",
+              "url": "https://x.com/odebuakujo_pr"
+            },
+            {
+              "site": "Crunchyroll",
+              "url": "https://www.crunchyroll.com/series/GT00392350"
+            }
+          ],
+          "isMyList": false,
+          "descriptionTr": "<p>After dying of illness, she has been reincarnated as Celine, the selfish, fat, villainous duchess, sister of the heroine of a popular novel.<br />\nIf she stays this way, she will be killed by the hero prince and die a miserable death, just as in the novel. She vows to reform herself with all her might and begins to struggle, but she finds herself caught up in unexpected doting and obsession..!<br><br />\nWill Celine be able to find &quot;peaceful happiness&quot;?<br />\n<br><br><br />\nA fantasy love story about a reincarnation in another world where she is loved too much by a Yandere.<br />\n<br><br><br />\n(Source: Pocket Comics)</p>"
+        },
+        {
           "id": 213052,
           "title": {
             "romaji": "Dengeki Daisy",
@@ -3187,41 +3382,41 @@
           "descriptionTr": "<p><i> &quot;No matter what happens, I will protect you.&quot; </i><br />\n<br><br><br />\nTeru Kurebayashi, a high school student, starts to receive emails on the cell phone she received from her late brother Souichirou, her only relative.<br />\n<br><br><br />\nThe emails, sent by a mysterious figure named &quot;Daisy,&quot; become her sole support in life following Souichirou's passing. One day, after accidentally breaking a window at school, Teru ends up working for Tasuku Kurosaki, the school custodian.<br />\n<br><br><br />\nKurosaki is sharp-tongued and works her to the bone, but for some reason, he kindly looks out for Teru. And after meeting Kurosaki, Teru's fate starts to change drastically...<br />\n<br><br></p>\n<p>(Source: Dengeki Daisy Official Site)</p>"
         },
         {
-          "id": 207782,
+          "id": 197095,
           "title": {
-            "romaji": "Odebu Akujo ni Tensei Shitara, Naze ka Last Boss Ouji-sama ni Shuuchaku Sareteimasu",
-            "english": "The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
-            "native": "おデブ悪女に転生したら、なぜかラスボス王子様に執着されています"
+            "romaji": "Kaketa Tsuki no Mercedes",
+            "english": "Mercedes and the Waning Moon",
+            "native": "欠けた月のメルセデス"
           },
           "synonyms": [
-            "When I Reincarnated as a Chubby Villainess, For Some Reason, I'm Being Relentlessly Pursued by the Final Boss Prince!"
+            "Mercedes and the Waning Moon: The Dungeoneering Feats of a Discarded Vampire Aristocrat",
+            "欠けた月のメルセデス～吸血鬼の貴族に転生したけど捨てられそうなのでダンジョンを制覇する",
+            "Kaketa Tsuki no Mercedes: Kyuuketsuki no Kizoku ni Tensei Shitakedo Sute Rare Sounanode Dungeon wo Seiha Suru"
           ],
           "startDate": {
             "year": 2027,
             "month": 1,
-            "day": 1
+            "day": 10
           },
           "coverImage": {
-            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207782-jmxrbTF1tLob.jpg",
-            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx207782-jmxrbTF1tLob.jpg"
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx197095-DkwWaBqiNTlY.jpg",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx197095-DkwWaBqiNTlY.jpg"
           },
           "bannerImage": null,
           "nextAiringEpisode": {
-            "airingAt": 1798810200,
+            "airingAt": 1799566200,
             "episode": 1
           },
           "isAdult": false,
           "genres": [
-            "Fantasy",
-            "Romance"
+            "Action",
+            "Adventure",
+            "Drama",
+            "Fantasy"
           ],
           "tags": [
             {
-              "name": "Yandere",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Heterosexual",
+              "name": "Vampire",
               "isMediaSpoiler": false
             },
             {
@@ -3229,23 +3424,15 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Villainess",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Josei",
-              "isMediaSpoiler": false
-            },
-            {
               "name": "Reincarnation",
               "isMediaSpoiler": false
             },
             {
-              "name": "Isekai",
+              "name": "Dungeon",
               "isMediaSpoiler": false
             },
             {
-              "name": "Body Image",
+              "name": "Seinen",
               "isMediaSpoiler": false
             }
           ],
@@ -3253,126 +3440,27 @@
           "studios": {
             "nodes": [
               {
-                "name": "Studio Lings"
+                "name": "Teddy"
               }
             ]
           },
-          "description": "<p>After dying of illness, she has been reincarnated as Celine, the selfish, fat, villainous duchess, sister of the heroine of a popular novel.<br />\nIf she stays this way, she will be killed by the hero prince and die a miserable death, just as in the novel. She vows to reform herself with all her might and begins to struggle, but she finds herself caught up in unexpected doting and obsession..!<br><br />\nWill Celine be able to find &quot;peaceful happiness&quot;?<br />\n<br><br><br />\nA fantasy love story about a reincarnation in another world where she is loved too much by a Yandere.<br />\n<br><br><br />\n(Source: Pocket Comics)</p>",
+          "description": "<p>Reincarnated as a vampire to a noble father and his shunned concubine, Mercedes Grunewald has always known that one day, her father will choose an heir that isn't her. But what will become of her family when that time comes? Her mother has no skills, their maid is old, and Mercedes is but a small child. How will they survive in the world on their own?<br />\n<br><br><br />\nLuckily, dungeon crawling is a job that anyone can do—even a child. To provide for her family, Mercedes begins training at the age of a kindergartener, and because she's from a nation of vampires, she fortunately has the potential to become strong. In her past life, she died unfulfilled, but that won't be her fate this time. In the dungeons, she's determined to find something that will make her moon full.<br />\n<br><br><br />\n(Source: J-Novel Club)</p>",
           "externalLinks": [
             {
               "site": "Official Site",
-              "url": "https://odebuakujo-anime.com/"
+              "url": "https://mercedes-anime.com/"
             },
             {
               "site": "Twitter",
-              "url": "https://x.com/odebuakujo_pr"
+              "url": "https://x.com/mercedes_anime"
             },
             {
               "site": "Crunchyroll",
-              "url": "https://www.crunchyroll.com/series/GT00392350"
+              "url": "https://www.crunchyroll.com/series/GT00392391"
             }
           ],
           "isMyList": false,
-          "descriptionTr": "<p>After dying of illness, she has been reincarnated as Celine, the selfish, fat, villainous duchess, sister of the heroine of a popular novel.<br />\nIf she stays this way, she will be killed by the hero prince and die a miserable death, just as in the novel. She vows to reform herself with all her might and begins to struggle, but she finds herself caught up in unexpected doting and obsession..!<br><br />\nWill Celine be able to find &quot;peaceful happiness&quot;?<br />\n<br><br><br />\nA fantasy love story about a reincarnation in another world where she is loved too much by a Yandere.<br />\n<br><br><br />\n(Source: Pocket Comics)</p>"
-        },
-        {
-          "id": 213497,
-          "title": {
-            "romaji": "Sudachi no Maoujou",
-            "english": "The Fledgling Demon Lord's Starter Shop",
-            "native": "すだちの魔王城"
-          },
-          "synonyms": [
-            "Замок начинающего владыки демонов"
-          ],
-          "startDate": {
-            "year": 2026,
-            "month": 12,
-            "day": 31
-          },
-          "coverImage": {
-            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213497-bi5uWSWWtGmH.jpg",
-            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213497-bi5uWSWWtGmH.jpg"
-          },
-          "bannerImage": null,
-          "nextAiringEpisode": {
-            "airingAt": 1799332200,
-            "episode": 2
-          },
-          "isAdult": false,
-          "genres": [
-            "Action",
-            "Adventure",
-            "Comedy",
-            "Fantasy"
-          ],
-          "tags": [
-            {
-              "name": "Shounen",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Demons",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Magic",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Slapstick",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Economics",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Rural",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Medicine",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Shapeshifting",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Orphan",
-              "isMediaSpoiler": true
-            }
-          ],
-          "averageScore": null,
-          "studios": {
-            "nodes": [
-              {
-                "name": "project No.9"
-              }
-            ]
-          },
-          "description": "<p>Ten years after the hero’s victory over the demon lord, the once-bustling village of Beginnerville has fallen quiet. Villager works to keep The Nest, his late father’s legendary item shop, afloat by picking up odd jobs. Then one day a mysterious girl with golden eyes appears before Villager, kicking off a dramatic new chapter in his otherwise ordinary life!<br><br>(Source: Crunchyroll)<br><br><br />\n<i>Note: Streamed four days in advance of the TV broadcast on Prime Video and Crunchyroll beginning December 31st, 2026. Regular broadcasting began on January 4th, 2027.</i></p>",
-          "externalLinks": [
-            {
-              "site": "Twitter",
-              "url": "https://x.com/sudachi_anime"
-            },
-            {
-              "site": "Official Site",
-              "url": "https://www.sudachi-anime.com/"
-            },
-            {
-              "site": "Crunchyroll",
-              "url": "https://www.crunchyroll.com/series/GT00392351"
-            },
-            {
-              "site": "YouTube",
-              "url": "https://www.youtube.com/channel/UCZvKvBwTrGi2Pg3hlJWkkaA"
-            }
-          ],
-          "isMyList": false,
-          "descriptionTr": "<p>Ten years after the hero’s victory over the demon lord, the once-bustling village of Beginnerville has fallen quiet. Villager works to keep The Nest, his late father’s legendary item shop, afloat by picking up odd jobs. Then one day a mysterious girl with golden eyes appears before Villager, kicking off a dramatic new chapter in his otherwise ordinary life!<br><br>(Source: Crunchyroll)<br><br><br />\n<i>Note: Streamed four days in advance of the TV broadcast on Prime Video and Crunchyroll beginning December 31st, 2026. Regular broadcasting began on January 4th, 2027.</i></p>"
+          "descriptionTr": "<p>Reincarnated as a vampire to a noble father and his shunned concubine, Mercedes Grunewald has always known that one day, her father will choose an heir that isn't her. But what will become of her family when that time comes? Her mother has no skills, their maid is old, and Mercedes is but a small child. How will they survive in the world on their own?<br />\n<br><br><br />\nLuckily, dungeon crawling is a job that anyone can do—even a child. To provide for her family, Mercedes begins training at the age of a kindergartener, and because she's from a nation of vampires, she fortunately has the potential to become strong. In her past life, she died unfulfilled, but that won't be her fate this time. In the dungeons, she's determined to find something that will make her moon full.<br />\n<br><br><br />\n(Source: J-Novel Club)</p>"
         },
         {
           "id": 210199,
@@ -3473,87 +3561,6 @@
           ],
           "isMyList": false,
           "descriptionTr": "<p>The second season of <i>The Fable</i>.</p>"
-        },
-        {
-          "id": 197095,
-          "title": {
-            "romaji": "Kaketa Tsuki no Mercedes",
-            "english": "Mercedes and the Waning Moon",
-            "native": "欠けた月のメルセデス"
-          },
-          "synonyms": [
-            "Mercedes and the Waning Moon: The Dungeoneering Feats of a Discarded Vampire Aristocrat",
-            "欠けた月のメルセデス～吸血鬼の貴族に転生したけど捨てられそうなのでダンジョンを制覇する",
-            "Kaketa Tsuki no Mercedes: Kyuuketsuki no Kizoku ni Tensei Shitakedo Sute Rare Sounanode Dungeon wo Seiha Suru"
-          ],
-          "startDate": {
-            "year": 2027,
-            "month": 1,
-            "day": 10
-          },
-          "coverImage": {
-            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx197095-DkwWaBqiNTlY.jpg",
-            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx197095-DkwWaBqiNTlY.jpg"
-          },
-          "bannerImage": null,
-          "nextAiringEpisode": {
-            "airingAt": 1799566200,
-            "episode": 1
-          },
-          "isAdult": false,
-          "genres": [
-            "Action",
-            "Adventure",
-            "Drama",
-            "Fantasy"
-          ],
-          "tags": [
-            {
-              "name": "Vampire",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Female Protagonist",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Reincarnation",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Dungeon",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Seinen",
-              "isMediaSpoiler": false
-            }
-          ],
-          "averageScore": null,
-          "studios": {
-            "nodes": [
-              {
-                "name": "Teddy"
-              }
-            ]
-          },
-          "description": "<p>Reincarnated as a vampire to a noble father and his shunned concubine, Mercedes Grunewald has always known that one day, her father will choose an heir that isn't her. But what will become of her family when that time comes? Her mother has no skills, their maid is old, and Mercedes is but a small child. How will they survive in the world on their own?<br />\n<br><br><br />\nLuckily, dungeon crawling is a job that anyone can do—even a child. To provide for her family, Mercedes begins training at the age of a kindergartener, and because she's from a nation of vampires, she fortunately has the potential to become strong. In her past life, she died unfulfilled, but that won't be her fate this time. In the dungeons, she's determined to find something that will make her moon full.<br />\n<br><br><br />\n(Source: J-Novel Club)</p>",
-          "externalLinks": [
-            {
-              "site": "Official Site",
-              "url": "https://mercedes-anime.com/"
-            },
-            {
-              "site": "Twitter",
-              "url": "https://x.com/mercedes_anime"
-            },
-            {
-              "site": "Crunchyroll",
-              "url": "https://www.crunchyroll.com/series/GT00392391"
-            }
-          ],
-          "isMyList": false,
-          "descriptionTr": "<p>Reincarnated as a vampire to a noble father and his shunned concubine, Mercedes Grunewald has always known that one day, her father will choose an heir that isn't her. But what will become of her family when that time comes? Her mother has no skills, their maid is old, and Mercedes is but a small child. How will they survive in the world on their own?<br />\n<br><br><br />\nLuckily, dungeon crawling is a job that anyone can do—even a child. To provide for her family, Mercedes begins training at the age of a kindergartener, and because she's from a nation of vampires, she fortunately has the potential to become strong. In her past life, she died unfulfilled, but that won't be her fate this time. In the dungeons, she's determined to find something that will make her moon full.<br />\n<br><br><br />\n(Source: J-Novel Club)</p>"
         },
         {
           "id": 189121,
@@ -3727,6 +3734,100 @@
           "descriptionTr": "<p>Eugene Dawson, a lad who aims to get stronger, is currently training under his master, Liza Pulsandra, who is extolled as the Sword Saint. His days are spent happily with his master, who is the strongest in terms of physical strength, but whose private life is a bit of a mess. Or so one would think, but her undefended and erotic body and unconscious physical contact make something like training seem impossible...!? Can he really get stronger like this?<br><br />\n<br><br />\n(Source: KADOKAWA, translated)</p>"
         },
         {
+          "id": 174427,
+          "title": {
+            "romaji": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
+            "english": null,
+            "native": "ゾンビのあふれた世界で俺だけが襲われない"
+          },
+          "synonyms": [
+            "I am the only one who is not attacked in the world filled with zombies."
+          ],
+          "startDate": {
+            "year": 2027,
+            "month": 1,
+            "day": 2
+          },
+          "coverImage": {
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx174427-ozv3bFtwB08m.jpg",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx174427-ozv3bFtwB08m.jpg"
+          },
+          "bannerImage": null,
+          "nextAiringEpisode": {
+            "airingAt": 1799424000,
+            "episode": 2
+          },
+          "isAdult": false,
+          "genres": [
+            "Action",
+            "Ecchi",
+            "Supernatural",
+            "Thriller"
+          ],
+          "tags": [
+            {
+              "name": "Zombie",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Seinen",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Male Protagonist",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Post-Apocalyptic",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Nudity",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Gore",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Survival",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Pandemic",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Psychosexual",
+              "isMediaSpoiler": false
+            }
+          ],
+          "averageScore": null,
+          "studios": {
+            "nodes": [
+              {
+                "name": "Acca effe"
+              },
+              {
+                "name": "FRONTIER ENGINE"
+              }
+            ]
+          },
+          "description": "<p>In an instant, the daily life of Takemura, an office worker who hates people, changed. Before he knew it, he found himself in a world full of zombies. But for some reason, he is the only one who is not attacked by the zombies.<br />\n<br><br><br />\n&quot;Helping people? Why would I do that? I'm going to live in this world as I please.&quot; In a post-apocalyptic world where civilization is on the verge of collapse, Takemura has unexpectedly gained great power. As the only person that the zombies won't touch, will he be a hero, or is he just another......?<br />\n<br><br><br />\n(Source: Frontier Works, translated)</p>",
+          "externalLinks": [
+            {
+              "site": "Twitter",
+              "url": "https://x.com/zom_ore"
+            },
+            {
+              "site": "Official Site",
+              "url": "https://zom-ore.com/"
+            }
+          ],
+          "isMyList": false,
+          "descriptionTr": "<p>In an instant, the daily life of Takemura, an office worker who hates people, changed. Before he knew it, he found himself in a world full of zombies. But for some reason, he is the only one who is not attacked by the zombies.<br />\n<br><br><br />\n&quot;Helping people? Why would I do that? I'm going to live in this world as I please.&quot; In a post-apocalyptic world where civilization is on the verge of collapse, Takemura has unexpectedly gained great power. As the only person that the zombies won't touch, will he be a hero, or is he just another......?<br />\n<br><br><br />\n(Source: Frontier Works, translated)</p>"
+        },
+        {
           "id": 187303,
           "title": {
             "romaji": "Giant Ojou-sama",
@@ -3829,164 +3930,6 @@
           "descriptionTr": "<p>Oriko Fujido, heiress of Fujido Zaibatsu, the world’s largest beverage and vending machine company, was given a town as a present for her 4th birthday. Ever since, Oriko has worked hard to help the town grow with the help of her butler and researcher, Dr. Sebastian. Now, a little over 10 years later, the town is suddenly invaded by an enormous kaiju and the ever boastful Oriko declares she must protect it! To aid her, Dr Sebastian creates an experimental energy drink. Upon drinking it, Oriko grows almost instantly into a skyscraper-sized giant. However, in her zeal to protect the town and battle the kaiju invader, Oriko also unintentionally creates havoc!<br />\n<br><br><br />\n(Source: HIDIVE)</p>"
         },
         {
-          "id": 174427,
-          "title": {
-            "romaji": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
-            "english": null,
-            "native": "ゾンビのあふれた世界で俺だけが襲われない"
-          },
-          "synonyms": [
-            "I am the only one who is not attacked in the world filled with zombies."
-          ],
-          "startDate": {
-            "year": 2027,
-            "month": 1,
-            "day": 2
-          },
-          "coverImage": {
-            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx174427-ozv3bFtwB08m.jpg",
-            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx174427-ozv3bFtwB08m.jpg"
-          },
-          "bannerImage": null,
-          "nextAiringEpisode": {
-            "airingAt": 1798819200,
-            "episode": 1
-          },
-          "isAdult": false,
-          "genres": [
-            "Action",
-            "Ecchi",
-            "Supernatural",
-            "Thriller"
-          ],
-          "tags": [
-            {
-              "name": "Zombie",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Seinen",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Male Protagonist",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Post-Apocalyptic",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Nudity",
-              "isMediaSpoiler": false
-            }
-          ],
-          "averageScore": null,
-          "studios": {
-            "nodes": [
-              {
-                "name": "Acca effe"
-              },
-              {
-                "name": "FRONTIER ENGINE"
-              }
-            ]
-          },
-          "description": "<p>In an instant, the daily life of Takemura, an office worker who hates people, changed. Before he knew it, he found himself in a world full of zombies. But for some reason, he is the only one who is not attacked by the zombies.<br />\n<br><br><br />\n&quot;Helping people? Why would I do that? I'm going to live in this world as I please.&quot; In a post-apocalyptic world where civilization is on the verge of collapse, Takemura has unexpectedly gained great power. As the only person that the zombies won't touch, will he be a hero, or is he just another......?<br />\n<br><br><br />\n(Source: Frontier Works, translated)</p>",
-          "externalLinks": [
-            {
-              "site": "Twitter",
-              "url": "https://x.com/zom_ore"
-            },
-            {
-              "site": "Official Site",
-              "url": "https://zom-ore.com/"
-            }
-          ],
-          "isMyList": false,
-          "descriptionTr": "<p>In an instant, the daily life of Takemura, an office worker who hates people, changed. Before he knew it, he found himself in a world full of zombies. But for some reason, he is the only one who is not attacked by the zombies.<br />\n<br><br><br />\n&quot;Helping people? Why would I do that? I'm going to live in this world as I please.&quot; In a post-apocalyptic world where civilization is on the verge of collapse, Takemura has unexpectedly gained great power. As the only person that the zombies won't touch, will he be a hero, or is he just another......?<br />\n<br><br><br />\n(Source: Frontier Works, translated)</p>"
-        },
-        {
-          "id": 194030,
-          "title": {
-            "romaji": "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero",
-            "english": "Gacha Girl Corps",
-            "native": "ガチャを回して仲間を増やす 最強の美少女軍団を作り上げろ"
-          },
-          "synonyms": [
-            "Gacha Girls Corps"
-          ],
-          "startDate": {
-            "year": 2027,
-            "month": 1,
-            "day": 7
-          },
-          "coverImage": {
-            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx194030-pntX23odcXON.jpg",
-            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx194030-pntX23odcXON.jpg"
-          },
-          "bannerImage": null,
-          "nextAiringEpisode": {
-            "airingAt": 1799324700,
-            "episode": 1
-          },
-          "isAdult": false,
-          "genres": [
-            "Action",
-            "Adventure",
-            "Comedy",
-            "Ecchi",
-            "Fantasy",
-            "Romance"
-          ],
-          "tags": [
-            {
-              "name": "Female Harem",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Shounen",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Isekai",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Medieval",
-              "isMediaSpoiler": false
-            }
-          ],
-          "averageScore": null,
-          "studios": {
-            "nodes": [
-              {
-                "name": "Zero-G"
-              },
-              {
-                "name": "Saber Works"
-              }
-            ]
-          },
-          "description": "<p><b>UR-GUARANTEED—TO HAVE THE ADVENTURE OF A LIFETIME!</b><br />\n<br><br><br />\nReady for an adventure that's out of this world? We've gacha covered. Norl's a cutting-edge cutie with a cutting edge who's a cut above the rest. Heihachi's just your average mobile game addict with a whale-sized hole in his wallet. But one day, he pulls an item that pulls him into another world, spinning his life around with a spin of the gacha. Attacked by monsters, and left without options, Heihachi does what he knows best—roll gacha! To his surprise, he watches his unit materialize before his eyes. Heihachi's used to seeing cute girls pop up on his phone, but he's never seen one pop out of his phone! Join him on his quest to collect OP UR QTs! (That's Overpowered Ultra Rare Cuties.)<br />\n<br><br><br />\n(Source: Crunchyroll)</p>",
-          "externalLinks": [
-            {
-              "site": "Official Site",
-              "url": "https://gachanime.jp/"
-            },
-            {
-              "site": "Twitter",
-              "url": "https://x.com/gachanime_pr"
-            },
-            {
-              "site": "Crunchyroll",
-              "url": "https://www.crunchyroll.com/series/GT00355232/gacha-girls-corps"
-            }
-          ],
-          "isMyList": false,
-          "descriptionTr": "<p><b>UR-GUARANTEED—TO HAVE THE ADVENTURE OF A LIFETIME!</b><br />\n<br><br><br />\nReady for an adventure that's out of this world? We've gacha covered. Norl's a cutting-edge cutie with a cutting edge who's a cut above the rest. Heihachi's just your average mobile game addict with a whale-sized hole in his wallet. But one day, he pulls an item that pulls him into another world, spinning his life around with a spin of the gacha. Attacked by monsters, and left without options, Heihachi does what he knows best—roll gacha! To his surprise, he watches his unit materialize before his eyes. Heihachi's used to seeing cute girls pop up on his phone, but he's never seen one pop out of his phone! Join him on his quest to collect OP UR QTs! (That's Overpowered Ultra Rare Cuties.)<br />\n<br><br><br />\n(Source: Crunchyroll)</p>"
-        },
-        {
           "id": 202282,
           "title": {
             "romaji": "Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW",
@@ -4070,7 +4013,7 @@
               "isMediaSpoiler": false
             }
           ],
-          "averageScore": 70,
+          "averageScore": 69,
           "studios": {
             "nodes": [
               {
@@ -4090,6 +4033,86 @@
           ],
           "isMyList": false,
           "descriptionTr": "<p>The second season of <i>Disney Twisted-Wonderland: THE ANIMATION</i>.<br><br></p>\n<p>With Night Raven College buzzing with excitement about the upcoming Interdorm Spelldrive Tournament, and Leona Kingscholar, housewarden of Savanaclaw House, fiercely determined to win, a series of mysterious accidents begin to plague the students. At the headmage's request, Yu and Grim begin to investigate, only to uncover a shocking truth.<br><br></p>\n<p>(Source: Disney+)</p>"
+        },
+        {
+          "id": 194030,
+          "title": {
+            "romaji": "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero",
+            "english": "Gacha Girl Corps",
+            "native": "ガチャを回して仲間を増やす 最強の美少女軍団を作り上げろ"
+          },
+          "synonyms": [
+            "Gacha Girls Corps"
+          ],
+          "startDate": {
+            "year": 2027,
+            "month": 1,
+            "day": 7
+          },
+          "coverImage": {
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx194030-pntX23odcXON.jpg",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx194030-pntX23odcXON.jpg"
+          },
+          "bannerImage": null,
+          "nextAiringEpisode": {
+            "airingAt": 1799324700,
+            "episode": 1
+          },
+          "isAdult": false,
+          "genres": [
+            "Action",
+            "Adventure",
+            "Comedy",
+            "Ecchi",
+            "Fantasy",
+            "Romance"
+          ],
+          "tags": [
+            {
+              "name": "Female Harem",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Shounen",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Isekai",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Medieval",
+              "isMediaSpoiler": false
+            }
+          ],
+          "averageScore": null,
+          "studios": {
+            "nodes": [
+              {
+                "name": "Zero-G"
+              },
+              {
+                "name": "Saber Works"
+              }
+            ]
+          },
+          "description": "<p><b>UR-GUARANTEED—TO HAVE THE ADVENTURE OF A LIFETIME!</b><br />\n<br><br><br />\nReady for an adventure that's out of this world? We've gacha covered. Norl's a cutting-edge cutie with a cutting edge who's a cut above the rest. Heihachi's just your average mobile game addict with a whale-sized hole in his wallet. But one day, he pulls an item that pulls him into another world, spinning his life around with a spin of the gacha. Attacked by monsters, and left without options, Heihachi does what he knows best—roll gacha! To his surprise, he watches his unit materialize before his eyes. Heihachi's used to seeing cute girls pop up on his phone, but he's never seen one pop out of his phone! Join him on his quest to collect OP UR QTs! (That's Overpowered Ultra Rare Cuties.)<br />\n<br><br><br />\n(Source: Crunchyroll)</p>",
+          "externalLinks": [
+            {
+              "site": "Official Site",
+              "url": "https://gachanime.jp/"
+            },
+            {
+              "site": "Twitter",
+              "url": "https://x.com/gachanime_pr"
+            },
+            {
+              "site": "Crunchyroll",
+              "url": "https://www.crunchyroll.com/series/GT00355232/gacha-girls-corps"
+            }
+          ],
+          "isMyList": false,
+          "descriptionTr": "<p><b>UR-GUARANTEED—TO HAVE THE ADVENTURE OF A LIFETIME!</b><br />\n<br><br><br />\nReady for an adventure that's out of this world? We've gacha covered. Norl's a cutting-edge cutie with a cutting edge who's a cut above the rest. Heihachi's just your average mobile game addict with a whale-sized hole in his wallet. But one day, he pulls an item that pulls him into another world, spinning his life around with a spin of the gacha. Attacked by monsters, and left without options, Heihachi does what he knows best—roll gacha! To his surprise, he watches his unit materialize before his eyes. Heihachi's used to seeing cute girls pop up on his phone, but he's never seen one pop out of his phone! Join him on his quest to collect OP UR QTs! (That's Overpowered Ultra Rare Cuties.)<br />\n<br><br><br />\n(Source: Crunchyroll)</p>"
         },
         {
           "id": 198728,
@@ -4435,59 +4458,50 @@
           "descriptionTr": "<p>Douglas, once known as a legendary enhancement spellcaster, is now little more than your average, weak old man. On top of that, he was kicked out of the hero party, and eventually had his adventurer's license revoked... And that's how he ended up a vagabond, wandering aimlessly. After an encounter with Rabi, a cursed little girl, a new adventure begins...<br><br />\n<br><br />\n(Source: MANGA UP!)<br><br></p>\n<p><i>Note: Streamed three days in advance of the TV broadcast on Prime Video beginning January 5th, 2027. Regular broadcasting began on January 8th, 2027.</i></p>"
         },
         {
-          "id": 217011,
+          "id": 211258,
           "title": {
-            "romaji": "Neko to Ryuu 2nd Season",
-            "english": "The Cat and the Dragon Season 2",
-            "native": "猫と竜 第2期"
+            "romaji": "Arafou Kenja no Isekai Seikatsu Nikki",
+            "english": "The Diary of a Middle-Aged Sage's Carefree Life in Another World",
+            "native": "アラフォー賢者の異世界生活日記"
           },
-          "synonyms": [],
+          "synonyms": [
+            "Дневник сорокалетнего мудреца в другом мире"
+          ],
           "startDate": {
             "year": 2027,
             "month": 1,
-            "day": 2
+            "day": 4
           },
           "coverImage": {
-            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217011-QvTccL06Wc4d.jpg",
-            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx217011-QvTccL06Wc4d.jpg"
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211258-fVTbozNEWTJ1.jpg",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211258-fVTbozNEWTJ1.jpg"
           },
           "bannerImage": null,
           "nextAiringEpisode": {
-            "airingAt": 1798893000,
+            "airingAt": 1799065800,
             "episode": 1
           },
           "isAdult": false,
           "genres": [
+            "Action",
             "Adventure",
             "Fantasy"
           ],
           "tags": [
             {
-              "name": "Anthropomorphism",
-              "isMediaSpoiler": false
-            },
-            {
               "name": "Magic",
               "isMediaSpoiler": false
             },
             {
-              "name": "Iyashikei",
+              "name": "Seinen",
               "isMediaSpoiler": false
             },
             {
-              "name": "Dragons",
+              "name": "Male Protagonist",
               "isMediaSpoiler": false
             },
             {
-              "name": "Animals",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Found Family",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Primarily Animal Cast",
+              "name": "Isekai",
               "isMediaSpoiler": false
             }
           ],
@@ -4495,27 +4509,27 @@
           "studios": {
             "nodes": [
               {
-                "name": "OLM"
+                "name": "YANCHESTER"
               }
             ]
           },
-          "description": "<p>The second season of <i>Neko to Ryuu</i>.<br><br></p>\n<p><i>Note: Streamed a week in advance of the TV broadcast on ABEMA, d anime store and Crunchyroll beginning January 2nd, 2027. Regular broadcasting began on January 9th, 2027.</i></p>",
+          "description": "<p>After dying while logged into his favorite online game, 40-year-old Satoshi Osako awakens in its world with the powers of his maxed-out character, the Great Sage Zelos Merlin. Hoping for a quiet life, Zelos instead becomes tutor to a duke’s daughter who struggles with magic. But with new apprentices and other former players around, his carefree days may be numbered!<br><br></p>\n<p>(Source: Crunchyroll)</p>",
           "externalLinks": [
             {
-              "site": "Twitter",
-              "url": "https://x.com/NekoRyuu_PR/"
+              "site": "Official Site",
+              "url": "https://arafo-kenja.com/"
             },
             {
-              "site": "Official Site",
-              "url": "https://nekoryuu-pr.com/"
+              "site": "Twitter",
+              "url": "https://x.com/arafokenja"
             },
             {
               "site": "Crunchyroll",
-              "url": "https://www.crunchyroll.com/series/GT00378117/the-cat-and-the-dragon"
+              "url": "https://www.crunchyroll.com/series/GT00392349"
             }
           ],
           "isMyList": false,
-          "descriptionTr": "<p>The second season of <i>Neko to Ryuu</i>.<br><br></p>\n<p><i>Note: Streamed a week in advance of the TV broadcast on ABEMA, d anime store and Crunchyroll beginning January 2nd, 2027. Regular broadcasting began on January 9th, 2027.</i></p>"
+          "descriptionTr": "<p>After dying while logged into his favorite online game, 40-year-old Satoshi Osako awakens in its world with the powers of his maxed-out character, the Great Sage Zelos Merlin. Hoping for a quiet life, Zelos instead becomes tutor to a duke’s daughter who struggles with magic. But with new apprentices and other former players around, his carefree days may be numbered!<br><br></p>\n<p>(Source: Crunchyroll)</p>"
         }
       ]
     }
