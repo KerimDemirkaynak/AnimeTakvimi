@@ -1681,6 +1681,10 @@
               "isMediaSpoiler": false
             },
             {
+              "name": "Tsundere",
+              "isMediaSpoiler": false
+            },
+            {
               "name": "Philosophy",
               "isMediaSpoiler": false
             },
@@ -1691,10 +1695,6 @@
             {
               "name": "Alternate Universe",
               "isMediaSpoiler": true
-            },
-            {
-              "name": "Tsundere",
-              "isMediaSpoiler": false
             },
             {
               "name": "Urban Fantasy",
@@ -1908,7 +1908,10 @@
             "Guimi Zhi Zhu 2",
             "诡秘之主 第二季",
             "诡秘之主 无面人篇​ 上半部",
-            "Guimi Zhi Zhu: Wu Mian Ren Pian Part 1"
+            "Guimi Zhi Zhu: Wu Mian Ren Pian Part 1",
+            "Lord of the Mysteries 2",
+            "LotM 2",
+            "LOM 2"
           ],
           "startDate": {
             "year": 2027,
@@ -3770,14 +3773,6 @@
               "isMediaSpoiler": false
             },
             {
-              "name": "Seinen",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Male Protagonist",
-              "isMediaSpoiler": false
-            },
-            {
               "name": "Post-Apocalyptic",
               "isMediaSpoiler": false
             },
@@ -3786,15 +3781,23 @@
               "isMediaSpoiler": false
             },
             {
+              "name": "Seinen",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Male Protagonist",
+              "isMediaSpoiler": false
+            },
+            {
+              "name": "Pandemic",
+              "isMediaSpoiler": false
+            },
+            {
               "name": "Gore",
               "isMediaSpoiler": false
             },
             {
               "name": "Survival",
-              "isMediaSpoiler": false
-            },
-            {
-              "name": "Pandemic",
               "isMediaSpoiler": false
             },
             {
